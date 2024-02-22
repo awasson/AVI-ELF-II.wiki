@@ -7,7 +7,7 @@ Please download the [AVI ELF II Bill of Materials](https://github.com/awasson/AV
 
 
 **Socket Your IC's**\
-We suggest that all integrated circuits for the ELF II main board are installed with high quality sockets. We have assembled many prototype boards for this project and have found that "cheap" turned pin machine sockets have failed us on more than one occasion and caused us to troubleshoot problems that ended up being directly the result of cheap turned pin machine type sockets. If you can't afford high quality machine sockets then we suggest you rely on dual leaf sockets which are rarely known to fail. 
+We suggest that all integrated circuits for the ELF II main board are installed with high quality sockets. We have assembled many prototype boards for this project and have found that "cheap" turned pin machine sockets have failed us on more than one occasion and caused us to troubleshoot problems that ended up being directly the result of cheap turned pin machine type sockets. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail. 
 
 The Original Netronics ELF II kit was shipped with wooden triangular end pieces that attached to the main board with four screws. It might be handy to make a set of these triangular pieces and attache them to the bare PC board so that you have a way to hold th eboard off the table top to place you components for soldering. The triangular pieces have the following dimensions: 1/2 inch wide veneered Wood 2-3/4 inches tall by 7 inches long with an 1/8 inch bevel on the very front tip so it's not sharp down to a point. The hypotenuse of the trangle is attached to the PC board and measures approximately 7-1/2 inches long.
 
