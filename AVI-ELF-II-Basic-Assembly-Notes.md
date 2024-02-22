@@ -13,7 +13,9 @@ The Original Netronics ELF II kit was shipped with wooden triangular end pieces 
 **Board Assembly (start small)**\
 The easiest way to build the ELF II main board is to start small and move up. Begin your biuld with the smallest components and then start moving up to larger components. 
 
-**Diodes:** Our build methodology follows starting with diodes (12-1N914, 1-1N4001, 3-1N5819). Gather the parts and bend the leads with with small pliers, then insert and tape them in place on the top of the board with masking tape. Many build sheets will suggest bending the leads to hold them in place for soldering but I prefer straight leads for a more professional finished product.    
+**Diodes:** Our build methodology follows starting with diodes (12-1N914, 1-1N4001, 3-1N5819). Gather the parts and bend the leads with with small pliers, then insert and tape them in place on the top of the board with masking tape. Many build sheets will suggest bending the leads to hold them in place for soldering but I prefer straight leads for a more professional finished product.  
+  
+![IMG_0388](https://github.com/awasson/AVI-ELF-II/assets/2935397/23f0ab5a-01b3-4411-a42b-6af4e1a99c46)
 
 **Resistors:** After the diodes, resistors are the next smallest components so they are next to be installed. 
 
