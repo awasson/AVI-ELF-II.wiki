@@ -1,5 +1,8 @@
 This page documents the basic assembly notes for building the AVI ELF II main board. 
 
+![IMG_0385](https://github.com/awasson/AVI-ELF-II/assets/2935397/550071c0-6bdc-42e8-96f7-1e40b2abb595)
+
+
 **Socket you IC's**
 We suggest that all integrated circuits for the ELF II main board are installed with high quality sockets. We have assembled many prototype boards for this project and have found that "cheap" turned pin machine sockets have failed us on more than one occasion and caused us to troubleshoot problems that ended up being directly the result of cheap turned pin machine type sockets. If you can't afford high quality machine sockets then we suggest you rely on dual leaf sockets which are rarely known to fail. 
 
