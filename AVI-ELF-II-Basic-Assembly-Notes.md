@@ -5,7 +5,7 @@ We suggest that all integrated circuits for the ELF II main board are installed 
 
 The Original Netronics ELF II kit was shipped with wooden triangular end pieces that attached to the main board with four screws. It might be handy to make a set of these triangular pieces and attache them to the bare PC board so that you have a way to hold th eboard off the table top to place you components for soldering. The triangular pieces have the following dimensions: 1/2 inch wide veneered Wood 2-3/4 inches tall by 7 inches long with an 1/8 inch bevel on the very front tip so it's not sharp down to a point. The hypotenuse of the trangle is attached to the PC board and measures approximately 7-1/2 inches long.
 
-<img width="50%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/e9879572-83f0-482d-8936-0f0cca02f471">
+<img width="75%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/e9879572-83f0-482d-8936-0f0cca02f471">
 
 **Board Assembly (start small)**
 The easiest way to build the ELF II main board is to start small and move up. Begin your biuld with the smallest components and then start moving up to larger components. 
