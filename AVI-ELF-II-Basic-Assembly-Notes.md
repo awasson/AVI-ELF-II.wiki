@@ -1,4 +1,5 @@
-This page documents the basic assembly notes for building the AVI ELF II main board. 
+## Assembly Notes
+This page documents the basic assembly notes for building the AVI ELF II main board (in progress). 
 
 Please download the [AVI ELF II Bill of Materials](https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVI%20ELF%20II%20Final%20BOM.xlsx) to help acquire all of the components for the board. We have included links to all of the components that we know of and have included notes for the components that may be difficult to find. 
 
@@ -12,12 +13,60 @@ The Original Netronics ELF II kit was shipped with wooden triangular end pieces 
 
 <img width="75%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/e9879572-83f0-482d-8936-0f0cca02f471">
 
-**Board Assembly (start small)**\
-The easiest way to build the ELF II main board is to start small and move up. Begin your biuld with the smallest components and then start moving up to larger components. 
+## Board Assembly (start small)
+The easiest way to build the ELF II main board is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction.
 
-**Diodes:** Our build methodology begins with installing the 16 diodes (12-1N914, 1-1N4001, 3-1N5819). Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
+### 1 - Diodes
+Our build methodology begins with installing the 16 diodes (12-1N914, 1-1N4001, 3-1N5819). Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
   
 ![IMG_0388](https://github.com/awasson/AVI-ELF-II/assets/2935397/23f0ab5a-01b3-4411-a42b-6af4e1a99c46)
 
-**Resistors:** After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the resistors. 
+### 2 - Resistors
+After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the resistors. 
+
+### 3 - Ceramic Capacitors
+(in progress)
+
+### 4 - 7805 or V7805-2000R voltage regulator
+(in progress)
+
+### 5 - IC Sockets
+(in progress)
+
+### 6 - Socket for Crystal (optional)
+In my builds I have socketed the clock crystal so that I can swap it out with different crystals if I need to. I created a socket for my board by sacrificing an 8 pin turned pin machine socket, removing a bank of 4 conductors, spliting it into a pair of 2-pin sockets and soldering them into the 4 holes that are available for the clock crystal.
+
+<img width="75%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/b868ad3a-f51c-47bc-91fb-e78ac63d0da0">
+
+### 7 - LED's for Power and Q
+(in progress)
+
+### 8 - Resistor Networks
+(in progress)
+
+### 9 - Jumper Pin Headers
+(in progress)
+
+### 10 - Power Switch / RAM Mapping Dip Switch
+(in progress)
+
+### 11 - Electrolytic/Tantalum Capacitors
+(in progress)
+
+### 12 - Crystal if not socketed
+(in progress)
+
+### 13 - Jacks for Video and Cassette (if necessary)
+(in progress)
+
+### 14 - Switches for Run, Load & Memory Protect
+(in progress)
+
+## Final Checkout and Testing
+(in progress)
+
+
+
+
+
 
