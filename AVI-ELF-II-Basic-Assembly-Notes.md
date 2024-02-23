@@ -17,7 +17,7 @@ The Original Netronics ELF II kit was shipped with wooden triangular end pieces 
 **Data Display Options**\
 The AVI ELF II Main Board was designed to provide several options for displaying the data and in some cases the location on the address bus. This is achieved through two options on the main board and two options that use plug-in display cards. 
 
-**The main board supports two options: **
+**The main board supports two options:**
 1. HP5082-7740 7-segment LED displays. These are the LED displays that shipped with the original Netronics ELF II kit. These displays are no longer in production but they can be found on EBay and a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts. 
 2. HP5082-7340 dot matrix LED displays. These were used in the original Popular Electronics ELF Computer construction articles. Like the 7-segment LED displays above, these displays are no longer in production but they can be found on EBay and a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts.  
 
