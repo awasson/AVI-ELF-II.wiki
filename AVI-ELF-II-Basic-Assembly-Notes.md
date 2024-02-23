@@ -1,8 +1,7 @@
-
+## Assembly Notes
 ![IELF II REV D Image A](https://github.com/awasson/AVI-ELF-II/assets/2935397/58e33401-bc9b-4b24-893e-4966054c3481)
 
-## Assembly Notes
-This page documents the basic assembly notes for building the AVI ELF II main board (in progress). 
+**This page documents the basic assembly notes for building the AVI ELF II main board** (in progress). 
 
 **Bill of Materials (BOM)**\
 Please download the [AVI ELF II Bill of Materials](https://github.com/awasson/AVI-ELF-II/blob/main/notes/ELF-II/AVI%20ELF%20II%20Final%20BOM.xlsx) to help acquire all of the components for the board. We have included links to all of the components that we know of and have included notes for the components that may be difficult to find. 
