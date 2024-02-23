@@ -9,10 +9,23 @@ Please download the [AVI ELF II Bill of Materials](https://github.com/awasson/AV
 **Socket Your IC's**\
 We suggest that all integrated circuits for the ELF II main board are installed with high quality sockets. We have assembled many prototype boards for this project and have found that "cheap" turned pin machine sockets have failed us on more than one occasion and caused us to troubleshoot problems that ended up being directly the result of cheap turned pin machine type sockets. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail. 
 
-**Triangular end pieces**\
+**Triangular End Pieces**\
 The Original Netronics ELF II kit was shipped with wooden triangular end pieces that attached to the main board with four screws. It might be handy to make a set of these triangular pieces and attache them to the bare PC board so that you have a way to hold th eboard off the table top to place you components for soldering. The triangular pieces have the following dimensions: 1/2 inch wide veneered Wood 2-3/4 inches tall by 7 inches long with an 1/8 inch bevel on the very front tip so it's not sharp down to a point. The hypotenuse of the trangle is attached to the PC board and measures approximately 7-1/2 inches long.
 
 <img width="75%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/e9879572-83f0-482d-8936-0f0cca02f471">
+
+**Data Display Options**\
+The AVI ELF II Main Board was designed to provide several options for displaying the data and in some cases the location on the address bus. This is achieved through two options on the main board and two options that use plug-in display cards. 
+
+**The main board supports two options: **
+1. HP5082-7740 7-segment LED displays. These are the LED displays that shipped with the original Netronics ELF II kit. These displays are no longer in production but they can be found on EBay and a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts. 
+2. HP5082-7340 dot matrix LED displays. These were used in the original Popular Electronics ELF Computer construction articles. Like the 7-segment LED displays above, these displays are no longer in production but they can be found on EBay and a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts.  
+
+Two additional options are available through the addition of plug in display cards: 
+1. A TIL311 dot matrix LED display card can be assembled, which then plugs into a set of 4 headers just in front of the keyboard. The board uses Texas Instruments TIL311 dot matrix displays that are no longer commonly available but they can be readily acquired from numerous ventors on EBay and through a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts, such as Jameco Electronics. 
+2. A modern dot matrix display card can be assembled and plugged in to the main board providing address and data values. The card uses parts from Pic Micro, MAXIM and easily acquired LITEKEY dot matrix displays.
+
+The board in this example build will use the original HP5082-7740 7-segment LED displays which were purchased as new old stock from a US EBay vendor.
 
 ## Board Assembly (start small)
 The easiest way to build the ELF II main board is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction.
