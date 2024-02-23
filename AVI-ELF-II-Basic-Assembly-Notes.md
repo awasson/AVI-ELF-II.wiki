@@ -1,11 +1,11 @@
+
+![IELF II REV D Image A](https://github.com/awasson/AVI-ELF-II/assets/2935397/58e33401-bc9b-4b24-893e-4966054c3481)
+
 ## Assembly Notes
 This page documents the basic assembly notes for building the AVI ELF II main board (in progress). 
 
 **Bill of Materials (BOM)**\
 Please download the [AVI ELF II Bill of Materials](https://github.com/awasson/AVI-ELF-II/blob/main/notes/ELF-II/AVI%20ELF%20II%20Final%20BOM.xlsx) to help acquire all of the components for the board. We have included links to all of the components that we know of and have included notes for the components that may be difficult to find. 
-
-![IMG_0385](https://github.com/awasson/AVI-ELF-II/assets/2935397/550071c0-6bdc-42e8-96f7-1e40b2abb595)
-
 
 **Socket Your IC's**\
 We suggest that all integrated circuits for the ELF II main board are installed with high quality sockets. We have assembled many prototype boards for this project and have found that "cheap" turned pin machine sockets have failed us on more than one occasion and caused us to troubleshoot problems that ended up being directly the result of cheap turned pin machine type sockets. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail. 
