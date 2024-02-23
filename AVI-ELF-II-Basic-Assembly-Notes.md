@@ -21,11 +21,11 @@ The AVI ELF II Main Board was designed to provide several options for displaying
 1. HP5082-7740 7-segment LED displays. These are the LED displays that shipped with the original Netronics ELF II kit. These displays are no longer in production but they can be found on EBay and a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts. 
 2. HP5082-7340 dot matrix LED displays. These were used in the original Popular Electronics ELF Computer construction articles. Like the 7-segment LED displays above, these displays are no longer in production but they can be found on EBay and a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts.  
 
-Two additional options are available through the addition of plug in display cards: 
+**Two additional options are available through the addition of plug in display cards:** 
 1. A TIL311 dot matrix LED display card can be assembled, which then plugs into a set of 4 headers just in front of the keyboard. The board uses Texas Instruments TIL311 dot matrix displays that are no longer commonly available but they can be readily acquired from numerous ventors on EBay and through a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts, such as Jameco Electronics. 
 2. A modern dot matrix display card can be assembled and plugged in to the main board providing address and data values. The card uses parts from Pic Micro, MAXIM and easily acquired LITEKEY dot matrix displays.
 
-The board in this example build will use the original HP5082-7740 7-segment LED displays which were purchased as new old stock from a US EBay vendor.
+_**The board in this example build will use the original HP5082-7740 7-segment LED displays which were purchased as new old stock from a US EBay vendor.**_
 
 ## Board Assembly (start small)
 The easiest way to build the ELF II main board is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction.
