@@ -25,6 +25,8 @@ Our build methodology begins with installing the 16 diodes (12-1N914, 1-1N4001, 
 ### 2 - Resistors
 After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the resistors. 
 
+![IMG_0391](https://github.com/awasson/AVI-ELF-II/assets/2935397/af654e33-ca5f-4055-b4ab-10c83835ccfe)
+
 ### 3 - Ceramic Capacitors
 (in progress)
 
