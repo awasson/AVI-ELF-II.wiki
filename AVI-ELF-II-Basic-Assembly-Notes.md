@@ -31,7 +31,14 @@ _**The board in this example build will use the original HP5082-7740 7-segment L
 The hex keypad on the AVI ELF II Rev D Variant uses cherry type key switches and as such, the keypad sits lower than the original Netronics ELF II. (to be continued...)  
 
 ## Board Assembly (start small)
-The easiest way to build the ELF II main board is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction.
+The easiest way to build the ELF II main board is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction. 
+
+### Lead Bending Jig
+The majority of the resistors and diodes has the exact same lead spacing which is at about 12mm in the inside edge. To assist in getting consistent bends, I suggest you make a jig out of heavy card stock or any sturdy material that you can cut to 12mm wide and with two parallel inside lines 6mm apart; that way, you can enter the component and make consistent bends of all of the resistors and diodes. The following diagram is a line drawing of the "lead bending jig".
+
+![Wire-bending-jig](https://github.com/awasson/AVI-ELF-II/assets/2935397/3af12f80-9e0b-410c-8b2f-b6a9fc39a420)
+
+* R15 is an outlier and does not share the same lead length as the others. 
 
 ### 1 - Diodes
 Our build methodology begins with installing the 16 diodes (12-1N914, 1-1N4001, 3-1N5819). Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
