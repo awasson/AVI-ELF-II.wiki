@@ -59,6 +59,8 @@ We have taken care with the AVI ELF II Rev D Variant main board to orient all IC
 
 The number of sockets to install will be determined by the display option you have chosen for your build. I have chosen to use the original HP5082-7740 7-segment LED displays for my build which means that I will need four additional sockets for the display drivers and resistor network chips. In my build I will be installing 20 IC sockets. If I were to use the HP5082-7340 dot matrix LED displays, I would only need to install 16 IC sockets.
 
+**Note:** For mounting the HP5082-7740 7-segment LED displays, I have sacrificed a 24-pin turned pin machine socket, cutting the two rows of pins into 4 5-pin rails. 
+
 ### 6 - Socket for Crystal (optional)
 In my builds I have socketed the clock crystal so that I can swap it out with different crystals if I need to. I created a socket for my board by sacrificing an 8 pin turned pin machine socket, removing a bank of 4 conductors, spliting it into a pair of 2-pin sockets and soldering them into the 4 holes that are available for the clock crystal.
 
