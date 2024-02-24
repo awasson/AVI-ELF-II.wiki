@@ -82,6 +82,8 @@ Install the 4 resistor network components next (RN1-RN4). These resistor network
 
 **Note:** RN5 & RN6 are socketed DIP resistor networks and are only necessary if you are installing the HP5082-7740 7-segment LED data displays.
 
+![IMG_0401](https://github.com/awasson/AVI-ELF-II/assets/2935397/a6d490ab-dc8a-4c27-b3af-7606c468821c)
+
 ### 8 - LED's for Power and Q
 (in progress)
 
