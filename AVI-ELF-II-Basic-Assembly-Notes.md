@@ -70,10 +70,12 @@ The number of sockets to install will be determined by the display option you ha
 
 **Note:** For mounting the HP5082-7740 7-segment LED displays, I have sacrificed a 24-pin turned pin machine socket, cutting the two rows of pins into 4 5-pin rails. 
 
+![IMG_0400 2](https://github.com/awasson/AVI-ELF-II/assets/2935397/c0292f9b-8657-4267-bfaf-3ca833d111d2)
+
 ### 6 - Socket for Crystal (optional)
 In my builds I have socketed the clock crystal so that I can swap it out with different crystals if I need to. I created a socket for my board by sacrificing an 8 pin turned pin machine socket, removing a bank of 4 conductors, spliting it into a pair of 2-pin sockets and soldering them into the 4 holes that are available for the clock crystal.
 
-<img width="75%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/b868ad3a-f51c-47bc-91fb-e78ac63d0da0">
+<img width="75%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/2f1d5ad9-1ff8-4658-9a34-f3db55aeaef5">
 
 ### 7 - Resistor Networks
 (in progress)
