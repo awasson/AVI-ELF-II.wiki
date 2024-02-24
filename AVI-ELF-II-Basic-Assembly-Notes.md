@@ -90,7 +90,7 @@ Install the two LED's for power and the Q-bit taking care to make sure that they
 ![IMG_0402](https://github.com/awasson/AVI-ELF-II/assets/2935397/409222d8-9435-4bf9-babc-5465968a6dd6)
 
 ### 9 - Jumper Pin Headers
-(in progress)
+The jumper pins are made up from Breakaway Male Pins Headers that come in rows of 40 conductors that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. In this demo build I am installing four 3-pin, three 2-pin and one 1-pin header.
 
 ### 10 - Power Switch / RAM Mapping Dip Switch
 (in progress)
