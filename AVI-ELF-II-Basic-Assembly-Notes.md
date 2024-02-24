@@ -78,7 +78,9 @@ In my builds I have socketed the clock crystal so that I can swap it out with di
 <img width="75%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/2f1d5ad9-1ff8-4658-9a34-f3db55aeaef5">
 
 ### 7 - Resistor Networks
-(in progress)
+Install the 4 resistor network components next (RN1-RN4). These resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing them to make sure that you have them oriented in the correct direction. RN1, RN3 & RN4 have the common pin in the top location. RN2 has the common pin in the bottom location.
+
+**Note:** RN5 & RN6 are socketed DIP resistor networks and are only necessary if you are installing the HP5082-7740 7-segment LED data displays.
 
 ### 8 - LED's for Power and Q
 (in progress)
