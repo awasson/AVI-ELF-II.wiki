@@ -14,7 +14,7 @@ The Original Netronics ELF II kit was shipped with wooden triangular end pieces 
 
 <img width="75%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/e9879572-83f0-482d-8936-0f0cca02f471">
 
-**Data Display Options**\
+## Data Display Options
 The AVI ELF II Main Board was designed to provide several options for displaying the data and in some cases the location on the address bus. This is achieved through two options on the main board and two options that use plug-in display cards. 
 
 **The main board supports two options:**
