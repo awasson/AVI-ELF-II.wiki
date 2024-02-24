@@ -46,13 +46,12 @@ After the diodes, resistors are the next smallest components so they are next to
 ### 3 - Ceramic Capacitors
 The 9 ceramic capacitors that populate the board are the next smallest components after the resistors so they are the next components to install. The shape of the capacitors make them a little tricky to solder in vertically but with some care and attention they should be reasonably simple to install. Take care not to overheat the capacitors when you install them. It should only take a fraction of a second to solder each end with a good soldering iron and good quality solder.
 
-![IMG_0392](https://github.com/awasson/AVI-ELF-II/assets/2935397/c6736faa-ebae-44cc-92d8-4890a251fb64)
+![IMG_0398](https://github.com/awasson/AVI-ELF-II/assets/2935397/954bd078-e7e9-41cd-8b2d-40901792dccf)
 
 ### 4 - 7805 or V7805-2000R voltage regulator
 In the bill of materials we are recommending a LM-7805 or V7805-2000R, which is a miniature DC-to-DC converter with the capacity to produce 5 volts at 2 Amps. The V7805-2000R is a really unique device, it runs with zero heat on this board, even with expansion boards but it isn't necessary; a LM-7805 will run this board with very little heat generated. If you are the least bit concerned about heat with an LM-7805, simply add a heatsink to it and it should be fine. For the example build in this document, I am using an LM-7805 without a heatsink. 
 
-![IMG_0395](https://github.com/awasson/AVI-ELF-II/assets/2935397/d9b56f8b-b5be-4d45-93e4-1632aecec3ea)
-
+![IMG_0398 2](https://github.com/awasson/AVI-ELF-II/assets/2935397/051efea8-4ad9-47ea-b0e9-66621a1e9194)
 
 ### 5 - IC Sockets
 We have taken care with the AVI ELF II Rev D Variant main board to orient all IC's consistently. All vertical IC's are oriented with the notch locating pin 1 up and all horizontally placed IC's are oriented with the notch locating pin 1 to the left. Please take care to install your IC sockets and IC's accordingly. 
