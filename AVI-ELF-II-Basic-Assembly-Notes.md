@@ -85,7 +85,9 @@ Install the 4 resistor network components next (RN1-RN4). These resistor network
 ![IMG_0401](https://github.com/awasson/AVI-ELF-II/assets/2935397/a6d490ab-dc8a-4c27-b3af-7606c468821c)
 
 ### 8 - LED's for Power and Q
-(in progress)
+Install the two LED's for power and the Q-bit taking care to make sure that they are oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead.
+
+![IMG_0402](https://github.com/awasson/AVI-ELF-II/assets/2935397/409222d8-9435-4bf9-babc-5465968a6dd6)
 
 ### 9 - Jumper Pin Headers
 (in progress)
