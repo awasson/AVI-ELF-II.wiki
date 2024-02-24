@@ -28,6 +28,7 @@ The AVI ELF II Main Board was designed to provide several options for displaying
 _**The board in this example build will use the original HP5082-7740 7-segment LED displays which were purchased as new old stock from a US EBay vendor.**_
 
 ### Keypad Options
+The hex keypad on the AVI ELF II Rev D Variant uses cherry type key switches and as such, the keypad sits lower than the original Netronics ELF II. (to be continued...)  
 
 ## Board Assembly (start small)
 The easiest way to build the ELF II main board is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction.
