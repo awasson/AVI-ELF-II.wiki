@@ -44,7 +44,9 @@ After the diodes, resistors are the next smallest components so they are next to
 ![IMG_0391](https://github.com/awasson/AVI-ELF-II/assets/2935397/af654e33-ca5f-4055-b4ab-10c83835ccfe)
 
 ### 3 - Ceramic Capacitors
-(in progress)
+The 9 ceramic capacitors that populate the board are the next smallest components after the resistors so they are the next components to install. The shape of the capacitors make them a little tricky to solder in vertically but with some care and attention they should be reasonably simple to install. Take care not to overheat the capacitors when you install them. It should only take a fraction of a second to solder each end with a good soldering iron and good quality solder.
+
+(IMAGE) 
 
 ### 4 - 7805 or V7805-2000R voltage regulator
 (in progress)
