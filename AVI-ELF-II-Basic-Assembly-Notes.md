@@ -55,6 +55,8 @@ In the bill of materials we are recommending a LM-7805 or V7805-2000R, which is 
 
 
 ### 5 - IC Sockets
+We have taken care with the AVI ELF II Rev D Variant main board to orient all IC's consistently. All vertical IC's are oriented with the notch that locates pin 1 up and all horizontally placed IC's are oriented with the notch locating pin 1 to the left. Please take care to install. your IC's accordingly. 
+
 The number of sockets to install will be determined by the display option you have chosen for your build. I have chosen to use the original HP5082-7740 7-segment LED displays for my build which means that I will need four additional sockets for the display drivers and resistor network chips. In my build I will be installing 20 IC sockets. If I were to use the HP5082-7340 dot matrix LED displays, I would only need to install 16 IC sockets.
 
 ### 6 - Socket for Crystal (optional)
