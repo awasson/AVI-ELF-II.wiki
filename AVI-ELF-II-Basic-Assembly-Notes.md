@@ -67,10 +67,10 @@ In my builds I have socketed the clock crystal so that I can swap it out with di
 
 <img width="75%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/b868ad3a-f51c-47bc-91fb-e78ac63d0da0">
 
-### 7 - LED's for Power and Q
+### 7 - Resistor Networks
 (in progress)
 
-### 8 - Resistor Networks
+### 8 - LED's for Power and Q
 (in progress)
 
 ### 9 - Jumper Pin Headers
