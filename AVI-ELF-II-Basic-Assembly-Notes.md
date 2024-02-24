@@ -49,10 +49,13 @@ The 9 ceramic capacitors that populate the board are the next smallest component
 ![IMG_0392](https://github.com/awasson/AVI-ELF-II/assets/2935397/c6736faa-ebae-44cc-92d8-4890a251fb64)
 
 ### 4 - 7805 or V7805-2000R voltage regulator
-(in progress)
+In the bill of materials we are recommending a LM-7805 or V7805-2000R, which is a miniature DC-to-DC converter with the capacity to produce 5 volts at 2 Amps. The V7805-2000R is a really unique device, it runs with zero heat on this board, even with expansion boards but it isn't necessary; a LM-7805 will run this board with very little heat generated. If you are the least bit concerned about heat with an LM-7805, simply add a heatsink to it and it should be fine. For the example build in this document, I am using an LM-7805 without a heatsink. 
+
+![IMG_0395](https://github.com/awasson/AVI-ELF-II/assets/2935397/d9b56f8b-b5be-4d45-93e4-1632aecec3ea)
+
 
 ### 5 - IC Sockets
-(in progress)
+The number of sockets to install will be determined by the display option you have chosen for your build. I have chosen to use the original HP5082-7740 7-segment LED displays for my build which means that I will need four additional sockets for the display drivers and resistor network chips. In my build I will be installing 20 IC sockets. If I were to use the HP5082-7340 dot matrix LED displays, I would only need to install 16 IC sockets.
 
 ### 6 - Socket for Crystal (optional)
 In my builds I have socketed the clock crystal so that I can swap it out with different crystals if I need to. I created a socket for my board by sacrificing an 8 pin turned pin machine socket, removing a bank of 4 conductors, spliting it into a pair of 2-pin sockets and soldering them into the 4 holes that are available for the clock crystal.
