@@ -89,13 +89,13 @@ In my builds I have socketed the clock crystal so that I can swap it out with di
 ### 10 - Power Switch / RAM Mapping Dip Switch
 (in progress)
 
-### 11 - Electrolytic/Tantalum Capacitors
+### 11 - Jacks for Video and Cassette (if necessary)
 (in progress)
 
 ### 12 - Crystal if not socketed
 (in progress)
 
-### 13 - Jacks for Video and Cassette (if necessary)
+### 13 - Electrolytic/Tantalum Capacitors
 (in progress)
 
 ### 14 - Hex Keypad and Input
