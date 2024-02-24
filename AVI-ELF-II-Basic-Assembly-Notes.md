@@ -98,7 +98,10 @@ In my builds I have socketed the clock crystal so that I can swap it out with di
 ### 13 - Jacks for Video and Cassette (if necessary)
 (in progress)
 
-### 14 - Switches for Run, Load & Memory Protect
+### 14 - Hex Keypad and Input
+(in progress)
+
+### 15 - Switches for Run, Load & Memory Protect
 (in progress)
 
 ## Final Checkout and Testing
