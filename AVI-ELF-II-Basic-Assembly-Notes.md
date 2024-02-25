@@ -97,10 +97,12 @@ The jumper pins are made up from Breakaway Male Pins Headers that come in rows o
 ![IMG_0404](https://github.com/awasson/AVI-ELF-II/assets/2935397/79600f16-d1d5-405c-9150-4e7397846a5e)
 
 ### 10 - Power Switch / RAM Mapping Dip Switch
+Install the horizontally oriented power switch next and after it has been soldered in place, install and solder in the 8-position dip switch that manages the mapping of the 32K of onboard RAM. Orientation of the 8-position dip switch is up to your preference. I tend to orient mine so that when the switch positions are rocked forwards towards the RAM, that are engaged (closed) and when they are rocked back away from the RAM, they are disengaged (open).
 
 ![IMG_0405](https://github.com/awasson/AVI-ELF-II/assets/2935397/b714faec-b5d5-400e-882f-c40e6ec8b79d)
 
 ### 11 - Jacks for Video, Power and Cassette (if necessary)
+The four jacks that manage video, cassette in/out and power are up next. If you intend to run the 1861 Pixie Video chip, you will need to install the video out connector. The cassette in/out sockets are only necessary if you are going to add an expansion card (Netronics Giant Board, AVI Hyperboard) that provides the support circuitry to save/load programs on cassette tape or another audio device. I have included them in this build for completeness and the possibility of expansion later. The power jack is of course necessary.
 
 ![IMG_0407](https://github.com/awasson/AVI-ELF-II/assets/2935397/360d8f2f-50c3-4eea-8c81-f5919c225d6d)
 
