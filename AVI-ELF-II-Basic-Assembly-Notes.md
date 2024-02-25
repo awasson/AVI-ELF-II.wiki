@@ -139,7 +139,13 @@ It is extremely helpful to have the triangular side piece installed at this poin
 ![IMG_0418](https://github.com/awasson/AVI-ELF-II/assets/2935397/dc8d8b5c-de83-4dcf-9b8f-f9946ec9d914)
 
 ## Final Checkout and Testing
-(in progress)
+If you have followed these build instructions, you should be able to install the IC's, displays, crystal (if it's socketed) and when you apply power your ELF II Rev D Variant will come to life. That said, it's probably a good idea to exercise caution and engage in a checkout routine before inserting all of the integrated circuits and displays.
+
+Without any of the integrated circuits installed, plug in your DC adapter; an 8 volt DC adapter with centre positive is recommended. When you flip the power switch to the right, the Power LED should illuminate. The LM 7805 should remain cool to the touch and you should read 5v at the power/ground positions on your IC sockets. 
+
+If your tests confirm the above assertions, flip the power switch off, unplug the power supply and populate the board with the integrated circuits from the bill of materials, taking special care to insert the correct components and their correct orientation for pin 1 of each device. 
+
+(In progress. To be continued...)
 
 
 
