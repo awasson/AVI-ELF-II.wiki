@@ -92,7 +92,7 @@ Install the two LED's for power and the Q-bit taking care to make sure that they
 ### 9 - Jumper Pin Headers
 The jumper pins are made up from Breakaway Male Pins Headers that come in rows of 40 conductors that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. In this example build I am installing four 3-pin, three 2-pin and one 1-pin header.
 
-Note: The two 2-pin headers at the top, right side of the board, beside the power switch are not necessary unless you intend to install a Netronics Giant Board but I am installing them in this example build.
+**Note:** The two 2-pin headers at the top, right side of the board, beside the power switch are not necessary unless you intend to install a Netronics Giant Board but I am installing them in this example build.
 
 ![IMG_0404](https://github.com/awasson/AVI-ELF-II/assets/2935397/79600f16-d1d5-405c-9150-4e7397846a5e)
 
