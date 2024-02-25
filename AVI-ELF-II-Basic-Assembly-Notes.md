@@ -102,11 +102,11 @@ The jumper pins are made up from Breakaway Male Pins Headers that come in rows o
 ### 11 - Jacks for Video and Cassette (if necessary)
 (in progress)
 
-### 12 - Crystal if not socketed
+### 12 - Electrolytic/Tantalum Capacitors
 (in progress)
 
-### 13 - Electrolytic/Tantalum Capacitors
-(in progress)
+### 13 - Crystal if not socketed
+If you are soldering the crystal directly into the board, now is as good a time as any to do so. If you are socketing the crystal, you can wait to do that when you install all of the IC's and begin check it out and testing.
 
 ### 14 - Hex Keypad and Input
 (in progress)
