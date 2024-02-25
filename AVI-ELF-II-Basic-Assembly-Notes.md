@@ -100,7 +100,7 @@ The jumper pins are made up from Breakaway Male Pins Headers that come in rows o
 
 ![IMG_0405](https://github.com/awasson/AVI-ELF-II/assets/2935397/b714faec-b5d5-400e-882f-c40e6ec8b79d)
 
-### 11 - Jacks for Video and Cassette (if necessary)
+### 11 - Jacks for Video, Power and Cassette (if necessary)
 
 ![IMG_0406](https://github.com/awasson/AVI-ELF-II/assets/2935397/db19ebe2-260d-46e3-9ce2-729167c227d2)
 
