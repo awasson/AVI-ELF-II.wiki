@@ -97,10 +97,12 @@ The jumper pins are made up from Breakaway Male Pins Headers that come in rows o
 ![IMG_0404](https://github.com/awasson/AVI-ELF-II/assets/2935397/79600f16-d1d5-405c-9150-4e7397846a5e)
 
 ### 10 - Power Switch / RAM Mapping Dip Switch
-(in progress)
+
+![IMG_0405](https://github.com/awasson/AVI-ELF-II/assets/2935397/b714faec-b5d5-400e-882f-c40e6ec8b79d)
 
 ### 11 - Jacks for Video and Cassette (if necessary)
-(in progress)
+
+![IMG_0406](https://github.com/awasson/AVI-ELF-II/assets/2935397/db19ebe2-260d-46e3-9ce2-729167c227d2)
 
 ### 12 - Electrolytic/Tantalum Capacitors
 (in progress)
