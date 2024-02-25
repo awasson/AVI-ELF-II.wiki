@@ -28,7 +28,7 @@ The AVI ELF II Main Board was designed to provide several options for displaying
 _**The board in this example build will use the original HP5082-7740 7-segment LED displays which were purchased as new old stock from a US EBay vendor.**_
 
 ### Keypad Options
-The hex keypad on the AVI ELF II Rev D Variant uses 16 normally open SPST push button switches for HEX characters 0-F, plus one more for the Input key. The switch footprint is known as an MX or MX1 type switch which are commonly known as Cherry key switches (Cherry Americas LLC). The set of switches we have recommended in the bill of materials are pre-lubricated, smooth action, non-clicky switches. We have chosen them because they closely approximate the action and feel of the original switches that were used in the original Netronics ELF II kit and which are no longer available.  
+The hex keypad on the AVI ELF II Rev D Variant uses 16 normally open SPST push button switches for HEX characters 0-F, plus one more for the Input key. The switch footprint is known as an MX or MX1 type switch which are commonly known as Cherry key switches (Cherry Americas LLC). The set of switches we have recommended in the bill of materials are pre-lubricated, smooth action, non-clicky switches. We have chosen them because they closely approximate the action and feel of the original switches that were used in the original Netronics ELF II kit and which are no longer available. The switches we have recommended also have plastic positioning pins to ensure perfect alignment with the PC Board.  
 
 MX push button switches are lower than the original "stackpole" push button switches used on the Netronics ELF II, so we have provided an option to raise the key switches if that is your preference. If you intend to install your AVI ELF II Rev D Variant board in a Netronics ELF II case or a replica of the Netronics ELF II case, then you will want to raise the keyboard to approximate the original keypad's height. This is done by installing the key switches on a keypad daughter board that plugs in to five 4-pin headers that are on the perimeter of the main board's keypad footprint. 
 
@@ -119,7 +119,13 @@ Next, place and solder the 4 electrolytic capacitors onto the board. C1, C8 & C1
 If you are soldering the crystal directly into the board, now is as good a time as any to do so. If you are socketing the crystal, you can wait to do that when you install all of the IC's and begin check it out and testing.
 
 ### 14 - Hex Keypad and Input
-(in progress)
+Next up for installation are the 16 keys for A-F, plus the Input key. As noted above under KeyPad Considerations, the keypad key switches can be installed directly on the AVI ELF II Rev D Variant board or on a raised daughter board that connects via five 4-pin headers. 
+
+Below is an example of the key switches mounted directly on the PC Board.  
+
+![IMG_0412](https://github.com/awasson/AVI-ELF-II/assets/2935397/5e07bdce-278d-4223-ab90-587f5abe3ad5)
+
+In this example build, we are installing the keypad on the daughter board.    
 
 ### 15 - Switches for Run, Load & Memory Protect
 (in progress)
