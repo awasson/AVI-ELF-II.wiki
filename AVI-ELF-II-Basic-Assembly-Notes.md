@@ -132,7 +132,11 @@ In this example build, we are installing the keypad on a raised daughter board t
 ![IMG_0414](https://github.com/awasson/AVI-ELF-II/assets/2935397/af8b11c3-ca54-4dec-9357-891baed6fe7c)
 
 ### 15 - Switches for Run, Load & Memory Protect
-(in progress)
+Providing you have installed the key switches directly to the AVI ELF II Rev D Variant PC Board or to a raised keypad daughter board, the last components to install are the three toggle switches for Run, Load & Memory Protect. 
+
+It is extremely helpful to have the triangular side piece installed at this point (as mentioned at the top of the page) so that you can insert the switches and use the right angle of the triangle to support the PC Board vertically while you solder the switches in place. FOr this example build, I found the most effective technique was to press the switches into place; the fit of the switches recommended in the bill of materials spreadsheet have just enough clearance to remain in place when they are pressed in. I soldered the middle conductor for each switch while ensuring they remained perfectly aligned and then put the PC Board on my soldering bench to solder the remaining conductors.
+
+![IMG_0418](https://github.com/awasson/AVI-ELF-II/assets/2935397/dc8d8b5c-de83-4dcf-9b8f-f9946ec9d914)
 
 ## Final Checkout and Testing
 (in progress)
