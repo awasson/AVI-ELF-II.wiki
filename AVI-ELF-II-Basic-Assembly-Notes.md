@@ -125,7 +125,9 @@ Below is an example of the key switches mounted directly on the PC Board.
 
 ![IMG_0412](https://github.com/awasson/AVI-ELF-II/assets/2935397/5e07bdce-278d-4223-ab90-587f5abe3ad5)
 
-In this example build, we are installing the keypad on the daughter board.    
+In this example build, we are installing the keypad on a raised daughter board that will connect to the five 4-pin headers.    
+
+![IMG_0414](https://github.com/awasson/AVI-ELF-II/assets/2935397/af8b11c3-ca54-4dec-9357-891baed6fe7c)
 
 ### 15 - Switches for Run, Load & Memory Protect
 (in progress)
