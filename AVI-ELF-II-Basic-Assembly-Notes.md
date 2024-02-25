@@ -106,8 +106,10 @@ The four jacks that manage video, cassette in/out and power are up next. If you 
 
 ![IMG_0407](https://github.com/awasson/AVI-ELF-II/assets/2935397/360d8f2f-50c3-4eea-8c81-f5919c225d6d)
 
-### 12 - Electrolytic/Tantalum Capacitors
-(in progress)
+### 12 - Electrolytic Capacitors
+Next, place and solder the 4 electrolytic capacitors onto the board. C1, C8 & C12 are likely going to be the same height and can be placed and soldered at the same time. C2, the 1000uF capacitor is likely larger than the other three and will be easier to place and solder after the shorter three capacitors. 
+
+![IMG_0410](https://github.com/awasson/AVI-ELF-II/assets/2935397/a0a40f3b-9d3d-419e-bae9-fd4db8df2d31)
 
 ### 13 - Crystal if not socketed
 If you are soldering the crystal directly into the board, now is as good a time as any to do so. If you are socketing the crystal, you can wait to do that when you install all of the IC's and begin check it out and testing.
