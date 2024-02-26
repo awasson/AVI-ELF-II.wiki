@@ -150,6 +150,40 @@ If your tests confirm the above assertions, flip the power switch off, unplug th
 ![IMG_0419](https://github.com/awasson/AVI-ELF-II/assets/2935397/c57d9aab-00ce-4aa4-9681-4d86b3b45157)
 
 ## Test Programs
+
+**Now that you have your own fully functioning AVI ELF II Rev D Variant, here are a few short programs to test it out.**
+
+### A Simple Hexadecimal Counter 
+The following program counts from 00-FF and displays the results in the data displays. It uses 3 of the 16 general purpose registers to handle counting, a delay to slow the count to human speed (about one digit per second) and a register to pass the count to the data displays. 
+
+To program your AVI ELF II  to run this program turn the power on for the ELF II, make sure that the Run and Memory Protect toggles are flipped down (off), flip the Load toggle up and begin entering the program. The column on the left is a reference of the Address space that this program instructions reside in. The two digit codes to the right are the instructions. Enter each two digit instruction and then press the Input key to load it into the program RAM. 
+
+After you have loaded the program completely, it is a good idea to check that you have entered it correctly. To do so, you will reset the computer and put it into memory protect mode to step through the program. 
+
+Flip the Load toggle down so that all three toggle switches are in the down position. Then, flip the Memory Protect toggle up and the Load toggle up. Press the input key to step through the contents of the program memory. If you are happy with the contents of the program, flip the Memory Protect and the Load toggles down to reset the computer and flip the Run toggle up. If everything is entered correctly, you will see the computer count from 00-FF.
+
+0000 F8 FF
+0002 A7
+0003 F8 00
+0005 A9
+0006 F8 40
+0008 B9
+0009 17
+000A 87
+000B 58
+000C E8
+000D 64
+000E 28
+000F 99
+0010 CE
+0011 C4
+0012 C2
+0013 30 03
+0015 29
+0016 30 0F
+
+
+
 (In progress. To be continued...)
 
 
