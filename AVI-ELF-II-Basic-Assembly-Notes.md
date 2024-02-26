@@ -180,9 +180,7 @@ To program your AVI ELF II  to run this program turn the power on for the ELF II
 0016 30 0F
 
 **Check your work**\
-After you have loaded the program completely, it is a good idea to check that you have entered it correctly. To do so, you will reset the computer and put it into memory protect mode to step through the program. 
-
-Flip the Load toggle down so that all three toggle switches are in the down position. Then, flip the Memory Protect toggle up and the Load toggle up. Press the input key to step through the contents of the program memory. 
+After you have loaded the program completely, it is a good idea to check that you have entered it correctly. To do so, you will reset the computer and put it into memory protect mode to step through the program. Flip the Load toggle down so that all three toggle switches are in the down position. Then, flip the Memory Protect toggle up and the Load toggle up. Press the input key to step through the contents of the program memory. 
 
 **Run the program**\
 If you are happy with the contents of the program, flip the Memory Protect and the Load toggles down to reset the computer and flip the Run toggle up. If everything is entered correctly, you will see the computer count from 00-FF.
