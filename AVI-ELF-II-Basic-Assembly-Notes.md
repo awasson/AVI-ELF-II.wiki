@@ -176,7 +176,7 @@ To program your AVI ELF II  to run this program turn the power on for the ELF II
 0012 C2\
 0013 30 03\
 0015 29\
-0016 30 0F\
+0016 30 0F
 
 After you have loaded the program completely, it is a good idea to check that you have entered it correctly. To do so, you will reset the computer and put it into memory protect mode to step through the program. 
 
