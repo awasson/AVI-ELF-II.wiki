@@ -158,6 +158,7 @@ The following program counts from 00-FF and displays the results in the data dis
 
 To program your AVI ELF II  to run this program turn the power on for the ELF II, make sure that the Run and Memory Protect toggles are flipped down (off), flip the Load toggle up and begin entering the program. The column on the left is a reference of the Address space that this program instructions reside in. The two digit codes to the right are the instructions. Enter each two digit instruction and then press the Input key to load it into the program RAM.
 
+**Instructions**\
 0000 F8 FF\
 0002 A7\
 0003 F8 00\
@@ -178,9 +179,13 @@ To program your AVI ELF II  to run this program turn the power on for the ELF II
 0015 29\
 0016 30 0F
 
+**Check your work**\
 After you have loaded the program completely, it is a good idea to check that you have entered it correctly. To do so, you will reset the computer and put it into memory protect mode to step through the program. 
 
-Flip the Load toggle down so that all three toggle switches are in the down position. Then, flip the Memory Protect toggle up and the Load toggle up. Press the input key to step through the contents of the program memory. If you are happy with the contents of the program, flip the Memory Protect and the Load toggles down to reset the computer and flip the Run toggle up. If everything is entered correctly, you will see the computer count from 00-FF.
+Flip the Load toggle down so that all three toggle switches are in the down position. Then, flip the Memory Protect toggle up and the Load toggle up. Press the input key to step through the contents of the program memory. 
+
+**Run the program**\
+If you are happy with the contents of the program, flip the Memory Protect and the Load toggles down to reset the computer and flip the Run toggle up. If everything is entered correctly, you will see the computer count from 00-FF.
 
 (In progress. To be continued...)
 
