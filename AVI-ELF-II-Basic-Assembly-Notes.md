@@ -147,8 +147,9 @@ If your tests confirm the above assertions, flip the power switch off, unplug th
 
 (In progress. To be continued...)
 
+Final checkout completed. Up and running!!
 
-
+![IMG_0419](https://github.com/awasson/AVI-ELF-II/assets/2935397/c57d9aab-00ce-4aa4-9681-4d86b3b45157)
 
 
 
