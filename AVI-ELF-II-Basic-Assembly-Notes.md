@@ -145,11 +145,11 @@ Without any of the integrated circuits installed, plug in your DC adapter; an 8 
 
 If your tests confirm the above assertions, flip the power switch off, unplug the power supply and populate the board with the integrated circuits from the bill of materials, taking special care to insert the correct components and their correct orientation for pin 1 of each device. 
 
-(In progress. To be continued...)
-
-Final checkout completed. Up and running!!
+**Final checkout completed. Up and running!!**
 
 ![IMG_0419](https://github.com/awasson/AVI-ELF-II/assets/2935397/c57d9aab-00ce-4aa4-9681-4d86b3b45157)
+
+(In progress. To be continued...)
 
 
 
