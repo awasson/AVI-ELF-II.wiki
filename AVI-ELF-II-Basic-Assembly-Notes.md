@@ -162,7 +162,7 @@ After you have loaded the program completely, it is a good idea to check that yo
 
 Flip the Load toggle down so that all three toggle switches are in the down position. Then, flip the Memory Protect toggle up and the Load toggle up. Press the input key to step through the contents of the program memory. If you are happy with the contents of the program, flip the Memory Protect and the Load toggles down to reset the computer and flip the Run toggle up. If everything is entered correctly, you will see the computer count from 00-FF.
 
-0000 F8 FF
+0000 F8 FF/
 0002 A7
 0003 F8 00
 0005 A9
