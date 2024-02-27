@@ -161,13 +161,6 @@ The AVI ELF II Rev D Variant has 5 Jumpers at the bottom of the board. It is som
 **Final checkout completed. Up and running!!**
 
 ![IMG_0419](https://github.com/awasson/AVI-ELF-II/assets/2935397/c57d9aab-00ce-4aa4-9681-4d86b3b45157)
-
-## A short Course in Programming
-Learn how to program your AVI ELF II Rev D Variant through the lessons in the [Short Course in Programming by Tom Pittman](http://www.cosmacelf.com/publications/books/short-course-in-programming.html).
-
-## More Internet Resources
-
-Here are [A few simple programs to exercise the AVI ELF II](http://madrona.ca/e/cosmacElf/programs.html) that I found on the Internet.
  
 ## Test Programs
 
@@ -204,6 +197,13 @@ After you have loaded the program completely, it is a good idea to check that yo
 
 **Run the program**\
 If you are happy with the contents of the program, flip the Memory Protect and the Load toggles down to reset the computer and flip the Run toggle up. If everything is entered correctly, you will see the computer count from 00-FF.
+
+## A short Course in Programming
+Learn how to program your AVI ELF II Rev D Variant through the lessons in the [Short Course in Programming by Tom Pittman](http://www.cosmacelf.com/publications/books/short-course-in-programming.html).
+
+## More Internet Resources
+
+Here are [A few simple programs to exercise the AVI ELF II](http://madrona.ca/e/cosmacElf/programs.html) that I found on the Internet.
 
 Happy Computing!!
 
