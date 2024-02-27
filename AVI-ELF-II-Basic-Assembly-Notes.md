@@ -169,6 +169,8 @@ Learn how to program your AVI ELF II Rev D Variant through the lessons in the [S
 
 **Now that you have your own fully functioning AVI ELF II Rev D Variant, here are a few short programs to test it out.**
 
+Here are [A few simple programs to exercise the AVI ELF II Rev D Variant.](http://madrona.ca/e/cosmacElf/programs.html)
+
 ### A Simple Hexadecimal Counter 
 The following program counts from 00-FF and displays the results in the data displays. It uses 3 of the 16 general purpose registers to handle counting, a delay to slow the count to human speed (about one digit per second) and a register to pass the count to the data displays. 
 
