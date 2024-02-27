@@ -203,7 +203,7 @@ After you have loaded the program completely, it is a good idea to check that yo
 **Run the program**\
 If you are happy with the contents of the program, flip the Memory Protect and the Load toggles down to reset the computer and flip the Run toggle up. If everything is entered correctly, you will see the computer count from 00-FF.
 
-(In progress. To be continued...)
+Happy Computing!!
 
 
 
