@@ -145,6 +145,19 @@ Without any of the integrated circuits installed, plug in your DC adapter; an 8 
 
 If your tests confirm the above assertions, flip the power switch off, unplug the power supply and populate the board with the integrated circuits from the bill of materials, taking special care to insert the correct components and their correct orientation for pin 1 of each device. 
 
+### Set Your Jumpers
+The AVI ELF II Rev D Variant has 5 Jumpers at the bottom of the board. It is somewhat important to have them configured correctly to use the AVI ELF II as a classic ELF type computer with the Pixie Graphics chip for video output. 
+
+**J4** which is located just above the 74HC74 is used for expansion boards such as the Netronics Giant Board. For standard use, the jumper needs to be in the lowest position and positioned vertically.  
+
+**J3** (Display off) & **J7** (Synch) are located just below the Pixie Graphics chip (CDP1861). J3 needs to have a jumper from the left pin to the center pin. J7 has worked best for me with a jumper across the two pins but that may just be be my monitor. 
+
+**J11** located on the bottom far left should bridge the center and top pin.
+
+**J9** does not need a jumper for a non-expanded system. 
+
+![IMG_0418 2](https://github.com/awasson/AVI-ELF-II/assets/2935397/e3cbe30a-b642-48aa-8e3d-efd63eb2b3a2)
+
 **Final checkout completed. Up and running!!**
 
 ![IMG_0419](https://github.com/awasson/AVI-ELF-II/assets/2935397/c57d9aab-00ce-4aa4-9681-4d86b3b45157)
@@ -152,7 +165,6 @@ If your tests confirm the above assertions, flip the power switch off, unplug th
 ## A short Course in Programming
 Learn how to program your AVI ELF II Rev D Variant through the lessons in the [Short Course in Programming by Tom Pittman](http://www.cosmacelf.com/publications/books/short-course-in-programming.html).
  
-
 ## Test Programs
 
 **Now that you have your own fully functioning AVI ELF II Rev D Variant, here are a few short programs to test it out.**
