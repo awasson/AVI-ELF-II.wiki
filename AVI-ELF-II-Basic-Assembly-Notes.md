@@ -10,7 +10,7 @@ Please download the [AVI ELF II Bill of Materials Excel spreadsheet](https://git
 We suggest that all integrated circuits for the ELF II main board are installed with high quality sockets. We have assembled many prototype boards for this project and have found that "cheap" turned pin machine sockets have failed us on more than one occasion and caused us to troubleshoot problems that ended up being directly the result of faulty sockets. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail. 
 
 ### Triangular End Pieces 
-The Original Netronics ELF II kit was shipped with wooden triangular end pieces that attached to the main board with four screws. During assembly it will be handy to make a set of these triangular pieces and attach them to the bare PC board so that you have a way to hold the board off the table top when you place you components for soldering. The triangular pieces have the following dimensions: 1/2 inch wide veneered Wood 2-3/4 inches tall by 7 inches long with an 1/8 inch bevel on the very front tip so it's not sharp down to a point. The hypotenuse of the trangle is attached to the PC board and measures approximately 7-1/2 inches long.
+The Original Netronics ELF II kit was shipped with wooden triangular end pieces that attached to the main board with four screws. During assembly it will be handy to make a set of these triangular pieces and attach them to the bare PC board so that you have a way to hold the board off the table top when you place your components for soldering. The triangular pieces have the following dimensions: 1/2 inch wide veneered Wood 2-3/4 inches tall by 7 inches long with an 1/8 inch bevel on the very front tip so it's not sharp down to a point. The hypotenuse of the trangle is attached to the PC board and measures approximately 7-1/2 inches long.
 
 **Note:** You will need to slightly notch the left side triangular piece to clear J11 and C4. During this example build, I only installed the right side triangle and then added the left side after J11 and C4 had been installed.
 
@@ -23,7 +23,7 @@ The AVI ELF II Main Board was designed to provide several options for displaying
 1. HP5082-7740 7-segment LED displays. These are the LED displays that shipped with the original Netronics ELF II kit. These displays are no longer in production but they can be found on EBay and a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts. 
 2. HP5082-7340 dot matrix LED displays. These were used in the original Popular Electronics ELF Computer construction articles. Like the 7-segment LED displays above, these displays are no longer in production but they can be found on EBay and a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts.  
 
-**Two additional options are available through the addition of plug in display cards:** 
+**Two additional options are available through the addition of plug-in display cards:** 
 1. A TIL311 dot matrix LED display card can be assembled, which then plugs into a set of 4 headers just in front of the keyboard. The board uses Texas Instruments TIL311 dot matrix displays that are no longer commonly available but they can be readily acquired from numerous ventors on EBay and through a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts, such as Jameco Electronics. You can [download the Gerber files for the TIL311 Dsiplay Board here](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/TIL311-Display/TIL311-Display-gerbers.zip) to have the board made up at one of the available PCB fabricators.
 2. A modern dot matrix display card can be assembled and plugged in to the main board providing address and data values. The card uses parts from Pic Micro, MAXIM and easily acquired LITEKEY dot matrix displays.
 
@@ -81,7 +81,7 @@ The number of sockets to install will be determined by the display option you ha
 ![IMG_0400 2](https://github.com/awasson/AVI-ELF-II/assets/2935397/c0292f9b-8657-4267-bfaf-3ca833d111d2)
 
 ### 6 - Socket for Crystal (optional)
-In my builds I have socketed the clock crystal so that I can swap it out with different crystals if I need to. I created a socket for my board by sacrificing an 8 pin turned pin machine socket, removing a bank of 4 conductors, spliting it into a pair of 2-pin sockets and soldering them into the 4 holes that are available for the clock crystal.
+In my builds I have socketed the clock crystal so that I can swap it out with different crystals if I need to. I created a socket for my board by sacrificing an 8 pin turned pin machine socket, removing a bank of 4 conductors, splitting it into a pair of 2-pin sockets and soldering them into the 4 holes that are available for the clock crystal.
 
 <img width="75%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/2f1d5ad9-1ff8-4658-9a34-f3db55aeaef5">
 
@@ -136,7 +136,7 @@ In this example build, we are installing the keypad on a raised daughter board t
 ### 15 - Switches for Run, Load & Memory Protect
 Providing you have installed the key switches directly to the AVI ELF II Rev D Variant PC Board or to a raised keypad daughter board, the last components to install are the three toggle switches for Run, Load & Memory Protect. 
 
-It is extremely helpful to have the triangular side piece installed at this point (as mentioned at the top of the page) so that you can insert the switches and use the right angle of the triangle to support the PC Board vertically while you solder the switches in place. FOr this example build, I found the most effective technique was to press the switches into place; the fit of the switches recommended in the bill of materials spreadsheet have just enough clearance to remain in place when they are pressed in. I soldered the middle conductor for each switch while ensuring they remained perfectly aligned and then put the PC Board on my soldering bench to solder the remaining conductors.
+It is extremely helpful to have the triangular side piece installed at this point (as mentioned at the top of the page) so that you can insert the switches and use the right angle of the triangle to support the PC Board vertically while you solder the switches in place. For this example build, I found the most effective technique was to press the switches into place; the fit of the switches recommended in the bill of materials spreadsheet have just enough clearance to remain in place when they are pressed in. I soldered the middle conductor for each switch while ensuring they remained perfectly aligned and then put the PC Board on my soldering bench to solder the remaining conductors.
 
 ![IMG_0418](https://github.com/awasson/AVI-ELF-II/assets/2935397/dc8d8b5c-de83-4dcf-9b8f-f9946ec9d914)
 
