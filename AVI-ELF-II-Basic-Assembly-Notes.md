@@ -48,7 +48,9 @@ The majority of the resistors and diodes has the exact same lead spacing which i
 * R15 is an outlier and does not share the same lead length as the others. 
 
 ### 1 - Diodes
-Our build methodology begins with installing the 16 diodes (12-1N914, 1-1N4001, 3-1N5819). Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
+Our build methodology begins with installing the 16 diodes; 12-1N914, 1-1N4001, 3-1N5819. Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
+
+**Note:** If 1N914 diodes are unavailable, for our purposes, 1N4148 diodes are a suitable substitute.
   
 ![IMG_0388](https://github.com/awasson/AVI-ELF-II/assets/2935397/23f0ab5a-01b3-4411-a42b-6af4e1a99c46)
 
