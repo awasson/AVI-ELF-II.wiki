@@ -27,9 +27,9 @@ The AVI ELF II Main Board was designed to provide several options for displaying
 
 **Two additional options are available through the addition of plug-in display cards:** 
 1. A TIL311 dot matrix LED display card can be assembled, which then plugs into a set of 4 headers just in front of the keyboard. The board uses Texas Instruments TIL311 dot matrix displays that are no longer commonly available but they can be readily acquired from numerous ventors on EBay and through a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts, such as Jameco Electronics. 
-* [Download the Gerber files for the TIL311 Dsiplay Board here](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/TIL311-Display/TIL311-Display-gerbers.zip) to have the board made up at one of the available PCB fabricators.
+   * [Download the Gerber files for the TIL311 Dsiplay Board here](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/TIL311-Display/TIL311-Display-gerbers.zip) to have the board made up at one of the available PCB fabricators.
 2. A modern dot matrix display card can be assembled and plugged in to the main board providing address and data values. The card uses parts from Pic Micro, MAXIM and easily acquired LITEKEY dot matrix displays.
-* [Download the Gerber files for the Modern Dot-matrix Display Board here  ](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2DISPLAYMAX7219/AVIELF2DISPLAYMAX7219-Gerbers.zip) to have the board made up at one of the available PCB fabricators.
+   * [Download the Gerber files for the Modern Dot-matrix Display Board here  ](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2DISPLAYMAX7219/AVIELF2DISPLAYMAX7219-Gerbers.zip) to have the board made up at one of the available PCB fabricators.
 
 _**The board in this example build will use the original HP5082-7740 7-segment LED displays which were purchased as new old stock from a US EBay vendor.**_
 
