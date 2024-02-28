@@ -27,9 +27,9 @@ The AVI ELF II Main Board was designed to provide several options for displaying
 
 **Two additional options are available through the addition of plug-in display cards:** 
 1. A TIL311 dot matrix LED display card can be assembled, which then plugs into a set of 4 headers just in front of the keyboard. The board uses Texas Instruments TIL311 dot matrix displays that are no longer commonly available but they can be readily acquired from numerous ventors on EBay and through a variety of electronics vendors that specialize in new old stock or reconditioned vintage parts, such as Jameco Electronics. 
-* [download the Gerber files for the TIL311 Dsiplay Board here](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/TIL311-Display/TIL311-Display-gerbers.zip) to have the board made up at one of the available PCB fabricators.
+* [Download the Gerber files for the TIL311 Dsiplay Board here](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/TIL311-Display/TIL311-Display-gerbers.zip) to have the board made up at one of the available PCB fabricators.
 2. A modern dot matrix display card can be assembled and plugged in to the main board providing address and data values. The card uses parts from Pic Micro, MAXIM and easily acquired LITEKEY dot matrix displays.
-* [download the Gerber files for the Modern Dot-matrix Display Board here  ](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2DISPLAYMAX7219/AVIELF2DISPLAYMAX7219-Gerbers.zip) to have the board made up at one of the available PCB fabricators.
+* [Download the Gerber files for the Modern Dot-matrix Display Board here  ](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2DISPLAYMAX7219/AVIELF2DISPLAYMAX7219-Gerbers.zip) to have the board made up at one of the available PCB fabricators.
 
 _**The board in this example build will use the original HP5082-7740 7-segment LED displays which were purchased as new old stock from a US EBay vendor.**_
 
@@ -38,8 +38,10 @@ The hex keypad on the AVI ELF II Rev D Variant uses 16 normally open SPST push b
 
 You will need to supply your own MX type keycaps for the 16 keys (A-F), plus the input key. There is no lack of suppliers to provide the keycaps. We recommend using **XDA profile keycaps** as they are consistently shaped without a slant in any direction. Reasonably priced MX type keycaps can be found on Amazon.   
 
-#### Raised Keyboard
- **Note:** Cherry MX type push button switches are lower than the original "stackpole" push button switches used on the Netronics ELF II, so we have provided an option to raise the key switches if that is your preference. If you intend to install your AVI ELF II Rev D Variant board in a Netronics ELF II case or a replica of the Netronics ELF II case, then you will want to raise the keyboard to approximate the original keypad's height. This is done by installing the key switches on a keypad daughter board that plugs in to five 4-pin headers that are on the perimeter of the main board's keypad footprint. You can download [the Gerber files for the raised the keyboard daughter card here](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2KEYBOARD/AVIELF2KEYBOARD-Gerbers.zip) to have the board made up at one of the available PCB fabricators.
+ **Raised Keyboard**\
+Cherry MX type push button switches are lower than the original "stackpole" push button switches used on the Netronics ELF II, so we have provided an option to raise the key switches if that is your preference. If you intend to install your AVI ELF II Rev D Variant board in a Netronics ELF II case or a replica of the Netronics ELF II case, then you will want to raise the keyboard to approximate the original keypad's height. This is done by installing the key switches on a keypad daughter board that plugs in to five 4-pin headers that are on the perimeter of the main board's keypad footprint. 
+
+[Download the Gerber files for the raised the keyboard daughter card here](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2KEYBOARD/AVIELF2KEYBOARD-Gerbers.zip) to have the board made up at one of the available PCB fabricators.
 
 ## Board Assembly
 ### Start Small
