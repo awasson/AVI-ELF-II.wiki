@@ -4,4 +4,6 @@ Within the AVI ELF II Build Wiki we will document the build process for ease of 
 
 [Basic AVI ELF II Assembly Notes](https://github.com/awasson/AVI-ELF-II/wiki/AVI-ELF-II-Basic-Assembly-Notes)
 
+[Hyperboard Expansion Card Assembly Notes](https://github.com/awasson/AVI-ELF-II/wiki/Hyperboard-Expansion-Card-Assembly-Notes)
+
 More to come soon...
