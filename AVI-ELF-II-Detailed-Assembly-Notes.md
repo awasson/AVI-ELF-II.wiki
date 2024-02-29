@@ -215,7 +215,9 @@ The next program will introduce a delay to allow you to see it blink off and the
 ### Slow Blink
 This program is from Tom Pittman's Short Course in Programming and it employs some clever uses of skip instructions to count from 00-FF as a delay between off and on states of the LED. 
 
-The first instruction **91**, checks Register 1 to see what the count is. The next instruction **CE** is a long skip if the count is zero. This means it will skip the two following instruction, **7A** (turn Q-LED off) and **38** (skip one instruction) if the count is zero. The long skip occurs once every 256 increments. The instruction after the long skip is **7B** which turns the Q-LED on. The following instruction **11** increments the counter in Register 1 and the last instruction, **30** jumps to the address **00**.
+The first instruction **91**, checks Register 1 to see what the count is. The next instruction **CE** is a long skip if the count is zero. This means it will skip the two following instruction, **7A** (turn Q-LED off) and **38** (skip one instruction) if the count is zero. The long skip occurs once every 256 increments. The instruction after the long skip is **7B** which turns the Q-LED on. The following instruction **11** increments the counter in Register 1 and the last instruction, **30** jumps to the address **00** to start the process over again. 
+
+For 255 loops of the program the CPU will check the R1 register, execute the **7A** instruction to turn the Q-LED off, skip the **7B** instruction to turn the Q-LED on, increment the counter in R1 and loop back to repeat the process. Every 1/256 loops, it will skip the **7A** instruction and the skip instruction to then execute **7B** to turn the Q-LED on, increment the timer in R1 and then loop back to repeat the process. It will continue this until you toggle the run switch off or turn off the computer. 
 
 Enter this program using the programming steps discussed above and when you run the program the Q-LED should blink off and on slowly enough for you to see both states easily.
 
