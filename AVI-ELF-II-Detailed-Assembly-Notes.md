@@ -200,7 +200,7 @@ In order to Run your program perform the following steps.
 * Toggle the RUN switch up. 
 If you have entered a program, your program should now be running. To stop your program, toggle the RUN switch down (off). 
 
-The following are some demonstration programs. Use the directions about to reset your AVI ELF II into reset and then LOAD the programs below. The column on the left is a reference of the Address space that this program instructions reside in. The two digit codes to the right are the instructions. Enter each two digit instruction and then press the Input key to load it into the program RAM.
+The following are some demonstration programs. Use the directions above to LOAD, REVIEW and RUN the programs below. The column on the left is a reference of the Address space that this program instructions reside in. The two digit codes to the right are the instructions. Enter each two digit instruction and then press the Input key to load it into the program RAM.
 
 ### Turn the Q-LED On/Off
 The following program will put the CPU into a loop where it turns the Q-LED off and then on, repeatedly. It will run at full speed so it will simply look like the LED is on. The first instruction **7A** turns the Q-LED off. The second instruction **7B** turns the Q-LED on. The third instruction **30** tells the CPU to jump to the next address which is the start of the program at **00**. Enter the following listing, then flip LOAD off and RUN on. The Q-LED will turn off and on at full speed, appearing to be solidly on. 
