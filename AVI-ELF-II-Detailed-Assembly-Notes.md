@@ -182,15 +182,15 @@ In order to program your AVI ELF II, you will need to know how to Enter, Inspect
 * Turn the power on for the ELF II and note that the power LED is illuminated and the data displays are lit. The values that show in the data displays aren't relevant as we will be entering a new program. 
 * Make sure that all three toggles for RUN, LOAD and MEMORY PROTECT are toggled in the off (down) position. This is the reset position. 
 * Toggle the LOAD switch up. 
-* To enter code from a program listing, use the keypad to enter a pair of hexadecimal characters from 0-F and press the "I" input key. Upon pressing the input key, the characters that you just entered will be shown in the LED data displays and they will be stored in the computers program memory (RAM).
+* To enter code from a program listing, use the keypad to enter a pair of hexadecimal characters from 0-F and press the "I", input key. Upon pressing the input key, the characters that you just entered will be shown in the LED data displays and they will be stored in the computers program memory (RAM).
 * As a test, use the keypad to enter pairs of of the 16 hexadecimal characters starting with zero: 00, 11, 22, 33, ... until you reach FF. 
 * Flip the LOAD toggle off to take the AVI ELF II out of programming mode. In the next section, you will inspect what you just entered. 
 
 **Inspect Your Program**
 
 It is often helpful to step through your program to inspect it and make sure that you haven't made any mistakes. To inspect the series of codes that you just entered, perform the following steps:
-* Make sure that RUN, LOAD and MEMORY PROTECT toggled in the off position. This puts the ELF II in the reset state with the address register at 00.
-* Toggle the MEMORY PROTECT switch up and the LOAD switch up. MEMORY PROTECT will prevent you from overwriting your program while it is in load position while you review your program.
+* Make sure that RUN, LOAD and MEMORY PROTECT toggled in the off position. This puts the ELF II in the reset state, with the address register at 00.
+* Toggle the MEMORY PROTECT switch up and the LOAD switch up. MEMORY PROTECT will prevent you from overwriting your program, while you review your program.
 * Press the Input button to review all of the keystrokes you entered in the previous section, in the order that you  entered them. 
 
 **Run Your Program**
