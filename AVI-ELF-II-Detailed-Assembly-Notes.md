@@ -189,14 +189,14 @@ In order to program your AVI ELF II, you will need to know how to Enter, Inspect
 **Inspect Your Program**
 
 It is often helpful to step through your program to inspect it and make sure that you haven't made any mistakes. To inspect the series of codes that you just entered, perform the following steps:
-* Make sure that RUN, LOAD and MEMORY PROTECT toggled in the off position. This puts the ELF II in the reset state, with the address register at 00.
+* Make sure that RUN, LOAD and MEMORY PROTECT are toggled in the off position. This puts the ELF II in the reset state, with the address register at 00.
 * Toggle the MEMORY PROTECT switch up and the LOAD switch up. MEMORY PROTECT will prevent you from overwriting your program, while you review your program.
 * Press the Input button to review all of the keystrokes you entered in the previous section, in the order that you  entered them. 
 
 **Run Your Program**
 
 In order to Run your program perform the following steps. 
-* Make sure that RUN, LOAD and MEMORY PROTECT toggled in the off position. This puts the ELF II in the reset state with the address register at 00.
+* Make sure that RUN, LOAD and MEMORY PROTECT are toggled in the off position. This puts the ELF II in the reset state with the address register at 00.
 * Toggle the RUN switch up. 
 If you have entered a program, your program should now be running. To stop your program, toggle the RUN switch down (off). 
 
