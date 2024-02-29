@@ -1,5 +1,5 @@
 ## Assembly Manual
-[IMAGE]
+![AVI ELF II Hyperboard](https://github.com/awasson/AVI-ELF-II/blob/405d921a34424872bf8621133416137167c9e23d/notes/Hyperboard/AVIELF2HYPERBOARD.jpg)
 
 **This page documents the detailed assembly notes for building the AVI ELF II Hyperboard Expansion Card**. 
 
