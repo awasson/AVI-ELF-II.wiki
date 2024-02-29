@@ -217,6 +217,15 @@ From Tom Pittman's Short Course in Programming
 
 In Progress... 
 
+0000 91\
+0001 CE\
+0002 7A\
+0003 38\
+0004 7B\
+0005 11\
+0006 30\
+0007 00
+
 ### A Simple Hexadecimal Counter 
 The following program counts from 00-FF and displays the results in the data displays. It uses 3 of the 16 general purpose registers to handle counting, a delay to slow the count to human speed (about one digit per second) and a register to pass the count to the data displays. 
 
