@@ -212,6 +212,11 @@ The following program will put the CPU into a loop where it turns the Q-LED off 
 
 The next program will introduce a delay to allow you to see it blink off and then on.
 
+### Slow Blink
+From Tom Pittman's Short Course in Programming
+
+In Progress... 
+
 ### A Simple Hexadecimal Counter 
 The following program counts from 00-FF and displays the results in the data displays. It uses 3 of the 16 general purpose registers to handle counting, a delay to slow the count to human speed (about one digit per second) and a register to pass the count to the data displays. 
 
