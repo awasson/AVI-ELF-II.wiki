@@ -197,8 +197,8 @@ It is often helpful to step through your program to inspect it and make sure tha
 
 In order to Run your program perform the following steps. 
 * Make sure that RUN, LOAD and MEMORY PROTECT toggled in the off position. This puts the ELF II in the reset state with the address register at 00.
-* Toggle up the RUN switch. 
-If you have entered a program, your program should now be running. To stop your program, toggle the RUN switch off. 
+* Toggle the RUN switch up. 
+If you have entered a program, your program should now be running. To stop your program, toggle the RUN switch down (off). 
 
 The following are some demonstration programs. Use the directions about to reset your AVI ELF II into reset and then LOAD the programs below. The column on the left is a reference of the Address space that this program instructions reside in. The two digit codes to the right are the instructions. Enter each two digit instruction and then press the Input key to load it into the program RAM.
 
