@@ -213,9 +213,11 @@ The following program will put the CPU into a loop where it turns the Q-LED off 
 The next program will introduce a delay to allow you to see it blink off and then on.
 
 ### Slow Blink
-From Tom Pittman's Short Course in Programming
+This program is from Tom Pittman's Short Course in Programming and it employs some clever uses of skip instructions to count from 00-FF as a delay between on states of the LED. 
 
-In Progress... 
+The first instruction **91**, checks Register 1 to see what the count is. The next instruction **CE** is a long skip if the count is zero. This means it will skip the two following instruction, **7A** (turn Q-LED off) and **38** (skip one instruction) if the count is zero. The long skip occurs once every 256 increments. The instruction after the long skip is **7B** which turns the Q-LED on. The following instruction **11** increments the counter in Register 1 and the last instruction, **30** jumps to the address **00**.
+
+Enter this program using the programming steps discussed above and when you run the program the Q-LED should blink off and on slowly enough for you to see both states easily.
 
 0000 91\
 0001 CE\
