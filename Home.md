@@ -5,7 +5,7 @@ Within the AVI ELF II Build Wiki we have documented the build process for ease o
 **The AVI ELF II Rev D Variant Main Board**\
 [Basic AVI ELF II Assembly Notes](https://github.com/awasson/AVI-ELF-II/wiki/AVI-ELF-II-Basic-Assembly-Notes)
 
-**The Hyperboard Expansion Card** (32K RAM, 32K ROM, Serial, I/O, Tape backup)\
-[Hyperboard Expansion Card Assembly Notes](https://github.com/awasson/AVI-ELF-II/wiki/Hyperboard-Expansion-Card-Assembly-Notes)
+**The AVI Hyperboard Expansion Card** (32K RAM, 32K ROM, Serial, I/O, Tape backup)\
+[AVI Hyperboard Expansion Card Assembly Notes](https://github.com/awasson/AVI-ELF-II/wiki/AVI-Hyperboard-Expansion-Card-Assembly-Notes)
 
 More to come soon...
