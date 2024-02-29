@@ -175,10 +175,45 @@ The AVI ELF II Rev D Variant has 5 Jumpers at the bottom of the board. It is som
 
 **Now that you have your own fully functioning AVI ELF II Rev D Variant, here are a few short programs to test it out.**
 
+### How to Enter, Inspect and Run Programs
+In order to program your AVI ELF II, you will need to know how to Enter, Inspect (step through the instruction) and Run your Programs.
+
+**To Enter code**
+* Turn the power on for the ELF II and note that the power LED is illuminated and the data displays are lit. The values that show in the data displays aren't relevant as we will be entering a new program. 
+* Make sure that all three toggles for RUN, LOAD and MEMORY PROTECT are toggled in the off (down) position. 
+* Toggle the LOAD switch up. 
+* To enter code from a program listing, use the keypad to enter a pair of hexadecimal characters from 0-F and press the "I" input key. Upon pressing the input key, the characters that you just entered will be shown in the LED data displays and they will be stored in the computers program memory (RAM).
+* As a test, use the keypad to enter pairs of of the 16 hexadecimal characters starting with zero: 00, 11, 22, 33, ... until you reach FF. 
+* Flip the LOAD toggle off to take the AVI ELF II out of programming mode. In the next section, you will inspect what you just entered. 
+
+**Inspect Your Program**
+
+It is often helpful to step through your program to inspect it and make sure that you haven't made any mistakes. To inspect the series of codes that you just entered, perform the following steps:
+* Make sure that RUN, LOAD and MEMORY PROTECT toggled in the off position. This puts the ELF II in the reset state with the address register at 00.
+* Toggle the MEMORY PROTECT switch up and the LOAD switch up. MEMORY PROTECT will prevent you from overwriting your program while it is in load position while you review your program.
+* Press the Input button to review all of the keystrokes you entered in the previous section, in the order that you  entered them. 
+
+**Run Your Program**
+
+In order to Run your program perform the following steps. 
+* Make sure that RUN, LOAD and MEMORY PROTECT toggled in the off position. This puts the ELF II in the reset state with the address register at 00.
+* Toggle up the RUN switch. 
+If you have entered a program, your program should now be running. To stop your program, toggle the RUN switch off. 
+
+The following are some demonstration programs. Use the directions about to reset your AVI ELF II into reset and then LOAD the programs below. The column on the left is a reference of the Address space that this program instructions reside in. The two digit codes to the right are the instructions. Enter each two digit instruction and then press the Input key to load it into the program RAM.
+
+### Turn the Q-LED On/Off
+The following program will put the CPU into a loop where it turns the Q-LED off and then on, repeatedly. It will run at full speed so it will simply look like the LED is on. The first instruction **7A** turns the Q-LED off. The second instruction **7B** turns the Q-LED on. The third instruction **30** tells the CPU to jump to the next address which is the start of the program at **00**. Enter the following listing, then flip LOAD off and RUN on. The Q-LED will turn off and on at full speed, appearing to be solidly on. 
+
+0000 7A\
+0001 7b\
+0002 30\
+0003 00
+
+The next program will introduce a delay to allow you to see it blink off and then on.
+
 ### A Simple Hexadecimal Counter 
 The following program counts from 00-FF and displays the results in the data displays. It uses 3 of the 16 general purpose registers to handle counting, a delay to slow the count to human speed (about one digit per second) and a register to pass the count to the data displays. 
-
-To program your AVI ELF II  to run this program turn the power on for the ELF II, make sure that the Run and Memory Protect toggles are flipped down (off), flip the Load toggle up and begin entering the program. The column on the left is a reference of the Address space that this program instructions reside in. The two digit codes to the right are the instructions. Enter each two digit instruction and then press the Input key to load it into the program RAM.
 
 **Instructions**\
 0000 F8 FF\
