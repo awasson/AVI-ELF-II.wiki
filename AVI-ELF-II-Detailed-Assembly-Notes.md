@@ -238,7 +238,7 @@ Enter this program using the programming steps discussed above and when you run 
 ### Push Button Q-LED
 This is another program from Tom Pittman's Short Course in Programming. In this program if you press the Input key, the Q-LED will illuminate. The program does this by testing the input key to see if it is <ins>not</ins> being pushed and if it is not being pushed it will jump to an address. The listing begins with the familiar **7A** to turn the Q-LED off. Then it executes **3F** which branches to the address **04** in the next instruction if the Input key is not being pressed. Address 04 contains the instruction **30** to branch back to the start. If the instruction **3F** finds that the Input key is being pressed, it does not branch and the instruction **7B** is executed to illuminate the Q-LED. Then the branch instruction **30** is executed to go back to the beginning and check again.    
 
-Enter this program using the programming steps discussed above and when you run the program the Q-LED turn on when you press the input key and should turn off when you release it.
+Enter this program using the programming steps discussed above and when you run the program the Q-LED will turn on when you press the input key and will turn off when you release it.
 
 0000 7A\
 0001 3F\
