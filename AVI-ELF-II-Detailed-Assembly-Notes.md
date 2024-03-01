@@ -178,7 +178,7 @@ The AVI ELF II Rev D Variant has 5 Jumpers at the bottom of the board. It is som
  
 ## Test Programs
 
-**Now that you have your own fully functioning AVI ELF II Rev D Variant, here are a few short programs to test it out.**
+**Now that you have your own fully functioning AVI ELF II Rev D Variant, here are a few short programs to test it out with.**
 
 ### How to Enter, Inspect and Run Programs
 In order to program your AVI ELF II, you will need to know how to Enter, Inspect (step through the instruction) and Run your Programs.
