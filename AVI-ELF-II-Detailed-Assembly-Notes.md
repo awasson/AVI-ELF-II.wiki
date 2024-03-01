@@ -150,6 +150,8 @@ Providing you have installed the key switches directly to the AVI ELF II Rev D V
 
 It is extremely helpful to have the triangular side piece installed at this point (as mentioned at the top of the page) so that you can insert the switches and use the right angle of the triangle to support the PC Board vertically while you solder the switches in place. For this example build, I found the most effective technique was to press the switches into place; the fit of the switches recommended in the bill of materials spreadsheet have just enough clearance to remain in place when they are pressed in. I soldered the middle conductor for each switch while ensuring they remained perfectly aligned and then put the PC Board on my soldering bench to solder the remaining conductors.
 
+**Note:** If you intend to mount your AVI ELF II board to an original Netronics ELF II case or a reproduction case, you will want to slide the switches into the PC Board then mount the board to the case to find the perfect orientation for the switch. You may need to tack one of the pins for each switch in place so that you can orient them correctly in the case and then remove the board to solder the remaining pins. Josh Bensadon, who designed the new AVI ELF II boards, fine tuned the switch footprint locations to get the switches as close to the original to fit well with his authentic Netronics case. 
+
 ![IMG_0418](https://github.com/awasson/AVI-ELF-II/assets/2935397/dc8d8b5c-de83-4dcf-9b8f-f9946ec9d914)
 
 ## Final Checkout and Testing
