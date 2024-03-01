@@ -41,7 +41,12 @@ You will need to supply your own MX type keycaps for the 16 keys (A-F), plus the
  **Raised Keyboard**\
 Cherry MX type push button switches are lower than the original "stackpole" push button switches used on the Netronics ELF II, so we have provided an option to raise the key switches if that is your preference. If you intend to install your AVI ELF II Rev D Variant board in a Netronics ELF II case or a replica of the Netronics ELF II case, then you will want to raise the keyboard to approximate the original keypad's height. This is done by installing the key switches on a keypad daughter board that plugs in to five 4-pin headers that are on the perimeter of the main board's keypad footprint. 
 
-[Download the Gerber files for the raised the keyboard daughter card here](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2KEYBOARD/AVIELF2KEYBOARD-Gerbers.zip) to have the board made up at one of the available PCB fabricators.
+[Download the Gerber files for the raised keyboard daughter card here](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2KEYBOARD/AVIELF2KEYBOARD-Gerbers.zip) to have the board made up at one of the available PCB fabricators.
+
+**VIP Keypad**\
+Another raised keypad option is the VIP Keypad, designed by Josh Bensadon. The VIP Keypad mounts as a daughter board above the main AVI ELF II board with the RCA VIP specific keypad layout, a cutout to expose the ELF II data displays and a tiny speaker for VIP sound effects. If you intend to VIP your AVI ELF II, the VIP Keypad is a must have addition. 
+
+[Download the Gerber files for the raised VIP Keypad daughter card here](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2-VIP/AVIELF2-VIP-Gerbers.zip) to have the board made up at one of the available PCB fabricators.
 
 ## Board Assembly
 ### Start Small
