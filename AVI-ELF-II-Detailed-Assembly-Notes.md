@@ -230,6 +230,18 @@ Enter this program using the programming steps discussed above and when you run 
 0006 30\
 0007 00
 
+### Push Button Q-LED
+This is another program from Tom Pittman's Short Course in Programming. In this program if you press the Input key, the Q-LED will illuminate. The program does this by testing the input key to see if it is <ins>not</ins> being pushed and if it is not being pushed it will jump to an address. The listing begins with the familiar **7A** to turn the Q-LED off. Then it executes **3F** which branches to the address **04** in the next instruction if the Input key is not being pressed. Address 04 contains the instruction **30** to branch back to the start. If the instruction **3F** finds that the Input key is being pressed, it does not branch and the instruction **7B** is executed to illuminate the Q-LED. Then the branch instruction **30** is executed to go back to the beginning and check again.    
+
+Enter this program using the programming steps discussed above and when you run the program the Q-LED turn on when you press the input key and should turn off when you release it.
+
+0000 7A\
+0001 3F\
+0002 04\
+0003 7B\
+0004 30\
+0005 00  
+
 ### A Simple Hexadecimal Counter 
 The following program counts from 00-FF and displays the results in the data displays. It uses 3 of the 16 general purpose registers to handle counting, a delay to slow the count to human speed (about one digit per second) and a register to pass the count to the data displays. 
 
