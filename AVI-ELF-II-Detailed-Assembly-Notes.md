@@ -162,15 +162,21 @@ If your tests confirm the above assertions, flip the power switch off, unplug th
 ### Set Your Jumpers
 The AVI ELF II Rev D Variant has 5 Jumpers at the bottom of the board. It is somewhat important to have them configured correctly to use the AVI ELF II as a classic ELF type computer with the Pixie Graphics chip for video output. 
 
+**Note:** J3 and J11 are a not necesary if a CDP1861 Pixie Graphics chip is not present. The 1861 is optional, but highly recommended for the full COSMAC ELF experience.
+
+**J3** located just below the Pixie Graphics chip (CDP1861) is Display off. For a basic non-expanded ELF II, this jumper should be set to the center and right pins. 
+
+**Note:** On the original ELF II, this pin was ground (no way to turn off the display, aside from reset).  It cannot be set to I61 unless an expansion board that creates I61 is installed. Boards that create I61 and I69 are the Netronics Giant Board, AVI Hyperboard, STG ELF 2K Disk Board and the ELF II SD Card. 
+
 **J4** which is located just above the 74HC74 is used for expansion boards such as the Netronics Giant Board. For standard use, the jumper needs to be in the lowest position and positioned vertically.  
 
-**J3** (Display off) & **J7** (Synch) are located just below the Pixie Graphics chip (CDP1861). J3 needs to have a jumper from the left pin to the center pin. J7 has worked best for me with a jumper across the two pins but that may just be be my monitor. 
+**J7** (Synch) has worked best for me with a jumper across the two pins but that may be specific to my monitor. Try it with and without the jumper when you are using the on video graphics capabilities of the AVI ELF II and use the setting that works best for you.  
 
-**J11** located on the bottom far left should bridge the center and top pin.
+**J9** located on the bottom far left should go to EF1. Only the Netronics Giant Board and the AVI Hyperboard support the DISP ST functionality.
 
-**J9** does not need a jumper for a non-expanded system. 
+**J11** located on the bottom far left should bridge the center and bottom pins unless the ELF II is expanded with a Netronics Giant Board, AVI Hyperboard, STG ELF 2K Disk Board and the ELF II SD Card.
 
-![IMG_0418 2](https://github.com/awasson/AVI-ELF-II/assets/2935397/e3cbe30a-b642-48aa-8e3d-efd63eb2b3a2)
+![IMG_0418 3](https://github.com/awasson/AVI-ELF-II/assets/2935397/e75b3c50-f737-4a00-87a1-36126c682ef2)
 
 **Final checkout completed. Up and running!!**
 
