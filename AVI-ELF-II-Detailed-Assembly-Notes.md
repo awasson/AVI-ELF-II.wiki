@@ -213,6 +213,8 @@ In order to Run your program perform the following steps.
 * Toggle the RUN switch up. 
 If you have entered a program, your program should now be running. To stop your program, toggle the RUN switch down (off). 
 
+**Demonstration Programs**
+
 The following are some demonstration programs. Use the directions above to LOAD, REVIEW and RUN the programs below. The column on the left is a reference of the Address space that this program instructions reside in. The two digit codes to the right are the instructions. Enter each two digit instruction and then press the Input key to load it into the program RAM.
 
 ### Turn the Q-LED On/Off
