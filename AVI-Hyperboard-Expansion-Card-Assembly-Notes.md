@@ -24,4 +24,9 @@ Our build methodology begins with installing the 12-1N914 diodes. Gather the par
 
 **Note:** If 1N914 diodes are unavailable, for our purposes 1N4148 diodes are a suitable substitute.
 
+![IMG_0489](https://github.com/awasson/AVI-ELF-II/assets/2935397/a01ed38a-702a-4501-9e6f-a277719a9128)
+
+### 2 - Resistors
+After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the 22 resistors on the board. 
+
 More to come...
