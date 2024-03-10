@@ -8,7 +8,9 @@
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/Hyperboard/AVIELF2HYPERBOARD-Gerbers.zip) to produce your AVI ELF II Hyperboard Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
 ### Bill of Materials (BOM)
-[in progress...]
+Please download the [AVI Hyperboard Expansion Card Bill of Materials Excel spreadsheet](https://github.com/awasson/AVI-ELF-II/blob/79c1e54a2f5462761857d7b9af3a6f79964ac7dd/notes/Hyperboard/AVIELF2HYPERBOARD-BOM.xlsx) to help you to acquire all of the components for the board. We have included links to all of the components that we were able to source from known electronics parts houses and have included notes for the components that may be difficult to find. 
+
+**Note:** This board contains several RCA or Intersil COSMAC components that are no longer in production. We have been able to source them for our prototype boards through EBay sellers. 
 
 ### Socket Your IC's
 We suggest that all integrated circuits for your AVI ELF II expansion cards are installed with high quality sockets. We have found that "cheap" turned pin machine sockets have failed us on more than one occasion. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail.
