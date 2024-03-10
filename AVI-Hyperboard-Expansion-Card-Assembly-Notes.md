@@ -15,4 +15,13 @@ Please download the [AVI Hyperboard Expansion Card Bill of Materials Excel sprea
 ### Socket Your IC's
 We suggest that all integrated circuits for your AVI ELF II expansion cards are installed with high quality sockets. We have found that "cheap" turned pin machine sockets have failed us on more than one occasion. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail.
 
+## Board Assembly
+### Start Small
+The easiest way to build the AVI Hyperboard Expansion Card is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction. 
+
+### 1 - Diodes
+Our build methodology begins with installing the 12-1N914 diodes. Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
+
+**Note:** If 1N914 diodes are unavailable, for our purposes 1N4148 diodes are a suitable substitute.
+
 More to come...
