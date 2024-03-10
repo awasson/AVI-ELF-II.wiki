@@ -29,4 +29,6 @@ Our build methodology begins with installing the 12-1N914 diodes. Gather the par
 ### 2 - Resistors
 After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the 22 resistors on the board. 
 
+**Note:** There are 2 resistor networks to install on the board but we tend to install resistor networks later during the build after all of the lower profile components have been installed.  
+
 More to come...
