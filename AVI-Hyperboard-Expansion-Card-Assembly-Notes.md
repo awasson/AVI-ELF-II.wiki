@@ -31,4 +31,9 @@ After the diodes, resistors are the next smallest components so they are next to
 
 **Note:** There are 2 resistor networks to install on the board but we tend to install resistor networks later during the build after all of the lower profile components have been installed.  
 
+![IMG_0494](https://github.com/awasson/AVI-ELF-II/assets/2935397/d040c232-7653-48f3-9885-e79399fb7ec2)
+
+### 3 - Ceramic Capacitors
+The 8 ceramic capacitors that populate the board are the next smallest components after the resistors so they are the next components to install. The shape of the capacitors make them a little tricky to solder in vertically but with some care and attention they should be reasonably simple to install. Take care not to overheat the capacitors when you install them. It should only take a fraction of a second to solder each end with a good soldering iron and good quality solder.
+
 More to come...
