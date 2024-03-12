@@ -36,4 +36,16 @@ After the diodes, resistors are the next smallest components so they are next to
 ### 3 - Ceramic Capacitors
 The 8 ceramic capacitors that populate the board are the next smallest components after the resistors so they are the next components to install. The shape of the capacitors make them a little tricky to solder in vertically but with some care and attention they should be reasonably simple to install. Take care not to overheat the capacitors when you install them. It should only take a fraction of a second to solder each end with a good soldering iron and good quality solder.
 
+![IMG_0499](https://github.com/awasson/AVI-ELF-II/assets/2935397/b7a0abd2-a3b3-49f8-b58d-3027fff43348)
+
+### 4 - IC Sockets
+We have taken care with the AVI Hyperboard Expansion Card board to orient all IC's consistently. All vertical IC's are oriented with the notch locating pin 1 up. Please take care to install your IC sockets and IC's accordingly. 
+
+### 5 - Socket for Crystal Oscillator (optional)
+In my builds I have socketed the crystal oscillator so that I can swap it out if I need to. I created a socket for my board by sacrificing an 8 pin turned pin machine socket, removing 4 of the conductors, leaving and soldering the 4 corner pins for the oscillator.
+
+### 6 - Resistor Networks
+Install the 2 resistor network components next (RN1-RN2). These resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing them to make sure that you have them oriented in the correct direction. RN1 has the common pin in the bottom location. RN2 has the common pin in the right side location.
+
+
 More to come...
