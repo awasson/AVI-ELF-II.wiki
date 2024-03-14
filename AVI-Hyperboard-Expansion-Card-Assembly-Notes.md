@@ -49,7 +49,7 @@ In my builds I have socketed the crystal oscillator so that I can swap it out if
 ### 6 - Resistor Networks
 Install the 2 resistor network components next (RN1-RN2). These resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing them to make sure that you have them oriented in the correct direction. RN1 has the common pin in the bottom location. RN2 has the common pin in the right side location.
 
-![IMG_0501](https://github.com/awasson/AVI-ELF-II/assets/2935397/eff4a8aa-eb40-405f-b688-1d0a02d60fbd)
+![IMG_0502](https://github.com/awasson/AVI-ELF-II/assets/2935397/a1300078-bd86-4b77-985e-a8163aa4f27e)
 
 ### 7 - Status LED's
 Install the 8 LED's for Boot ROM, Status and Communications, taking care to make sure that they are oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead.
