@@ -44,6 +44,8 @@ We have taken care with the AVI Hyperboard Expansion Card board to orient all IC
 ### 5 - Socket for Crystal Oscillator (optional)
 In my builds I have socketed the crystal oscillator so that I can swap it out if I need to. I created a socket for my board by sacrificing an 8 pin turned pin machine socket, removing 4 of the conductors, leaving and soldering the 4 corner pins for the oscillator.
 
+![IMG_0501](https://github.com/awasson/AVI-ELF-II/assets/2935397/580705df-0c48-4f50-8822-11d3427c1066)
+
 ### 6 - Resistor Networks
 Install the 2 resistor network components next (RN1-RN2). These resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing them to make sure that you have them oriented in the correct direction. RN1 has the common pin in the bottom location. RN2 has the common pin in the right side location.
 
