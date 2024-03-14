@@ -54,4 +54,11 @@ Install the 2 resistor network components next (RN1-RN2). These resistor network
 ### 7 - Status LED's
 Install the 8 LED's for Boot ROM, Status and Communications, taking care to make sure that they are oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead.
 
+![IMG_0503](https://github.com/awasson/AVI-ELF-II/assets/2935397/585317ad-13ea-4942-a502-81dd8f679f62)
+
+### 8 - Jumper Pin Headers
+The jumper pins are made up from Breakaway Male Pins Headers that come in rows of 40 conductors that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. 
+
+Note: For J6 (Boot ROM Enabled/Disabled), we are using a micro sized SPDT switch. This allows us to switch between the run switch automatically booting the ROM or not. We purchased these switches from Amazon. They were describes as: "_uxcell uxcell55 Pcs 3 Terminals PCB Mount 2 Position SPDT Mini Slide Switch_"
+
 More to come...
