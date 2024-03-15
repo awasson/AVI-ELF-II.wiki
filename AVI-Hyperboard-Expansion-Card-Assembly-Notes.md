@@ -42,7 +42,9 @@ The 8 ceramic capacitors that populate the board are the next smallest component
 We have taken care with the AVI Hyperboard Expansion Card board to orient all IC's consistently. All vertical IC's are oriented with the notch locating pin 1 up. Please take care to install your IC sockets and IC's accordingly. 
 
 ### 5 - Socket for Crystal Oscillator (optional)
-In my builds I have socketed the crystal oscillator so that I can swap it out if I need to. I created a socket for my board by sacrificing an 8 pin turned pin machine socket, removing 4 of the conductors, leaving and soldering the 4 corner pins for the oscillator.
+In my builds I have socketed the crystal oscillator so that I can swap it out if I need to. I created a socket for my board by sacrificing an 8 pin turned pin machine socket, removing 4 of the conductors, leaving and soldering the 4 corner pins for the oscillator. 
+
+**Note:** If you are not going to socket your Oscillator, now is about the best time to solder it in place. Make sure to orient it correctly to place pin 1 in the marked location.
 
 ![IMG_0501](https://github.com/awasson/AVI-ELF-II/assets/2935397/580705df-0c48-4f50-8822-11d3427c1066)
 
