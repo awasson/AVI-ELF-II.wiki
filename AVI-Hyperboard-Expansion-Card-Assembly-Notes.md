@@ -66,4 +66,9 @@ The jumper pins are made up from Breakaway Male Pins Headers that come in rows o
 ### 9 - Dual Row Pin Headers
 The dual row pin headers are made up from Breakaway Male Dual Pin Headers that come in dual rows of 40 conductors on each side that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. 
 
+### 10 - Electrolytic Capacitors 
+The last components to install are the two electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity. 
+
+![IMG_0509](https://github.com/awasson/AVI-ELF-II/assets/2935397/df555c07-7abd-40de-95e7-04f29426d099)
+
 More to come...
