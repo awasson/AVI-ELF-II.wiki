@@ -63,8 +63,12 @@ The jumper pins are made up from Breakaway Male Pins Headers that come in rows o
 
 **Note:** For J6 (Boot ROM Enabled/Disabled), we are using a micro sized SPDT switch. This allows us to switch between the run switch automatically booting the ROM or not. We purchased these switches from Amazon. They were describes as: "_uxcell uxcell55 Pcs 3 Terminals PCB Mount 2 Position SPDT Mini Slide Switch_"
 
+![IMG_0504](https://github.com/awasson/AVI-ELF-II/assets/2935397/b8378d50-8b23-42a7-8fa8-1c4a635a825d)
+
 ### 9 - Dual Row Pin Headers
 The dual row pin headers are made up from Breakaway Male Dual Pin Headers that come in dual rows of 40 conductors on each side that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. 
+
+![IMG_0505](https://github.com/awasson/AVI-ELF-II/assets/2935397/186a7c69-b959-47cc-91e8-777a13c385e9)
 
 ### 10 - Electrolytic Capacitors 
 The last components to install are the two electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity. 
