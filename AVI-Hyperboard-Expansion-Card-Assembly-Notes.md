@@ -75,7 +75,7 @@ The last components to install are the two electrolytic capacitors. Be careful t
 
 ![IMG_0509](https://github.com/awasson/AVI-ELF-II/assets/2935397/df555c07-7abd-40de-95e7-04f29426d099)
 
-##Final Checkout and Testing
+## Final Checkout and Testing
 
 If you have followed these build instructions, you should be able to install the IC's, crystal oscillator (if it's socketed) and when you plug it into the expansion slot on your AVI ELF II Rev D Variant, you’ll be able to run the card without any concerns. That said, it's probably a good idea to exercise caution and engage in a checkout routine before inserting all of the integrated circuits and applying power to the Hyperboard.
 
@@ -83,7 +83,7 @@ Without any of the integrated circuits installed, plug the board into the 86 con
 
 If your tests confirm the above assertions, flip the power switch off, unplug the Hyperboard and populate the board with the integrated circuits from the bill of materials, taking special care to insert the correct components and their correct orientation for pin 1 of each device.
 
-###Jumper Settings
+### Jumper Settings
 
 
 More to come...
