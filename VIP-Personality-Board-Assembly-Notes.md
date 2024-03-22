@@ -1,1 +1,3 @@
+![AVI ELF II VIP Personality Board](https://github.com/awasson/AVI-ELF-II/blob/80c642ea5670f64ec7b111533da16c9fd942a00b/notes/AVIELF2-VIP/AVIELF2-VIP.jpg)
+
 In Progress...
