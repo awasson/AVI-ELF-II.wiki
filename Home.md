@@ -21,4 +21,8 @@ This Expansion Card is equipped with 128KB RAM / 32KB EPROM, an SD Card slot, MA
 The Hyperboard is a decendant of the Netronics ELF II Giant Board but the Hyperboard includes modern enhancements for additional RAM and EEPROM, input/output ports and serial connections. The board is equipped with 32KB RAM / 32KB EPROM, CD1852 Byte-Wide Input/Output Ports, CD1854 UART, Cassette IN/OUT and a proto area.\
 [Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/AVI-Hyperboard-Expansion-Card-Assembly-Notes)
 
+**ELF 2K Disk for ELF II Card**\
+The ELF 2K Disk Card provides the ability to run STG ELF 2K firmware on the ELF II with the ability to run ELF/OS using a compact flash memory card as a "hard drive". 
+[Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/ELF-2K-Disk-for-ELF-II-Card-Assembly-Notes)
+
 More to come soon...
