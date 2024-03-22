@@ -1,5 +1,6 @@
-## Welcome to the AVI ELF II Build Wiki!
 ![ELF II Rev D Variant](https://github.com/awasson/AVI-ELF-II/assets/2935397/c3a29e74-81d0-480c-ba23-b4aa290f1078)
+
+## Welcome to the AVI ELF II Build Wiki!
 
 Within the AVI ELF II Build Wiki we have documented the build process for ease of assembly of the AVI ELF II and associated expansion cards. Below find links to the boards in this series:
 
