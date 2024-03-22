@@ -16,4 +16,9 @@ We suggest that all integrated circuits for your ELF II SD expansion card are in
 ### Start Small
 The easiest way to build the ELF II SD expansion card is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction. 
 
+### 1 - Diodes
+Our build methodology begins with installing the 7-1N914 diodes. Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
+
+**Note:** If 1N914 diodes are unavailable, for our purposes 1N4148 diodes are a suitable substitute.
+
 In progress... 
