@@ -9,7 +9,7 @@ Within the AVI ELF II Build Wiki we have documented the build process for ease o
 [Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/ELF-II-LED-Matrix-Display-Assembly-Notes)
 
 **ELF II SD Expansion Card**\
-ELF II SD Expansion Card is equipped with 128KB RAM / 32KB EPROM, an SD Card slot, MAX232, a DB-9 serial connector and a TTL Serial header (for use with a standard USB to serial converter cable) and provides a multitude of firmware options and CDP1802 ELF disk operating systems.\
+This Expansion Card is equipped with 128KB RAM / 32KB EPROM, an SD Card slot, MAX232, a DB-9 serial connector and a TTL Serial header (for use with a standard USB to serial converter cable) and provides a multitude of firmware options and CDP1802 ELF disk operating systems.\
 [Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/ELF-II-SD-Card-Detailed-Assembly-Notes)  
 
 **AVI ELF II Hyperboard Expansion Card**\
