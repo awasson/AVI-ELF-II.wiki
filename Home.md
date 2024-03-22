@@ -13,6 +13,6 @@ With 32KB RAM / 32KB EPROM, CD1852 Byte-Wide Input/Output Ports, CD1854 UART, Ca
 [Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/AVI-Hyperboard-Expansion-Card-Assembly-Notes)
 
 **VIP Keyboard for The AVI ELF II**\
-[Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/VIP-Personality-Board-Assembly-Notes)
+[Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/VIP-Keyboard-for-The-AVI-ELF-II-Board-Assembly-Notes)
 
 More to come soon...
