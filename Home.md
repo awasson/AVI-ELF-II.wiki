@@ -22,7 +22,7 @@ The Hyperboard is a decendant of the Netronics ELF II Giant Board but the Hyperb
 [Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/AVI-Hyperboard-Expansion-Card-Assembly-Notes)
 
 **ELF 2K Disk for ELF II Card**\
-The ELF 2K Disk Card provides the ability to run STG ELF 2K firmware on the ELF II with the ability to run ELF/OS using a compact flash memory card as a "hard drive". 
+The ELF 2K Disk Card provides the ability to run STG ELF 2K firmware on the ELF II with the ability to run ELF/OS using a compact flash memory card as a "hard drive".\
 [Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/ELF-2K-Disk-for-ELF-II-Card-Assembly-Notes)
 
 More to come soon...
