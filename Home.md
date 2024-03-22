@@ -3,9 +3,11 @@
 Within the AVI ELF II Build Wiki we have documented the build process for ease of assembly of the AVI ELF II and associated expansion cards. Below find links to the boards in this series:
 
 **The AVI ELF II Rev D Variant Main Board**\
+The AVI ELF II Rev D Variant single board microcomputer is a replica of the Netronics ELF II microcomputer that was reimagined by the late Ed Keefe (1964-2022) to maintain the aesthetic of the original ELF II, with additional onboard RAM and daughter cards for flexibility of keypad encoders and display drivers.\
 [Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/AVI-ELF-II-Detailed-Assembly-Notes)
 
 **The ELF II LED Matrix Display Daughter Board**\
+The LED Matrix Display board is a plug-in daughter board that locates directly in front of the Hex keypad, replacing the original 2-digit LED Data display to provide an updated, larger, dot matrix display with 4 digit address and 2 digit data which include additional messaging to indicate load mode and reset. This board requires 3 - 8x8 LED dot matrix displays, 3 - MAX7219 IC's and 2 - PIC Micro 16F1826 microcontrollers.\
 [Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/ELF-II-LED-Matrix-Display-Assembly-Notes)
 
 **ELF II SD Expansion Card**\
