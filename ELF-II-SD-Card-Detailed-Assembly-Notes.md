@@ -1,0 +1,3 @@
+![ELF II SD Card Image](https://github.com/awasson/AVI-ELF-II/blob/1bfc77380dd94983261b12c793b2182d6d5cee69/notes/AVIELF2SD/AVIELF2SD.jpg)
+
+In progress... 
