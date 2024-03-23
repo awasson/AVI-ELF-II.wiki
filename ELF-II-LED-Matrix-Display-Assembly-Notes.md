@@ -17,6 +17,16 @@ In progress...
 ### Socket Your IC's
 We suggest that all integrated circuits for your ELF II LED Matrix Display are installed with high quality sockets. We have found that "cheap" turned pin machine sockets have failed us on more than one occasion. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail.
 
-**Note:** For our build we soldered the 8x8 LED matrix displays directly to the PC board but the choice to use sockets is entirely up to the builder of the board.  
+**Note:** For our build we soldered the 8x8 LED matrix displays directly to the PC board but the choice to use sockets is entirely up to the builder of the board. 
+
+## Board Assembly
+### Start Small
+The easiest way to build the LED Matrix Display Card is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction. 
+
+### 1 - Resistors
+Our build methodology begins with installing the 4 resistors. Gather the parts and bend the leads with with small needle nose pliers, then insert the resistors and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the resistors are soldered in place. Solder them as quickly as possible to avoid overheating and damaging them.  
+
+### 2 - Capacitors
+The next smallest components to the resistors are the capacitors. 
 
 More to come soon...
