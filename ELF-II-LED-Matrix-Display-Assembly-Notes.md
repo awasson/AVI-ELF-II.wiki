@@ -33,3 +33,5 @@ The next smallest components to the resistors are the 3 0.1uf capacitors. Insert
 The next component is the Q-LED. Insert the Q-LED for installation taking care to make sure that it is oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead. Use tape to hold the LED in place and solder the pins as quickly as possible. LED’s are highly susceptible to heat and overheating an LED can shorten its lifespan or damage it. 
 
 More to come soon...
+
+![IMG_0525](https://github.com/awasson/AVI-ELF-II/assets/2935397/e11cdc0e-ea73-437a-8cc2-faf7328438dc)
