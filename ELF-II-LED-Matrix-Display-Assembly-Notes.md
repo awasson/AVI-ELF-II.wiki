@@ -30,6 +30,6 @@ Our build methodology begins with installing the 4 resistors. Gather the parts a
 The next smallest components to the resistors are the 3 0.1uf capacitors. Insert the capacitors into the board and in a similar fashion to the resistors, use masking tape to temporarily position the capacitors for soldering. Solder the capacitors as quickly as possible so as to avoid heat damage the the components. 
 
 ### The Q-LED
-The next component is the Q-LED. 
+The next component is the Q-LED. Insert the Q-LED for installation taking care to make sure that they are oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead. Use tape to hold the LED in place and solder the pins as quickly as possible. LED’s are highly susceptible to heat and overheating an LED can shorten its lifespan or damage it. 
 
 More to come soon...
