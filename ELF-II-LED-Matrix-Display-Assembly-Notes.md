@@ -37,6 +37,11 @@ If you choose to socket the IC's and 8x8 LED Matrix displays, now is the time to
 ### 4 - Q-LED
 The next component is the Q-LED. Insert the Q-LED for installation taking care to make sure that it is oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead. Use tape to hold the LED in place and solder the pins as quickly as possible. LED’s are highly susceptible to heat and overheating an LED can shorten its lifespan or damage it. 
 
+### 5 - Mounting Headers
+The final pieces to install on this board are the four 16-pin headers that connect the LED Matrix Display to the main board. In order to ensure proper alignment of the pins, we pushed the pin headers for the display board into the sockets on the main board and then placed the display board on the exposed pins and soldered them in place. 
+
+### 6 - Testing and Checkout
+
 More to come soon...
 
 ![IMG_0525](https://github.com/awasson/AVI-ELF-II/assets/2935397/e11cdc0e-ea73-437a-8cc2-faf7328438dc)
