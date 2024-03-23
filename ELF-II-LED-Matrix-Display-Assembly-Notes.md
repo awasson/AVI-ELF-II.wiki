@@ -29,7 +29,12 @@ Our build methodology begins with installing the 4 resistors. Gather the parts a
 ### 2 - Capacitors
 The next smallest components to the resistors are the 3 0.1uf capacitors. Insert the capacitors into the board and in a similar fashion to the resistors, use masking tape to temporarily position the capacitors for soldering. Solder the capacitors as quickly as possible so as to avoid heat damage the the components. 
 
-### 3 - Q-LED
+### 3 - IC Sockets
+If you choose to socket the IC's and 8x8 LED Matrix displays, now is the time to install the IC sockets. We have taken care with the ELF II LED Matrix Display board to orient all IC's consistently. All vertical IC's are oriented with the notch locating pin 1 up and the horizontally installed IC's are oriented to locate pin 1 to the left side. Please take care to install your IC sockets and IC's accordingly. 
+
+**Note:** As mentioned earlier, in our build we have soldered the 8x8 LED Matrix displays directly to the board. If you choose to follow our example, you can install the displays after you have installed the IC sockets.  
+
+### 4 - Q-LED
 The next component is the Q-LED. Insert the Q-LED for installation taking care to make sure that it is oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead. Use tape to hold the LED in place and solder the pins as quickly as possible. LED’s are highly susceptible to heat and overheating an LED can shorten its lifespan or damage it. 
 
 More to come soon...
