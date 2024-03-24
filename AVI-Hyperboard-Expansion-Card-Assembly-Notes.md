@@ -85,5 +85,14 @@ If your tests confirm the above assertions, flip the power switch off, unplug th
 
 ### Jumper Settings
 
+In order to use the Hyperboard, there are a number of jumpers that need to be set. 
+
+1. On the AVI ELF II Main Board, below Expansion Slot 5 are two 3-pin headers. J9 & J11. If you are going to use the Hyperboard, jumper J9 needs to be set to "DISP ST"
+2. On the Hyperboard at the top left side are pin headers J7, J8, J9.
+  * J6 can be jumpered to boot from the EPROM Firmware or not.
+  * J7 can be jumpered to ignore the main board RAM and use the RAM on the Hypercard.
+  * J8 is used to set the RAM hi/lo and the EPROM hi/lo
+  * J9 is used to configure for a 27C256 EPROM or a 28C256 EEPROM
+3. If you are planning for bit/bang serial communications using the Q-bit for Tx and an EF line for Rx you will use jumpers on pin header J15 to configure the EF3 port and Q settings.
 
 More to come...
