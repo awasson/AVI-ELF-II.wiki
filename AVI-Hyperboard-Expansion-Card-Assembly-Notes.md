@@ -95,4 +95,22 @@ In order to use the Hyperboard, there are a number of jumpers that need to be se
   * J9 is used to configure for a 27C256 EPROM or a 28C256 EEPROM
 3. If you are planning for bit/bang serial communications using the Q-bit for Tx and an EF line for Rx you will use jumpers on pin header J15 to configure the EF3 port and Q settings.
 
+More jumper setting info to come...
+
+### Using the Hyperboard with Josh Bensadon's VELF Firmware
+
+The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's VELF Firmware which provides serial terminal communications at 9600 BAUD and provides a useful terminal connection to Enter, Inspect and RUN programs on your AVI ELF II. The VELF Firmware also contains the Giant Board Monitor to enable you to use your ELF II as a period expanded ELF II from the late 70's.
+
+More to come...
+
+### Using the Hyperboard with Bob Armstrongs's STG ELF 2K Firmware  
+
+More to come...
+
+### Using the Hyperboard with Mike Riley's PicoELF V2 "Diskless" Firmware  
+
+More to come...
+
+### Using the Hyperboard with Lee Hart's Membership Card Firmware 
+
 More to come...
