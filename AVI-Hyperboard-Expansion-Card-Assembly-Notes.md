@@ -93,7 +93,9 @@ In order to use the Hyperboard, there are a number of jumpers that need to be se
   * J7 can be jumpered to ignore the main board RAM and use the RAM on the Hypercard.
   * J8 is used to set the RAM low and EPROM high or the EPROM low and the RAM high.  
   * J9 is used to configure for a 27C256 EPROM or a 28C256 EEPROM
-3. If you are planning for bit/bang serial communications using the Q-bit for Tx and an EF line for Rx you will use jumpers on pin header J15 to configure EF port and Q settings.
+3. If you are planning for bit/bang serial communications using the Q-bit for Tx and an EF line for Rx:
+  * Pin header J15 is used to configure EF port and Q settings.
+  * COM 1 on the right side of the board has connections for R_x_, T_x_ and Ground for use with a USB TTL to Serial connector. 
 
 More jumper setting info to come...
 
