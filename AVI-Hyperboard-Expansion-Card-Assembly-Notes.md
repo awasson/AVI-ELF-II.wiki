@@ -87,17 +87,28 @@ If your tests confirm the above assertions, flip the power switch off, unplug th
 
 In order to use the Hyperboard, there are a number of jumpers that need to be set. 
 
-1. On the AVI ELF II Main Board, below Expansion Slot 5 are two 3-pin headers. J9 & J11. If you are going to use the Hyperboard, jumper J9 needs to be set to "DISP ST" by placing a jumper shorting connector on the top and middle pins of J9. 
+1. On the AVI ELF II Main Board, below Expansion Slot 5 are two 3-pin headers. J9 & J11. If you are going to use the Hyperboard, jumper J9 needs to be set to "DISP ST" by placing a jumper shorting connector on the top and middle pins of J9.
+<img src="https://github.com/awasson/AVI-ELF-II/assets/2935397/835ac275-0088-4be8-a03a-c2f661786f9a" width="50%" />
+ 
 2. On the Hyperboard at the top left side are pin headers J6, J7, J8, J9.
   * J6 can be jumpered to “Boot” from the EPROM Firmware when the RUN switch is turned on or to run whatever has been programmed in the program memory.
   * J7 can be jumpered to ignore the main board RAM and use the RAM on the Hypercard.
   * J8 is used to set the RAM low and EPROM high or the EPROM low and the RAM high.  
   * J9 is used to configure for a 27C256 EPROM or a 28C256 EEPROM
+
 3. If you are planning for bit/bang serial communications using the Q-bit for Tx and an EF line for Rx:
   * Pin header J15 is used to configure EF port and Q settings.
   * COM 1 on the right side of the board has connections for Rx, Tx and Ground for use with a USB TTL to Serial connector. 
 
-More jumper setting info to come...
+
+**Note:** On the board in the photo below, we have set the board to use an EEPROM programmed with Josh Bensadon's VELF Firmware. The jumpers are set as follows: 
+  * Boot Enabled
+  * Disabled RAM on main board
+  * RAM Low (0000) / EPROM High (8000)
+  * 28C256 EEPROM
+  * Using COM1 for bit-bang serial Tx = Q, Rx = EF2 (non-inverted Q and EF2)
+
+![IMG_0573](https://github.com/awasson/AVI-ELF-II/assets/2935397/784a78da-cea7-486d-be37-fcf9579e5765)
 
 ### Using the Hyperboard with Josh Bensadon's VELF Firmware
 
