@@ -114,12 +114,14 @@ In order to use the Hyperboard, there are a number of jumpers that need to be se
 
 The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's VELF Firmware which provides serial terminal communications at 9600 BAUD and provides a useful terminal connection to Enter, Inspect and RUN programs on your AVI ELF II. The VELF Firmware also contains the Giant Board Monitor to enable you to use your ELF II as a period expanded ELF II from the late 70's.
 
-The VELF software contains 3 commands:
-  * D: Dump a block of memory 
-  * E: Enter code at a specific stating address; each op code is entered when it’s typed in and the address is automatically incremented to the next nibble. Press esc to return to the VELF monitor.
-  * R: Run from a specific starting address.   
+**The VELF software contains 3 commands**:
+  * **D**: Dump a block of memory 
+  * **E**: Enter code at a specific stating address; each op code is entered when it’s typed in and the address is automatically incremented to the next nibble. Press esc to return to the VELF monitor.
+  * **R**: Run from a specific starting address.   
 
-More to come...
+More to come using the Giant Board Monitor...
+
+More to come using the CDP1854 UART with the CDP1863 programmable frequency generator or with the CD4040 frequency generator circuit. 
 
 ### Using the Hyperboard with Bob Armstrongs's STG ELF 2K Firmware  
 
