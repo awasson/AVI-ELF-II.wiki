@@ -138,14 +138,14 @@ To use the VELF software with your AVI Hyperboard, you will need to have your EL
   * **E**: Enter code at a specific stating address; each op code is entered when it’s typed in and the address is automatically incremented to the next nibble. Press esc to return to the VELF monitor.
   * **R**: Run from a specific starting address.   
 
-### Using the Hyperboard with the Giant Board Monitor
+### Using the Hyperboard with the Netronics Giant Monitor Software
 The AVI Hyperboard was conceived by Ed Keefe as a modern variant of the original Netronics Giant Board with the intention of running the Giant Monitor, a 256 byte monitor program capable of tape read and writes, memory examine, modify and execute. 
 
 You can find details on the Netronics Giant Board and the monitor at the Cosmac ELF Group (requires signup/login to access the files). [Link to the Giant Board Assembly Manual](https://groups.io/g/cosmacelf/files/Netronics%20ELF-II/ELF%20II%20-%20Giant%20Board%20Assembly%20Instructions.pdf)
 
-If you have programmed the firmware ROM on your Hyperboard with Josh Bensadon's VELF firmware, then the Giant Monitor is included and can be accessed by executing a long jump to address F000. You can do so by disabling the "boot" feature on the Hyperboard (J6) and programming your ELF II to execute a long jump to address F000 using op following codes: C0 F0 00 and then switching the ELF II to Run.    
+If you have programmed the firmware ROM on your Hyperboard with Josh Bensadon's VELF firmware, then the Giant Monitor is included and can be accessed by executing a long jump to address F000. You can execute the jump by disabling the "boot" feature on the Hyperboard (J6) and programming your ELF II to execute a long jump to address F000 using op following codes: C0 F0 00. When you switch the ELF II to RUN it will execute the jump and the ELF II will be under the control of the Giant Monitor.    
 
-More to come...
+You can test the features of the Giant Monitor by running the tests described in the Giant Board Assembly Manual PDF linked above.
 
 ### Using the Hyperboard with Bob Armstrongs's STG ELF 2K Firmware  
 
