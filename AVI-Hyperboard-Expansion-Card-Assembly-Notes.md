@@ -135,7 +135,7 @@ To use the VELF software with your AVI Hyperboard, you will need to have your EL
   * **E**: Enter code at a specific stating address; each op code is entered when it’s typed in and the address is automatically incremented to the next nibble. Press esc to return to the VELF monitor.
   * **R**: Run from a specific starting address.   
 
-**Using the Giant Board Monitor with the AVI Hyperboard Expansion Card**:\
+### Using the Giant Board Monitor with the AVI Hyperboard Expansion Card**
 The AVI Hyperboard was conceived by Ed Keefe as a modern variant of the original Netronics Giant Board with the intention of running the Giant Monitor, a 256 byte monitor program capable of tape read and writes, memory examine, modify and execute. 
 
 You can find details on the Netronics Giant Board and the monitor at the Cosmac ELF Group (requires signup/login to access the files). [Link to the Giant Board Assembly Manual](https://groups.io/g/cosmacelf/files/Netronics%20ELF-II/ELF%20II%20-%20Giant%20Board%20Assembly%20Instructions.pdf)
@@ -143,7 +143,6 @@ You can find details on the Netronics Giant Board and the monitor at the Cosmac 
 If you have programmed the EPROM or EEPROM on your Hyperboard with Josh Bensadon's VELF firmware, then the Giant Monitor is included and can be accessed by executing a long jump to address F000. You can run that using the VELF monitor described above using **R**: F000 or by turning off the automatic boot feature and programming your ELF II to execute a long jump to address F000 using op following codes: C0 F0 00 and then switching the ELF II to Run.    
 
 More to come...
-
 
 ### Using the Hyperboard with Bob Armstrongs's STG ELF 2K Firmware  
 
