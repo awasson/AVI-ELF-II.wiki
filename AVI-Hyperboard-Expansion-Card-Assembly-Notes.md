@@ -110,16 +110,35 @@ In order to use the Hyperboard, there are a number of jumpers that need to be se
 
 ![IMG_0573](https://github.com/awasson/AVI-ELF-II/assets/2935397/784a78da-cea7-486d-be37-fcf9579e5765)
 
+### Configuring the Hyperboard for serial communications
+Using a PC / Mac / Linux computer with a VT100 terminal emulator (Teraterm, Minicom, Serial, SCREEN, etc.), you can connect to your ELF II with the Hyperboard to automate and expand upon your computing activities. The firmware described below utilize a serial connected terminal to enable the use of advanced features that are included in the firmware.  
+
+**Serial bit-bang**\
+The simplest but most common connection is a Bit-Bang Serial connection where a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground and the specific signals that the firmware requires are configured using J15. This typically involves setting the Tx signal to Q or inverted-Q and setting Rx to one of the EF lines either inverted or non-inverted. In the photo above, the bit-bang serial configuration is set to use Q non-inverted for Tx and EF2 non inverted for Rx. 
+
+**Using the CDP1854 with the CDP1863 Frequency Generator**\ 
+More to come...
+
+**Using the CDP1854 with a CD4040 Frequency Generator**\
+More to come...
+
 ### Using the Hyperboard with Josh Bensadon's VELF Firmware
 
-The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's VELF Firmware which provides serial terminal communications at 9600 BAUD and provides a useful terminal connection to Enter, Inspect and RUN programs on your AVI ELF II. The VELF Firmware also contains the Giant Board Monitor to enable you to use your ELF II as a period expanded ELF II from the late 70's.
+The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's VELF Firmware which provides serial terminal communications at 9600 BAUD and provides a useful terminal connection to Enter, Inspect and RUN programs on your AVI ELF II. The VELF Firmware also contains the Giant Board Monitor to enable you to use your ELF II as a period expanded ELF II from the late 70's. 
+
+Download the HEX file for VELF here and program it into a EPROM or EEPROM for use with the AVI Hyperboard.
+
+To use the VELF software with your AVI Hyperboard, you will need to have your ELF II main board configured to use the expansion card by setting jumper J9 to "DISP ST" as described above. You will also need to set the jumpers for a serial connection using Teraterm or other VT100 emulation on a PC, Max, Linux terminal, as described above.
 
 **The VELF software contains 3 commands**:
   * **D**: Dump a block of memory 
   * **E**: Enter code at a specific stating address; each op code is entered when it’s typed in and the address is automatically incremented to the next nibble. Press esc to return to the VELF monitor.
   * **R**: Run from a specific starting address.   
 
-More to come using the Giant Board Monitor...
+**Using the Giant Board Monitor with the AVI Hyperboard Expansion Card**:\
+The AVI Hyperboard was conceived by Ed Keefe as a modern variant of the original Netronics Giant Board with the intention of running the Giant Monitor, a 256 byte monitor program capable of tape read and writes, memory examine, modify and execute. 
+
+https://groups.io/g/cosmacelf/files/Netronics%20ELF-II/ELF%20II%20-%20Giant%20Board%20Assembly%20Instructions.pdf
 
 More to come using the CDP1854 UART with the CDP1863 programmable frequency generator or with the CD4040 frequency generator circuit. 
 
