@@ -119,7 +119,7 @@ The simplest but most common connection is a Bit-Bang Serial connection where a 
 **Using the CDP1854 with the CDP1863 Frequency Generator**\ 
 More to come...
 
-**Using the CDP1854 with a CD4040 Frequency Generator**\
+**Using the CDP1854 with a CD4040 Frequency Generator**\ 
 More to come...
 
 ### Using the Hyperboard with Josh Bensadon's VELF Firmware
