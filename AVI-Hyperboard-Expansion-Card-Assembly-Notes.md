@@ -122,6 +122,9 @@ More to come...
 **Using the CDP1854 with a CD4040 Frequency Generator**\
 More to come...
 
+## Software/Firmware
+The following entries describe how to use your ELF II with the AVI Hyperboard expansion card to use a variety of widely available CDP1802 software/firmware monitors and utilities.  
+
 ### Using the Hyperboard with Josh Bensadon's VELF Firmware
 
 The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's VELF Firmware which provides serial terminal communications at 9600 BAUD and provides a useful terminal connection to Enter, Inspect and RUN programs on your AVI ELF II. The VELF Firmware also contains the Giant Board Monitor to enable you to use your ELF II as a period expanded ELF II from the late 70's. 
