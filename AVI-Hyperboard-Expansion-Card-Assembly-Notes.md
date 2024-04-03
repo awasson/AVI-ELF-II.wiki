@@ -126,7 +126,7 @@ More to come...
 
 The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's VELF Firmware which provides serial terminal communications at 9600 BAUD and provides a useful terminal connection to Enter, Inspect and RUN programs on your AVI ELF II. The VELF Firmware also contains the Giant Board Monitor to enable you to use your ELF II as a period expanded ELF II from the late 70's. 
 
-Download the HEX file for VELF here and program it into a EPROM or EEPROM for use with the AVI Hyperboard.
+[Download the HEX file for VELF here and program it into a EPROM or EEPROM for use with the AVI Hyperboard](https://github.com/awasson/AVI-ELF-II/blob/fe610658f293cbec41269a2b52b3772cca4d71eb/notes/Hyperboard/VELF.hex).
 
 To use the VELF software with your AVI Hyperboard, you will need to have your ELF II main board configured to use the expansion card by setting jumper J9 to "DISP ST" as described above. You will also need to set the jumpers for a serial connection using Teraterm or other VT100 emulation on a PC, Max, Linux terminal, as described above.
 
@@ -138,9 +138,12 @@ To use the VELF software with your AVI Hyperboard, you will need to have your EL
 **Using the Giant Board Monitor with the AVI Hyperboard Expansion Card**:\
 The AVI Hyperboard was conceived by Ed Keefe as a modern variant of the original Netronics Giant Board with the intention of running the Giant Monitor, a 256 byte monitor program capable of tape read and writes, memory examine, modify and execute. 
 
-https://groups.io/g/cosmacelf/files/Netronics%20ELF-II/ELF%20II%20-%20Giant%20Board%20Assembly%20Instructions.pdf
+You can find details on the Netronics Giant Board and the monitor at the Cosmac ELF Group (requires signup/login to access the files). [Link to the Giant Board Assembly Manual](https://groups.io/g/cosmacelf/files/Netronics%20ELF-II/ELF%20II%20-%20Giant%20Board%20Assembly%20Instructions.pdf)
 
-More to come using the CDP1854 UART with the CDP1863 programmable frequency generator or with the CD4040 frequency generator circuit. 
+If you have programmed the EPROM or EEPROM on your Hyperboard with Josh Bensadon's VELF firmware, then the Giant Monitor is included and can be accessed by executing a long jump to address F000. You can run that using the VELF monitor described above using **R**: F000 or by turning off the automatic boot feature and programming your ELF II to execute a long jump to address F000 using op following codes: C0 F0 00 and then switching the ELF II to Run.    
+
+More to come...
+
 
 ### Using the Hyperboard with Bob Armstrongs's STG ELF 2K Firmware  
 
