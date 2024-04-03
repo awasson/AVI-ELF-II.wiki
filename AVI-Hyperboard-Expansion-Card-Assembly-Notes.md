@@ -143,7 +143,7 @@ The AVI Hyperboard was conceived by Ed Keefe as a modern variant of the original
 
 You can find details on the Netronics Giant Board and the monitor at the Cosmac ELF Group (requires signup/login to access the files). [Link to the Giant Board Assembly Manual](https://groups.io/g/cosmacelf/files/Netronics%20ELF-II/ELF%20II%20-%20Giant%20Board%20Assembly%20Instructions.pdf)
 
-If you have programmed the EPROM or EEPROM on your Hyperboard with Josh Bensadon's VELF firmware, then the Giant Monitor is included and can be accessed by executing a long jump to address F000. You can run that using the VELF monitor described above using **R**: F000 or by turning off the automatic boot feature and programming your ELF II to execute a long jump to address F000 using op following codes: C0 F0 00 and then switching the ELF II to Run.    
+If you have programmed the firmware ROM on your Hyperboard with Josh Bensadon's VELF firmware, then the Giant Monitor is included and can be accessed by executing a long jump to address F000. You can do so by disabling the "boot" feature on the Hyperboard (J6) and programming your ELF II to execute a long jump to address F000 using op following codes: C0 F0 00 and then switching the ELF II to Run.    
 
 More to come...
 
