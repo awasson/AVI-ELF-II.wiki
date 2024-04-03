@@ -116,10 +116,10 @@ Using a PC / Mac / Linux computer with a VT100 terminal emulator (Teraterm, Mini
 **Serial bit-bang**\
 The simplest but most common connection is a Bit-Bang Serial connection where a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground and the specific signals that the firmware requires are configured using J15. This typically involves setting the Tx signal to Q or inverted-Q and setting Rx to one of the EF lines either inverted or non-inverted. In the photo above, the bit-bang serial configuration is set to use Q non-inverted for Tx and EF2 non inverted for Rx. 
 
-**Using the CDP1854 with the CDP1863 Frequency Generator**\ 
+**Using the CDP1854 with the CDP1863 Frequency Generator**\
 More to come...
 
-**Using the CDP1854 with a CD4040 Frequency Generator**\ 
+**Using the CDP1854 with a CD4040 Frequency Generator**\
 More to come...
 
 ### Using the Hyperboard with Josh Bensadon's VELF Firmware
