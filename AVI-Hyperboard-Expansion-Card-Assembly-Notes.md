@@ -139,7 +139,7 @@ To use the VELF software with your AVI Hyperboard, you will need to have your EL
   * **R**: Run from a specific starting address.   
 
 ### Using the Hyperboard with the Netronics Giant Monitor Software
-The AVI Hyperboard was conceived by Ed Keefe as a modern variant of the original Netronics Giant Board with the intention of running the Giant Monitor, a 256 byte monitor program capable of tape read and writes, memory examine, modify and execute. 
+The AVI Hyperboard was conceived by Ed Keefe as a modern variant of the original Netronics Giant Board with the intention of running the Giant Monitor, a 256 byte monitor program capable of tape read and writes, memory examine, modify and execute. The Giant Monitor does not require a serial terminal connection and all commands are run through the toggle switches and Hex Keypad. This is elite computing circa 1976.
 
 To use the Netronics Giant Monitor with the AVI Hyperboard, you will need the 256 byte Giant Monitor which will need to be located at address F000 (included in Josh Bensadon's VELF firmware) and you will need a copy of the Netronics "Giant Board" Assembly Instructions which describes the feature set and usage of the Giant Monitor.  
 
