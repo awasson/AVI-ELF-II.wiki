@@ -149,7 +149,7 @@ If you have programmed the firmware ROM on your Hyperboard with Josh Bensadon's 
 
 You can test the features of the Giant Monitor by running the tests described in the Giant Board Assembly Manual PDF linked above.
 
-From the _Giant Board Assembly Manual_:
+**From the _Giant Board Assembly Manual_**:
 
 To enter the monitor program, turn off the Run, Load and M/P (memory protect) switches to reset the 1802.
 Place the load switch in the on position and, using the keypad, enter C0 F0 00. Set the load switch in the off
