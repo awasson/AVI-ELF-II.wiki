@@ -72,6 +72,12 @@ The jumper pins are made up from Breakaway Male Pins Headers that come in rows o
 
 In Progress...
 
+### Key Switches 
+
+Next up for installation are the 16 keys for 0-to-9 and A-to-F
+
+In Progress...
+
 ## Checkout and Testing
 
 In Progress...
