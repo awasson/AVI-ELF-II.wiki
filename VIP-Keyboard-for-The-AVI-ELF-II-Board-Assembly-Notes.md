@@ -20,7 +20,7 @@ We suggest that the integrated circuits for your VIP Keyboard for The AVI ELF II
 ### Start Small
 The easiest way to build the VIP Keyboard for The AVI ELF II card is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction.  
 
-### Install the Microspeaker 
+### 1 - Install the Microspeaker 
 **For this build, I decided to install the microspeaker first.** 
 
 The Microspeaker was designed to be mounted with the spring-loaded conductors on the backside of the microspeaker mated to pads on a PC board, however, we are mounting ours in the opposite direction with the face of the speaker mated to the PC board where a grill has been routed. This being the case, the wax paper on the front of the speaker can be removed, revealing double sided adhesive to connect the speaker to the PC board grill. For my build I chose to use 4 standard header pins, soldered at the PC board eyelets at each corner of the microspeaker, which I trimmed and soldered to the conductors on the microspeaker. The two pins that line up with the spring-loaded conductors needed to be arced slightly to follow the radius of the spring-loaded conductors.   
@@ -31,60 +31,60 @@ The Microspeaker was designed to be mounted with the spring-loaded conductors on
 
 ![IMG_0589](https://github.com/awasson/AVI-ELF-II/assets/2935397/b4b2ae54-52d1-4ef1-b85c-3478a7dcbf62)
 
-### Diode
+### 2 - Diode
 Starting with the smallest component first, I installed the 1-1N914 diode. Bend the leads with with small needle nose pliers, then insert the diode and tape it in place on the top of the board with masking tape to hold it in place while soldering and then remove the tape after the diode is soldered in place. Solder the diode as quickly as possible to avoid overheating and damaging it.
 
 Note: If a 1N914 diodes is unavailable, for our purposes 1N4148 diodes are a suitable substitute.
 
 ![IMG_0590](https://github.com/awasson/AVI-ELF-II/assets/2935397/e4159366-15b1-4b7f-b8a5-d5435e99a170)
 
-### Resistors
+### 3 - Resistors
 
 After the diode, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diode as you use with the 7 resistors on the board.
 
 ![IMG_0595](https://github.com/awasson/AVI-ELF-II/assets/2935397/00080b54-ddba-4000-906e-9525b73c8fd1)
 
-### Ceramic Capacitors
+### 4 - Ceramic Capacitors
 
 The 4 ceramic capacitors that populate the board are the next smallest components after the resistors so they are the next components to install. The shape of the capacitors make them a little tricky to solder in vertically but with some care and attention they should be reasonably simple to install. Take care not to overheat the capacitors when you install them. It should only take a fraction of a second to solder each end with a good soldering iron and good quality solder.
 
 ![IMG_0597](https://github.com/awasson/AVI-ELF-II/assets/2935397/41a317bd-3901-4c16-926c-e1014e00b7cf)
 
-### Q-LED
+### 5 - Q-LED
 
 I chose to install the Q-LED next, taking care to make sure that they it was oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead.
 
 ![IMG_0599](https://github.com/awasson/AVI-ELF-II/assets/2935397/c139c41f-0e9b-41e3-bfcf-05e2f8d5b7c7)
 
-### IC Sockets
+### 6 - IC Sockets
 
 We have taken care with the VIP Keyboard to orient all IC's consistently. The IC's are oriented with the notch locating pin 1 up. Please take care to install your IC sockets and IC's accordingly.
 
 ![IMG_0604](https://github.com/awasson/AVI-ELF-II/assets/2935397/3599d116-c2a3-4562-877f-95d8297cbc02)
 
-### Jumper Headers
+### 7 - Jumper Headers
 
 The jumper pins are made up from Breakaway Male Pins Headers that come in rows of 40 conductors that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses.
 
 ![IMG_0606](https://github.com/awasson/AVI-ELF-II/assets/2935397/87770da7-5c80-418d-8398-d6696950b60b)
 
-### 2N3906 Transistor
+### 8 - 2N3906 Transistor
 The next component to install is the PNP 2N3906 transistor. The spacing between the pads on the PC board is tight so a narrow tipped soldering iron will be necessary when soldering the transistor leads to the board. As with the LED and diode, make your connections quickly so as to avoid overheating the transistor. Download the pinout of the 2N3906 to ensure that you orient the base, emitter and collector leads properly. 
 
 **Note:** Often times it can be helpful to use spring-loaded or locking tweezers as a heat sink to protect the transistor from overheating while soldering. 
 
 In Progress...
 
-### Electrolytic Capacitors
+### 9 - Electrolytic Capacitors
 The next components to install are the two electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity.
 
 In Progress...
 
-### Mezzanine Headers 
+### 10 - Mezzanine Headers 
 
 In Progress...
 
-### Key Switches 
+### 11 - Key Switches 
 
 Next up for installation are the 16 keys for 0-to-9 and A-to-F
 
