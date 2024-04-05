@@ -20,4 +20,66 @@ We suggest that the integrated circuits for your VIP Keyboard for The AVI ELF II
 ### Start Small
 The easiest way to build the VIP Keyboard for The AVI ELF II card is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction.  
 
+### Install the Microspeaker 
+**For this build, I decided to install the microspeaker first.** 
+
+The Microspeaker was designed to be mounted with the spring-loaded conductors on the backside of the microspeaker mated to pads on a PC board, however, we are mounting ours in the opposite direction with the face of the speaker mated to the PC board where a grill has been routed. This being the case, the wax paper on the front of the speaker can be removed, revealing double sided adhesive to connect the speaker to the PC board grill. For my build I chose to use 4 standard header pins, soldered at the PC board eyelets at each corner of the microspeaker, which I trimmed and soldered to the conductors on the microspeaker. The two pins that line up with the spring-loaded conductors needed to be arced slightly to follow the radius of the spring-loaded conductors.   
+
+![IMG_0588](https://github.com/awasson/AVI-ELF-II/assets/2935397/0bcbb57b-9d84-4b71-9b3b-1099818e4295)
+
+![IMG_0587](https://github.com/awasson/AVI-ELF-II/assets/2935397/d59e0346-2001-4497-b1b1-26f140ed7590)
+
+![IMG_0589](https://github.com/awasson/AVI-ELF-II/assets/2935397/b4b2ae54-52d1-4ef1-b85c-3478a7dcbf62)
+
+### Diode
+Starting with the smallest component first, I installed the 1-1N914 diode. Bend the leads with with small needle nose pliers, then insert the diode and tape it in place on the top of the board with masking tape to hold it in place while soldering and then remove the tape after the diode is soldered in place. Solder the diode as quickly as possible to avoid overheating and damaging it.
+
+Note: If a 1N914 diodes is unavailable, for our purposes 1N4148 diodes are a suitable substitute.
+
+![IMG_0590](https://github.com/awasson/AVI-ELF-II/assets/2935397/e4159366-15b1-4b7f-b8a5-d5435e99a170)
+
+### Resistors
+
+After the diode, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diode as you use with the 7 resistors on the board.
+
+![IMG_0595](https://github.com/awasson/AVI-ELF-II/assets/2935397/00080b54-ddba-4000-906e-9525b73c8fd1)
+
+### Ceramic Capacitors
+
+The 4 ceramic capacitors that populate the board are the next smallest components after the resistors so they are the next components to install. The shape of the capacitors make them a little tricky to solder in vertically but with some care and attention they should be reasonably simple to install. Take care not to overheat the capacitors when you install them. It should only take a fraction of a second to solder each end with a good soldering iron and good quality solder.
+
+![IMG_0597](https://github.com/awasson/AVI-ELF-II/assets/2935397/41a317bd-3901-4c16-926c-e1014e00b7cf)
+
+### Q-LED
+
+I chose to install the Q-LED next, taking care to make sure that they it was oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead.
+
+![IMG_0599](https://github.com/awasson/AVI-ELF-II/assets/2935397/c139c41f-0e9b-41e3-bfcf-05e2f8d5b7c7)
+
+### IC Sockets
+
+We have taken care with the VIP Keyboard to orient all IC's consistently. The IC's are oriented with the notch locating pin 1 up. Please take care to install your IC sockets and IC's accordingly.
+
+![IMG_0604](https://github.com/awasson/AVI-ELF-II/assets/2935397/3599d116-c2a3-4562-877f-95d8297cbc02)
+
+### Jumper Headers
+
+The jumper pins are made up from Breakaway Male Pins Headers that come in rows of 40 conductors that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses.
+
+![IMG_0606](https://github.com/awasson/AVI-ELF-II/assets/2935397/87770da7-5c80-418d-8398-d6696950b60b)
+
+### Mezzanine Headers 
+
+In Progress...
+
+## Checkout and Testing
+
+In Progress...
+
+### Initial Testing
+
+### Jumper Settings
+
+## Using the VIP Keyboard for the AVI ELF II
+
 In Progress...
