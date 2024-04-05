@@ -135,7 +135,7 @@ Next, place and solder the 4 electrolytic capacitors onto the board. C1, C8 & C1
 If you are soldering the crystal directly into the board, now is as good a time as any to do so. If you are socketing the crystal, you can wait to do that when you install all of the IC's and begin check it out and testing.
 
 ### 14 - Hex Keypad and Input
-Next up for installation are the 16 keys for A-F, plus the Input key. As noted above under KeyPad Considerations, the keypad key switches can be installed directly on the AVI ELF II Rev D Variant board or on a raised daughter board that connects via five 4-pin headers. 
+Next up for installation are the 17 keys for 0-to-9 and A-to-F, plus the Input key. As noted above under KeyPad Considerations, the keypad key switches can be installed directly on the AVI ELF II Rev D Variant board or on a raised daughter board that connects via five 4-pin headers. 
 
 Below is an example of the key switches mounted directly on the PC Board.  
 
