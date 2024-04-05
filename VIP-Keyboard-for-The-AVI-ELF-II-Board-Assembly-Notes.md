@@ -68,6 +68,18 @@ The jumper pins are made up from Breakaway Male Pins Headers that come in rows o
 
 ![IMG_0606](https://github.com/awasson/AVI-ELF-II/assets/2935397/87770da7-5c80-418d-8398-d6696950b60b)
 
+### 2N3906 Transistor
+The next component to install is the PNP 2N3906 transistor. The spacing between the pads on the PC board is tight so a narrow tipped soldering iron will be necessary when soldering the transistor leads to the board. As with the LED and diode, make your connections quickly so as to avoid overheating the transistor. Download the pinout of the 2N3906 to ensure that you orient the base, emitter and collector leads properly. 
+
+**Note:** Often times it can be helpful to use spring-loaded or locking tweezers as a heat sink to protect the transistor from overheating while soldering. 
+
+In Progress...
+
+### Electrolytic Capacitors
+The next components to install are the two electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity.
+
+In Progress...
+
 ### Mezzanine Headers 
 
 In Progress...
