@@ -73,7 +73,7 @@ The next component to install is the PNP 2N3906 transistor. The spacing between 
 
 **Note:** Often times it can be helpful to use spring-loaded or locking tweezers as a heat sink to protect the transistor from overheating while soldering. 
 
-![IMG_0608](https://github.com/awasson/AVI-ELF-II/assets/2935397/595bc411-ead0-464d-b936-a8f02673eac8)
+![IMG_0608](https://github.com/awasson/AVI-ELF-II/assets/2935397/4cc6aea3-d063-4507-a206-da2518899212)
 
 ### 9 - Electrolytic Capacitors
 The next components to install are the three electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity.
