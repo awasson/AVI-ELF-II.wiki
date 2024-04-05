@@ -80,13 +80,13 @@ The next components to install are the two electrolytic capacitors. Be careful t
 
 In Progress...
 
-### 10 - Mezzanine Headers 
+### 10 - Key Switches 
+
+Next up for installation are the 16 keys for 0-to-9 and A-to-F
 
 In Progress...
 
-### 11 - Key Switches 
-
-Next up for installation are the 16 keys for 0-to-9 and A-to-F
+### 11 - Mezzanine Headers 
 
 In Progress...
 
