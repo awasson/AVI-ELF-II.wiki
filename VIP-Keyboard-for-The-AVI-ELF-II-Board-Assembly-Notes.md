@@ -78,7 +78,7 @@ The next component to install is the PNP 2N3906 transistor. The spacing between 
 ### 9 - Electrolytic Capacitors
 The next components to install are the four (4) electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity.
 
-In Progress...
+![IMG_0609](https://github.com/awasson/AVI-ELF-II/assets/2935397/97962b3e-66f4-4abc-8327-2f68bd0b7f0f)
 
 ### 10 - Key Switches 
 
