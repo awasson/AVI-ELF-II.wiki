@@ -221,6 +221,8 @@ More to come...
 **Experimental**\
 _Lee Hart's MemberCHIP firmware was designed to run on a minimalist 1802 microcomputer platform running at a clock speed 4MHz which is just over twice the speed of the ELF II. The clock speed of the CPU is used to generate the appropriate BAUD rate that the software requires for terminal connection so a slight non-permanent modification is necessary if you choose to run the MemberCHIP software on your ELF II. To get the ELF II up to speed, you will need to remove the 74HC74 (A16) that is used as a frequency divider and insert a jumper in the A16 socket to connect pins 3 to 5. This will disconnect the 1861 graphics chip from the clock and will send the full 3.579545MHz clock signal directly to the 1802 which is just fast enough to be compatible with the MemberCHIP software._
 
+![IMG_0633](https://github.com/awasson/AVI-ELF-II/assets/2935397/e49fa0d4-4cf8-43ae-a851-646db1e09fc2)
+
 The AVI ELF II and Hyperboard can be configured to be used with Lee Hart's MemberCHIP Firmware which provides serial terminal communications at 4800 BAUD (8N1 - <ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to use the MemberCHIP software on your AVI ELF II. 
 
 |Commands            |Description|
@@ -245,4 +247,4 @@ You will need to set your Hyperboard memory settings at J8 to place ROM Low and 
 
 For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Q/EF3. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q non-inverted for Tx and EF3 non inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground.
 
-More to come...
+![IMG_0631](https://github.com/awasson/AVI-ELF-II/assets/2935397/bc4fab45-2591-43d9-a74f-0e82fb7fb69c)
