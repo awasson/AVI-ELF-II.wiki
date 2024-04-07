@@ -127,18 +127,24 @@ The following entries describe how to use your ELF II with the AVI Hyperboard ex
 
 ### Using the Hyperboard with Josh Bensadon's VELF Firmware
 
-The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's VELF Firmware which provides serial terminal communications at 9600 BAUD (8N1 - <ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to Enter, Inspect and RUN programs on your AVI ELF II. The VELF Firmware also contains the Giant Board Monitor to enable you to use your ELF II as a period expanded ELF II from the late 70's. 
+The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's VELF Firmware which provides serial terminal communications at 9600 BAUD (8N1 - <ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to Enter, Inspect and RUN programs on your AVI ELF II. The VELF Firmware also contains the Giant Board Monitor to enable you to use your ELF II as a period correct, expanded ELF II from the late 70's. 
 
 [Download the HEX file for VELF here and program it into a EPROM or EEPROM for use with the AVI Hyperboard](https://github.com/awasson/AVI-ELF-II/blob/fe610658f293cbec41269a2b52b3772cca4d71eb/notes/Hyperboard/VELF.hex).
 
 To use the VELF software with your AVI Hyperboard, you will need to have your ELF II main board configured to use the expansion card by setting jumper J9 to "DISP ST" as described above. You will also need to set the jumpers for a serial connection using Teraterm or other VT100 emulation on a PC, Max, Linux terminal, as described above.
+
+You will need to set your Hyperboard memory settings at J8 to place RAM Low and ROM High. 
+
+For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Q/EF2. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q non-inverted for Tx and EF2 non inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground.
 
 **The VELF software contains 3 commands**:
   * **D**: Dump a block of memory 
   * **E**: Enter code at a specific stating address; each op code is entered when it’s typed in and the address is automatically incremented to the next nibble. Press esc to return to the VELF monitor.
   * **R**: Run from a specific starting address. 
 
-**Note**: The VELF Firmware is case sensitive, meaning that  the commands and Data (addresses/op codes) must be entered in upper case
+**Note**: The VELF Firmware is case sensitive, meaning that  the commands and Data (addresses/op codes) must be entered in upper case.
+
+More to come regarding using the CDP 1854 UART with VELF. 
 
 ### Using the Hyperboard with the Netronics Giant Monitor Software
 The AVI Hyperboard was conceived by Ed Keefe as a modern variant of the original Netronics Giant Board with the intention of running the Giant Monitor, a 256 byte monitor program capable of tape read and writes, memory examine, modify and execute. The Giant Monitor does not require a serial terminal connection and all commands are run through the toggle switches and Hex Keypad. This is elite computing circa 1976.
@@ -209,5 +215,13 @@ More to come...
 More to come...
 
 ### Using the Hyperboard with Lee Hart's Membership Card Firmware 
+
+The AVI ELF II and Hyperboard can be configured to be used with Lee Hart's MemberCHIP Firmware which provides serial terminal communications at 4800 BAUD (8N1 - <ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to Enter, Inspect and RUN programs on your AVI ELF II. 
+
+To use the Lee Hart's MemberCHIP Firmware with your AVI Hyperboard, you will need to have your ELF II main board configured to use the expansion card by setting jumper J9 to "DISP ST" as described above. 
+
+You will need to set your Hyperboard memory settings at J8 to place ROM Low and RAM High. 
+
+For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Q/EF3. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q non-inverted for Tx and EF3 non inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground.
 
 More to come...
