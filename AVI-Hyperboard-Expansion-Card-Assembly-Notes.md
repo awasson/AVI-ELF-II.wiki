@@ -137,6 +137,8 @@ You will need to set your Hyperboard memory settings at J8 to place RAM Low and 
 
 For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Q/EF2. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q non-inverted for Tx and EF2 non inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground.
 
+![IMG_0631](https://github.com/awasson/AVI-ELF-II/assets/2935397/e4791b95-093b-42fb-8b0b-70291762f1cb)
+
 **The VELF software contains 3 commands**:
   * **D**: Dump a block of memory 
   * **E**: Enter code at a specific stating address; each op code is entered when it’s typed in and the address is automatically incremented to the next nibble. Press esc to return to the VELF monitor.
