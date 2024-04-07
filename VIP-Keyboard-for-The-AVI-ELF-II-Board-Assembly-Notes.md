@@ -90,7 +90,21 @@ In Progress...
 
 ### 11 - Mezzanine Headers 
 
-In Progress...
+In order to use the VIP Keyboard card with your AVI ELF II, you will need to install the 8 connectors that connect the card to the main board. We have named those "mezzanine" connectors M1 - M4 and DM1 - DM4. For this build, I have installed the female mezzanine connectors to the main board and the male pins to the VIP Keyboard card. The image below shows the female connectors, highlighted on the main board.
+
+![IMG_0610](https://github.com/awasson/AVI-ELF-II/assets/2935397/8e8a04ce-ee2f-43fc-94d4-49767970687f)
+
+The most effective method I have found for installing the 8 connectors to the VIP Keyboard card is to slide the mail header pins into the connectors on the main board and then lining up the exposed pin ends with the VIP Keyboard card and carefully lowering it until the pins slide through the solder pad eyelets and the solder side of the board meets with the pin insulators. At this point the ends of the pins are just exposed on the component side of the board and they are ready to be soldered in place.
+
+The images below illustrate the steps involved in inserting and soldering the pins to the VIP Keyboard card.
+
+**Note:** As with all component soldering, you will want to solder your connections quickly so as not to overhead the pins and sockets.    
+
+![IMG_0611](https://github.com/awasson/AVI-ELF-II/assets/2935397/7a234ccc-9728-446a-aa91-c5662361c818)
+
+![IMG_0613](https://github.com/awasson/AVI-ELF-II/assets/2935397/6b12c38b-d560-4fce-be87-b2f7fc6aac06)
+
+![IMG_0614](https://github.com/awasson/AVI-ELF-II/assets/2935397/fc76e27e-549a-4be1-a819-86a56e452701)
 
 ## Checkout and Testing
 
