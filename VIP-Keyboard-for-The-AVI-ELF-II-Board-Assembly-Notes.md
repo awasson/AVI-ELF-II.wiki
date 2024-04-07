@@ -94,9 +94,7 @@ In order to use the VIP Keyboard card with your AVI ELF II, you will need to ins
 
 ![IMG_0610](https://github.com/awasson/AVI-ELF-II/assets/2935397/8e8a04ce-ee2f-43fc-94d4-49767970687f)
 
-The most effective method I have found for installing the 8 connectors to the VIP Keyboard card is to slide the mail header pins into the connectors on the main board and then lining up the exposed pin ends with the VIP Keyboard card and carefully lowering it until the pins slide through the solder pad eyelets and the solder side of the board meets with the pin insulators. At this point the ends of the pins are just exposed on the component side of the board and they are ready to be soldered in place.
-
-The images below illustrate the steps involved in inserting and soldering the pins to the VIP Keyboard card.
+The most effective method I have found for installing the 8 connectors to the VIP Keyboard card is to slide the mail header pins into the connectors on the main board and then lining up the exposed pin ends with the VIP Keyboard card and carefully lowering it until the pins slide through the solder pad eyelets and the solder side of the board meets with the pin insulators. At this point the ends of the pins are just exposed on the component side of the board and they are ready to be soldered in place. The images below illustrate the steps involved in inserting and soldering the pins to the VIP Keyboard card.
 
 **Note:** As with all component soldering, you will want to solder your connections quickly so as not to overhead the pins and sockets.    
 
