@@ -136,7 +136,9 @@ To use the VELF software with your AVI Hyperboard, you will need to have your EL
 **The VELF software contains 3 commands**:
   * **D**: Dump a block of memory 
   * **E**: Enter code at a specific stating address; each op code is entered when it’s typed in and the address is automatically incremented to the next nibble. Press esc to return to the VELF monitor.
-  * **R**: Run from a specific starting address.   
+  * **R**: Run from a specific starting address. 
+
+**Note**: The VELF Firmware is case sensitive, meaning that  the commands and Data (addresses/op codes) must be entered in upper case
 
 ### Using the Hyperboard with the Netronics Giant Monitor Software
 The AVI Hyperboard was conceived by Ed Keefe as a modern variant of the original Netronics Giant Board with the intention of running the Giant Monitor, a 256 byte monitor program capable of tape read and writes, memory examine, modify and execute. The Giant Monitor does not require a serial terminal connection and all commands are run through the toggle switches and Hex Keypad. This is elite computing circa 1976.
@@ -145,7 +147,11 @@ To use the Netronics Giant Monitor with the AVI Hyperboard, you will need the 25
 
 You can find a PDF of the Netronics "Giant Board" Assembly Instructions in the Files area at the [COSMAC ELF Group](https://groups.io/g/cosmacelf) (requires signup/login to access the files). [Link to the "Giant Board" Assembly Instructions in the Files area](https://groups.io/g/cosmacelf/files/Netronics%20ELF-II/ELF%20II%20-%20Giant%20Board%20Assembly%20Instructions.pdf)
 
-If you have programmed the firmware ROM on your Hyperboard with Josh Bensadon's VELF firmware, then the Giant Monitor is included at the correct address and can be accessed by executing a long jump to address F000. You can execute the jump by disabling the "boot" feature on the Hyperboard (J6) and programming your ELF II to execute a long jump to address F000 using op following codes: C0 F0 00. When you switch the ELF II to RUN it will execute the jump and the ELF II will be under the control of the Giant Monitor.    
+If you have programmed the firmware ROM on your Hyperboard with Josh Bensadon's VELF firmware, then the Giant Monitor is included at the correct address and can be accessed by executing a long jump to address F000. There are several ways you can execute a long jump to the Giant Monitor within the VELF firmware. 
+
+1. You can manually execute the long jump by disabling the "boot" feature on the Hyperboard (J6) and programming your ELF II to execute a long jump to address F000 using op following codes: C0 F0 00. When you switch the ELF II to RUN it will execute the jump and the ELF II will be under the control of the Giant Monitor.    
+2. You can use the VELF firmware to R (Run) and enter F000 as the address. 
+3. You can use the VELF firmware to E (Enter) the long jump at location 0000, enter the op codes C0 F0 00 and then R (Run) location 0000. 
 
 You can test the features of the Giant Monitor by running the tests described in the Giant Board Assembly Manual PDF linked above.
 
