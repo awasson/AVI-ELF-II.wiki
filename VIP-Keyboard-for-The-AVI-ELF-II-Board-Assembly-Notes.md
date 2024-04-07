@@ -84,6 +84,8 @@ The next components to install are the four (4) electrolytic capacitors. Be care
 
 Next up for installation are the 16 keys for 0-to-9 and A-to-F
 
+![IMG_0627](https://github.com/awasson/AVI-ELF-II/assets/2935397/931e3739-3693-43fc-8c49-6ff1ced0e505)
+
 In Progress...
 
 ### 11 - Mezzanine Headers 
