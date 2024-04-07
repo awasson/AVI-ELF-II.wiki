@@ -216,11 +216,30 @@ More to come...
 
 ### Using the Hyperboard with Lee Hart's Membership Card Firmware 
 
-The AVI ELF II and Hyperboard can be configured to be used with Lee Hart's MemberCHIP Firmware which provides serial terminal communications at 4800 BAUD (8N1 - <ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to Enter, Inspect and RUN programs on your AVI ELF II. 
+**Experimental**\
+_Lee Hart's MemberCHIP firmware was designed to run on a minimalist 1802 microcomputer platform running at a clock speed 4MHz which is just over twice the speed of the ELF II. The clock speed of the CPU is used to generate the appropriate BAUD rate that the software requires for terminal connection so a slight non-permanent modification is necessary if you choose to run the MemberCHIP software on your ELF II. To get the ELF II up to speed, you will need to remove the 74HC74 (A16) that is used as a frequency divider and insert a jumper in the A16 socket to connect pins 3 to 5. This will disconnect the 1861 graphics chip from the clock and will send the full 3.579545MHz clock signal directly to the 1802 which is just fast enough to be compatible with the MemberCHIP software. _
 
-To use the Lee Hart's MemberCHIP Firmware with your AVI Hyperboard, you will need to have your ELF II main board configured to use the expansion card by setting jumper J9 to "DISP ST" as described above. 
+The AVI ELF II and Hyperboard can be configured to be used with Lee Hart's MemberCHIP Firmware which provides serial terminal communications at 4800 BAUD (8N1 - <ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to use the MemberCHIP software on your AVI ELF II. 
 
-You will need to set your Hyperboard memory settings at J8 to place ROM Low and RAM High. 
+|Commands            |Description|
+|--------            |-----------|
+|H                   |Help|
+|B                   |BASIC level 3 v1.1|
+|P                   |Play Adventureland|
+|L                   |Load program or data (Intel HEX format)|
+|V                   |View 1802 registers|
+|Daaaa bbbb<CR>      |Disassemble Opcodes from aaaa to bbbb|
+|Maaaa bbbb<CR>      |Memory read from aaaa for bbbb bytes|
+|Waaaa dd dd..<CR>   |Write to memory until <CR>|
+|Saaaa bbbb<CR>      |Save memory at aaaa for bbbb bytes (Intel HEX format)|
+|Taaaa bbbb cccc<CR> |Transfer (copy) memory from aaaa to bbbb for cccc bytes|
+|Raaaa<CR>           |Run program with R0=aaaa, P=0, X=0, Q=1|
+  
+All commands are UPPERCASE. All numbers are HEX. <ESC> aborts a command.
+
+To use the Lee Hart's MemberCHIP Firmware with your AVI Hyperboard, you will need to have your ELF II main board configured to use the expansion card by setting jumper J9 to "DISP ST" as described above in the section on Jumper Settings. 
+
+You will need to set your Hyperboard memory settings at J8 to place ROM Low and RAM High as described above in the section on Jumper Settings. 
 
 For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Q/EF3. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q non-inverted for Tx and EF3 non inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground.
 
