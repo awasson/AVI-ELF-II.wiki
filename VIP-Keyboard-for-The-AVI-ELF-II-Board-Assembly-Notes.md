@@ -94,6 +94,8 @@ In Progress...
 
 ## Checkout and Testing
 
+![IMG_0629](https://github.com/awasson/AVI-ELF-II/assets/2935397/748161d1-6b9c-426e-92c7-53e4064a7038)
+
 In Progress...
 
 ### Initial Testing
