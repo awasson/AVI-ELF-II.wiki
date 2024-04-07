@@ -223,7 +223,10 @@ _Lee Hart's MemberCHIP firmware was designed to run on a minimalist 1802 microco
 
 ![IMG_0633](https://github.com/awasson/AVI-ELF-II/assets/2935397/e49fa0d4-4cf8-43ae-a851-646db1e09fc2)
 
-The AVI ELF II and Hyperboard can be configured to be used with Lee Hart's MemberCHIP Firmware which provides serial terminal communications at 4800 BAUD (8N1 - <ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to use the MemberCHIP software on your AVI ELF II. 
+The AVI ELF II and Hyperboard can be configured to be used with Lee Hart's MemberCHIP Firmware which provides serial terminal communications at 4800 BAUD (8N1 - <ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to use the MemberCHIP software on your AVI ELF II.
+
+**MemberCHIP Firmware**\
+Visit [Lee Hart's website](https://sunrise-ev.com/projects.htm#memberchip) to find out more about the MemberCHIP computer and the software that it supports.  
 
 |Commands            |Description|
 |--------            |-----------|
