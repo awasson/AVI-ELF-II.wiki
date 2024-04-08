@@ -245,7 +245,7 @@ The AVI ELF II and Hyperboard can be configured to be used with Lee Hart's Membe
 |Taaaa bbbb cccc<CR> |Transfer (copy) memory from aaaa to bbbb for cccc bytes|
 |Raaaa<CR>           |Run program with R0=aaaa, P=0, X=0, Q=1|
   
-All commands are UPPERCASE. All numbers are HEX. <ESC> aborts a command.
+All commands are UPPERCASE. All numbers are HEX. &lt;ESC&gt; aborts a command.
 
 To use the Lee Hart's MemberCHIP Firmware with your AVI Hyperboard, you will need to have your ELF II main board configured to use the expansion card by setting jumper J9 to "DISP ST" as described above in the section on Jumper Settings. 
 
