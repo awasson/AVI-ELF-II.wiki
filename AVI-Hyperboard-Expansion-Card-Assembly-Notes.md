@@ -253,4 +253,6 @@ You will need to set your Hyperboard memory settings at J8 to place ROM Low and 
 
 For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Q/EF3. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q non-inverted for Tx and EF3 non inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground. The photo below illustrates the settings that configure the Hyperboard to use a 27C256 EPROM with the MemberCHIP firmware on an ELF II system. 
 
+**Note**: You will need to disable the auto boot feature on your Hyperboard in order to allow your ELF II computer to execute the instruction code on the MemberCHIP ROM.
+
 ![IMG_0631](https://github.com/awasson/AVI-ELF-II/assets/2935397/bc4fab45-2591-43d9-a74f-0e82fb7fb69c)
