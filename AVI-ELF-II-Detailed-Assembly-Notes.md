@@ -294,7 +294,7 @@ Learn how to program your AVI ELF II Rev D Variant through the lessons in the [S
 
 Here are [A few simple programs to exercise the AVI ELF II](http://madrona.ca/e/cosmacElf/programs.html) that I found on the Internet.
 
-The [COSMAC ELF Website](https://www.cosmacelf.com] is a wonderful resource for information, articles and software. 
+The [COSMAC ELF Website](https://www.cosmacelf.com) is a wonderful resource for information, articles and software. 
 
 ## Troubleshooting
 We have done our best to make sure that the AVI ELF II microcomputer is as rugged and dependable as the original Netronics computer; nonetheless cutting edge 1970’s technology can be temperamental. Below are two troubleshooting areas that we have encountered and the steps that we followed to resolve them. An oscilloscope that can work in frequencies at 5MHz or better is a handy tool to have when troubleshooting microcomputers like the AVI ELF II. 
