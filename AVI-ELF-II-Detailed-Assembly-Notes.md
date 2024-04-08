@@ -294,6 +294,27 @@ Learn how to program your AVI ELF II Rev D Variant through the lessons in the [S
 
 Here are [A few simple programs to exercise the AVI ELF II](http://madrona.ca/e/cosmacElf/programs.html) that I found on the Internet.
 
+The [COSMAC ELF Website](https://www.cosmacelf.com] is a wonderful resource for information, articles and software. 
+
+##Troubleshooting
+We have done our best to make sure that the AVI ELF II microcomputer is as rugged and dependable as the original Netronics computer; nonetheless cutting edge 1970’s technology can be temperamental. 
+
+###Unresponsive Hex Keyboard
+If you find that keystrokes are not being registered on the data displays each time you press the input button when the ELF II is in program entry mode, it may be that the crystal controlled clock is not working. 
+
+An oscilloscope that is capable of handling signals up to 5MHz would be a handy tool to see if the clock is oscillating and at what frequency. Probe pin 1 of the CDP1802 to see if it is getting a clock signal. It should see a clock signal of approximately 1.79MHz. 
+
+If it is not getting a clock signal at Pin 1, check the 74LS00 which is responsible for generating the clock signal in conjunction with the crystal; a 74HC00 is a suitable substitute if you can’t find a 74LS00. 
+
+If it is getting a clock signal at pin 1 of the CPU but it is reading about 3.57MHz, it may be that the CPU can’t operate at that speed; although most CDP1802’s will run up to 6MHz, some older 1802 chips are not able to operate at 3.57MHz. check the 74HC74 that is wired as a frequency divider.
+
+###No signal from the CDP1861 Pixie Video Circuit
+If you are not receiving a video signal when you try to enable the Pixie Graphics circuit, it is most likely a problem with the clock circuit. If the computer is functioning correctly in all other aspects except for the video output, it is more than likely a problem with the 74HC74 frequency divider. check pin 1 of the CDP1861 chip with an oscilloscope to ensure that it is receiving a 1.79MHz signal. 
+
+If the CDP1861 is getting no clock signal, check pin 3 on the 74HC74 to ensure that it is getting a clock signal of approximately 3.57MHz from the 74LS00. Then check pin 5 of the 74HC74 it should be showing a clock signal of 1.79MHz which goes to the CPU. Check pin 6 of the 74HC74 which is the inverse signal of the CPU clock signal that goes to the CDP1861. It should read 1.79MHz. If you are not getting the expected readings, there is a problem with the clock or the frequency divider. 
+
+**Note**: We recommend using a 74HC74 and not a 74LS74 or SN7474 for the frequency divider because we have found that the 74SN74 devices we have been testing with are not capable of keeping up with the clock circuit and are not dividing the frequency. 
+
 Happy Computing!!
 
 
