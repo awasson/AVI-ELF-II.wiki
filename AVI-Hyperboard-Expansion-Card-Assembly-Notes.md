@@ -255,4 +255,4 @@ For the serial connection, you will need to set the jumpers on your Hyperboard f
 
 **Note**: You will need to disable the auto boot feature on your Hyperboard in order to allow your ELF II computer to execute the instruction code on the MemberCHIP ROM when you toggle the run switch up. After you toggle the Run switch to the Run position, press any key to activate the program; the terminal will print a welcome message. Type an upper case H for the command menu. 
 
-![IMG_0631](https://github.com/awasson/AVI-ELF-II/assets/2935397/bc4fab45-2591-43d9-a74f-0e82fb7fb69c)
+![IMG_0635](https://github.com/awasson/AVI-ELF-II/assets/2935397/dbb994fc-0566-4f52-8795-489d6a4b6845)
