@@ -297,16 +297,18 @@ Here are [A few simple programs to exercise the AVI ELF II](http://madrona.ca/e/
 The [COSMAC ELF Website](https://www.cosmacelf.com] is a wonderful resource for information, articles and software. 
 
 ## Troubleshooting
-We have done our best to make sure that the AVI ELF II microcomputer is as rugged and dependable as the original Netronics computer; nonetheless cutting edge 1970’s technology can be temperamental. 
+We have done our best to make sure that the AVI ELF II microcomputer is as rugged and dependable as the original Netronics computer; nonetheless cutting edge 1970’s technology can be temperamental. Below are two troubleshooting areas that we have encountered and the steps that we followed to resolve them. An oscilloscope that can work in frequencies at 5MHz or better is a handy tool to have when troubleshooting microcomputers like the AVI ELF II. 
 
 ### Unresponsive Hex Keyboard
-If you find that keystrokes are not being registered on the data displays each time you press the input button when the ELF II is in program entry mode, it may be that the crystal controlled clock is not working. 
+If you find that keystrokes are not being registered on the data displays each time you press the input button when the ELF II is in program entry mode, it may be that the crystal controlled clock is not working. If this is the case, more than likely the HEX data displays will register 00 and will not step through the program memory or accept entries into the program memory. 
 
-An oscilloscope that is capable of handling signals up to 5MHz would be a handy tool to see if the clock is oscillating and at what frequency. Probe pin 1 of the CDP1802 to see if it is getting a clock signal. It should see a clock signal of approximately 1.79MHz. 
+An oscilloscope that is capable of handling signals up to 5MHz would be a handy tool to see if the clock is oscillating and at what frequency. Probe pin 1 of the CDP1802 to see if it is getting a clock signal. It should see a clock signal of approximately 1.79MHz. You can also probe the expansion bus pads on the main board where it is marked 3.57MHz where you should find the corresponding clock signal. 
 
-If it is not getting a clock signal at Pin 1, check the 74LS00 which is responsible for generating the clock signal in conjunction with the crystal; a 74HC00 is a suitable substitute if you can’t find a 74LS00. 
+If I you are not reading a clock signal at Pin 1 or on the expansion bus then check the 74LS00 located at the bottom of the main board beside the CDP1861 display chip. The 74LS00 is responsible for generating the clock signal in conjunction with the crystal. Although the board is marked for a 74LS00, a 74HC00 is a suitable substitute if you can’t find a 74LS00. 
 
-If it is getting a clock signal at pin 1 of the CPU but it is reading about 3.57MHz, it may be that the CPU can’t operate at that speed; although most CDP1802’s will run up to 6MHz, some older 1802 chips are not able to operate at 3.57MHz. check the 74HC74 that is wired as a frequency divider.
+If you are reading a clock signal at pin 1 of the CDP1802 CPU but it is reading at about 3.57MHz, there may be a couple of things going on. It may be that the clock signal from the 74LS00/74HC00 is overwhelming the 74HC74 and it is no longer dividing the frequency. Although most CDP1802’s will run up to 6MHz, some older 1802 chips are not able to operate above 2.5MHz. check the 74HC74 that is wired as a frequency divider; pin 3 should read 3.57MHz and pins 5 and 6 should read at 1.79MHz. If all three pins read 3.57MHz then the clock is overwhelming the 7474 and a a replacement should be tried. 
+
+**Note**: We recommend using a 74HC74 and not a 74LS74 or SN7474 for the frequency divider because we have found that the 74SN74 devices we have been testing with are not capable of keeping up with the clock circuit and are not dividing the frequency. 
 
 ### No signal from the CDP1861 Pixie Video Circuit
 If you are not receiving a video signal when you try to enable the Pixie Graphics circuit, it is most likely a problem with the clock circuit. If the computer is functioning correctly in all other aspects except for the video output, it is more than likely a problem with the 74HC74 frequency divider. check pin 1 of the CDP1861 chip with an oscilloscope to ensure that it is receiving a 1.79MHz signal. 
