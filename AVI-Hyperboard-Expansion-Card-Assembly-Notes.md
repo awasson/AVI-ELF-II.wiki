@@ -262,11 +262,10 @@ The image below is a photo of the Hyperboard configured to use the MemberCHIP Ca
 
 ![IMG_0636](https://github.com/awasson/AVI-ELF-II/assets/2935397/f363d06b-7e74-4e4b-889d-0db92cbad562)
 
-Mike Riley's "Diskless" Firmware has a number driven menu so once the computer is switched to RUN mode, press the Enter key to prompt the commands menu. 
+Mike Riley's "Diskless" Firmware uses a number driven menu. After the computer is switched to RUN mode, press the Enter key on your computer running the terminal program to prompt the commands menu; then select the command that you would like to run. 
 
 **Mike Riley's "Diskless" Firmware for MemberCHIP ROM contains the following feature-set:**
 
-Below is the command feature-set for the software:
 |Commands |Description|
 |-------- |-----------|
 |1.| Rc/Basic L2|
