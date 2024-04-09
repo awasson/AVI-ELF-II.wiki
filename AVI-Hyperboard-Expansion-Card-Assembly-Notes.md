@@ -255,7 +255,7 @@ For the serial connection, you will need to set the jumpers on your Hyperboard f
 
 ### Using the Hyperboard with Mike Riley's "Diskless" Firmware for MemberCHIP.
 **Experimental**\
-_With the Hyperboard configured as described above, an EPROM or EEPROM can be programmed to use with Mike Riley's "Diskless" Firmware for MemberCHIP. The firmware we can use to achieve this with was compiled by Gaston Williams with assistance from Mike Riley and can be found on the Fourstix GitHub Repo. [Get the firmware here}(https://github.com/fourstix/Elfos-Diskless-Rom)._  
+_With the Hyperboard configured as described above, an EPROM or EEPROM can be programmed to use with Mike Riley's "Diskless" Firmware for MemberCHIP. The firmware we can use to achieve this with was compiled by Gaston Williams with assistance from Mike Riley and can be found on the Fourstix GitHub Repo. [Get the firmware here](https://github.com/fourstix/Elfos-Diskless-Rom)._  
 
 Mike Riley's "Diskless" Firmware has a number driven menu so once the computer is switched to RUN mode, press the Enter key to prompt the commands menu. 
 
