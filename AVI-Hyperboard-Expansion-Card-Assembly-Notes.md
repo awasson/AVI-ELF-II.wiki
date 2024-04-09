@@ -256,7 +256,7 @@ All commands are UPPERCASE. All numbers are HEX. &lt;ESC&gt; aborts a command.
 
 ### Using the Hyperboard with Mike Riley's "Diskless" Firmware for MemberCHIP.
 **Experimental**\
-_With the Hyperboard configured as described above for use with Lee Hart's MemberCHIP Card Firmware, we can also use with Mike Riley's "Diskless" Firmware for MemberCHIP. The firmware we use to achieve this with was written by Mike Riley with updates by Al Williams and Gaston Williams and compiled by Gaston Williams. It can be found on the Fourstix GitHub Repo. [Get the firmware here](https://github.com/fourstix/Elfos-Diskless-Rom)._  
+_With the Hyperboard configured as described above for use with Lee Hart's MemberCHIP Card firmware, we can also run Mike Riley's "Diskless" Firmware for MemberCHIP. The firmware we can use to achieve this with was written by Mike Riley with updates by Al Williams and Gaston Williams and compiled by Gaston Williams. It can be found on the Fourstix GitHub Repo. [Get the firmware here](https://github.com/fourstix/Elfos-Diskless-Rom)._  
 
 The image below is a photo of the Hyperboard configured to use the MemberCHIP Card version of Mike Riley's Diskless OS. The ELF II is running with the 74HC74 bypassed so that it can run at 3.579MHz and the terminal BAUD rate is 4800.  
 
