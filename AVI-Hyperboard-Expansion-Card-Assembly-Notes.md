@@ -214,7 +214,7 @@ More to come...
 
 ### Using the Hyperboard with Mike Riley's PicoELF V2 "Diskless" Firmware  
 
-More to come...
+In Progress. The BAUD RATE is a currently a problem see the section below on Using the Hyperboard with Mike Riley's Diskless Firmware for MemberCHIP.
 
 ### Using the Hyperboard with Lee Hart's Membership Card Firmware 
 
@@ -256,3 +256,20 @@ For the serial connection, you will need to set the jumpers on your Hyperboard f
 **Note**: You will need to disable the auto boot feature on your Hyperboard in order to allow your ELF II computer to execute the instruction code on the MemberCHIP ROM when you toggle the run switch up. After you toggle the Run switch to the Run position, press any key to activate the program; the terminal will print a welcome message. Type an upper case H for the command menu. 
 
 ![IMG_0635](https://github.com/awasson/AVI-ELF-II/assets/2935397/dbb994fc-0566-4f52-8795-489d6a4b6845)
+
+### Using the Hyperboard with Mike Riley's "Diskless" Firmware for Lee Hart's MemberCHIP.
+
+
+Mike Riley's "Diskless" Firmware is number driven so once the computer is switched to RUN mode, press the Enter key to prompt the commands menu. Below is the command feature-set for the software:
+|Commands |Description|
+|-------- |-----------|
+|1.| Rc/Basic L2|
+|2.| Rc/Forth|
+|3.| Rc/Lisp|
+|4.| EDTASM|
+|5.| VTL2|
+|6.| Visual/02|
+|7.| Minimon|
+|8.| Dump Memory|
+|9.| Load Memory|
+
