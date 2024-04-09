@@ -264,6 +264,8 @@ The image below is a photo of the Hyperboard configured to use the MemberCHIP Ca
 
 Mike Riley's "Diskless" Firmware has a number driven menu so once the computer is switched to RUN mode, press the Enter key to prompt the commands menu. 
 
+**Mike Riley's "Diskless" Firmware for MemberCHIP ROM contains the following feature-set:**
+
 Below is the command feature-set for the software:
 |Commands |Description|
 |-------- |-----------|
