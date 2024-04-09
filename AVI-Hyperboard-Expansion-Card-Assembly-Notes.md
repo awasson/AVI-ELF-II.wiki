@@ -225,6 +225,16 @@ _Lee Hart's MemberCHIP firmware was designed to run on a minimalist 1802 microco
 
 The AVI ELF II and Hyperboard can be configured to be used with Lee Hart's MemberCHIP Firmware which provides serial terminal communications at 4800 BAUD (8N1 - <ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to use the MemberCHIP software on your AVI ELF II.
 
+To use the Lee Hart's MemberCHIP Firmware with your AVI Hyperboard, you will need to have your ELF II main board configured to use the expansion card by setting jumper J9 to "DISP ST" as described above in the section on Jumper Settings. 
+
+You will need to set your Hyperboard memory settings at J8 to place ROM Low and RAM High as described above in the section on Jumper Settings. 
+
+For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Q/EF3. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q non-inverted for Tx and EF3 non inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground. The photo below illustrates the settings that configure the Hyperboard to use a 27C256 EPROM with the MemberCHIP firmware on an ELF II system. 
+
+**Note**: You will need to disable the auto boot feature on your Hyperboard in order to allow your ELF II computer to execute the instruction code on the MemberCHIP ROM when you toggle the run switch up. After you toggle the Run switch to the Run position, press any key to activate the program; the terminal will print a welcome message. Type an upper case H for the command menu. 
+
+![IMG_0635](https://github.com/awasson/AVI-ELF-II/assets/2935397/dbb994fc-0566-4f52-8795-489d6a4b6845)
+
 **The MemberCHIP firmware ROM contains the following feature-set:**
 
 |Commands            |Description|
@@ -243,15 +253,6 @@ The AVI ELF II and Hyperboard can be configured to be used with Lee Hart's Membe
   
 All commands are UPPERCASE. All numbers are HEX. &lt;ESC&gt; aborts a command.
 
-To use the Lee Hart's MemberCHIP Firmware with your AVI Hyperboard, you will need to have your ELF II main board configured to use the expansion card by setting jumper J9 to "DISP ST" as described above in the section on Jumper Settings. 
-
-You will need to set your Hyperboard memory settings at J8 to place ROM Low and RAM High as described above in the section on Jumper Settings. 
-
-For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Q/EF3. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q non-inverted for Tx and EF3 non inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground. The photo below illustrates the settings that configure the Hyperboard to use a 27C256 EPROM with the MemberCHIP firmware on an ELF II system. 
-
-**Note**: You will need to disable the auto boot feature on your Hyperboard in order to allow your ELF II computer to execute the instruction code on the MemberCHIP ROM when you toggle the run switch up. After you toggle the Run switch to the Run position, press any key to activate the program; the terminal will print a welcome message. Type an upper case H for the command menu. 
-
-![IMG_0635](https://github.com/awasson/AVI-ELF-II/assets/2935397/dbb994fc-0566-4f52-8795-489d6a4b6845)
 
 ### Using the Hyperboard with Mike Riley's "Diskless" Firmware for MemberCHIP.
 **Experimental**\
