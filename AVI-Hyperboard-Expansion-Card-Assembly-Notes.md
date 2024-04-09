@@ -212,10 +212,6 @@ will be displayed on the readouts and the Q LED will come on.
 
 More to come...
 
-### Using the Hyperboard with Mike Riley's PicoELF V2 "Diskless" Firmware  
-
-In Progress. The BAUD RATE is a currently a problem see the section below on Using the Hyperboard with Mike Riley's Diskless Firmware for MemberCHIP.
-
 ### Using the Hyperboard with Lee Hart's Membership Card Firmware 
 
 **Experimental**\
@@ -257,10 +253,13 @@ For the serial connection, you will need to set the jumpers on your Hyperboard f
 
 ![IMG_0635](https://github.com/awasson/AVI-ELF-II/assets/2935397/dbb994fc-0566-4f52-8795-489d6a4b6845)
 
-### Using the Hyperboard with Mike Riley's "Diskless" Firmware for Lee Hart's MemberCHIP.
+### Using the Hyperboard with Mike Riley's "Diskless" Firmware for MemberCHIP.
+**Experimental**\
+_With the Hyperboard configured as described above, an EPROM or EEPROM can be programmed to use with Mike Riley's "Diskless" Firmware for MemberCHIP. The firmware we can use to achieve this with was compiled by Gaston Williams with assistance from Mike Riley and can be found on the Fourstix GitHub Repo. [Get the firmware here}(https://github.com/fourstix/Elfos-Diskless-Rom)._  
 
+Mike Riley's "Diskless" Firmware has a number driven menu so once the computer is switched to RUN mode, press the Enter key to prompt the commands menu. 
 
-Mike Riley's "Diskless" Firmware is number driven so once the computer is switched to RUN mode, press the Enter key to prompt the commands menu. Below is the command feature-set for the software:
+Below is the command feature-set for the software:
 |Commands |Description|
 |-------- |-----------|
 |1.| Rc/Basic L2|
