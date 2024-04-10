@@ -230,6 +230,7 @@ ElfOS BIOS Copyright (C) 2004-2020 by Mike Riley._
 |    CALL addr                   | -- CALL an application program w/SCRT (P=3)|
 |    RUN [addr]                  | -- RUN an application program (P=0)|
 |    CONT[inue]                  | -- continue after a break point|
+
 |BUILT IN LANGUAGES | |
 |--------|--------|
 |    BAS[ic] [NEW\|OLD]           |-- rc/BASIC L2 interpreter|
@@ -237,6 +238,54 @@ ElfOS BIOS Copyright (C) 2004-2020 by Mike Riley._
 |    ASM [NEW\|OLD]               |-- interactive editor and assembler|
 |    VI[sual]                    |-- Visual/02 interactive debugger|
 |    SED[it]                     |-- disk sector editor|
+
+|MEMORY AND I/O COMMANDS | |
+|--------|--------|
+|    E[xamine] addr                      |-- examine one byte|
+|    E[xamine] addr1 addr2               |-- dump a range of bytes|
+|    D[eposit] addr data [data ...]      |-- deposit data in memory|
+|    IN[put] port                        |-- read data from an I/O port|
+|    OU[tput] port data                  |-- write data to an I/O port|
+|    :llaaaattdddd..cc                   |-- load an INTEL hex record|
+
+|SET COMMANDS | |
+|--------|--------|
+|    SE[t] Q [0\|1]                       |-- set or reset Q output|
+|    SE[t] DA[te] mm/dd/yyyy hh:mm:ss    |-- set RTC date and time|
+|    SE[t] RES[tart] [addr\|BOOT\|NONE]    |-- set power on action|
+|    SE[t] NVR DEFAULT                   |-- initialize NVR to default values|
+
+|SHOW COMMANDS | |
+|--------|--------|
+|    SH[ow] CPU          |-- show CPU type and speed (requires RTC)|
+|    SH[ow] DA[te]       |-- show current date and time|
+|    SH[ow] DP           |-- show monitor data page|
+|    SH[ow] EF           |-- show status of all EF inputs|
+|    SH[ow] IDE          |-- show all IDE devices|
+|    SH[ow] MEM[ory]     |-- show amount of BIOS memory|
+|    SH[ow] NVR          |-- show contents of the RTC/NVR chip|
+|    SH[ow] TERM[inal]   |-- show console port and baud rate|
+|    SH[ow] REG[isters]  |-- show registers after a breakpoint|
+|    SH[ow] RES[tart]    |-- show restart option|
+|    SH[ow] VER[sion]    |-- show monitor and BIOS version|
+
+|TEST COMMANDS | |
+|--------|--------|
+|    TE[st] RAM          |-- exhaustive test of system RAM|
+|    TE[st] PIX[ie]      |-- test CDP1861 video subsystem|
+
+|OTHER COMMANDS | |
+|--------|--------|
+|    HEL[p]              |-- print this text|
+|    CLS                 |-- clear VT1802 screen|
+|    ; any text          |-- comment command procedures|
+|    ^C                  |-- cancel current command line|
+|    &lt;BREAK&gt;       |-- interrupt execution of long commands|
+
+|STARTUP SWTICH OPTIONS | |
+|--------|--------
+|    0 1 0 0 &nbsp; &nbsp; 0 0 1 0   |-- force SRAM to be initialized|
+|    0 1 0 0 &nbsp; &nbsp; 0 0 1 1   |-- force SRAM and NVR both to be initialized|
 
 More to come...
 
