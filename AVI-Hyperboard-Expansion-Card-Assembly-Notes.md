@@ -208,7 +208,17 @@ now automatically in the examine mode.
 If you are in the monitor program and select an illegal operating code (other than those spelled out above), an EE
 will be displayed on the readouts and the Q LED will come on.
 
-### Using the Hyperboard with Bob Armstrongs's STG ELF 2K Firmware  
+### Using the Hyperboard with Robert Armstrongs's STG ELF 2K Firmware  
+
+In order to run Robert Armstrongs's STG ELF 2K Firmware, you will need to set jumper J3 on the AVI ELF II main board, just below the CDP1861 Pixie Graphics Chip, to 161. Set Jumper 11 on the main board to NO and set Jumper 9 on the main board to EF1. 
+
+For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Inverted Q and Inverted EF3. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q inverted for Tx and EF3 inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground. It is probably best to set the BAUD rate on your terminal to 2400.  
+
+When you flip the run switch from RESET to RUN on your ELF II, the STG Firmware will run a system check and the status codes will be displayed on the data LED's. If the firmware runs into an issue, a status code will be displayed and you can look up the reason in the STG ELF2K Manual (available on the STG website). When the data LED's display the Hex code 16, the system is waiting for you to press a key on your terminal keyboard. When you press a key, you will receive the following message in your terminal window:
+
+_COSMAC ELF 2000  EPROM V120 CHECKSUM F0CB  SRAM 32K INITIALIZED
+Copyright (C) 2004-2020 by Spare Time Gizmos.  All rights reserved.
+ElfOS BIOS Copyright (C) 2004-2020 by Mike Riley._
 
 More to come...
 
