@@ -212,9 +212,9 @@ will be displayed on the readouts and the Q LED will come on.
 
 The AVI ELF II and Hyperboard can be configured to be used with Robert Armstrongs's STG ELF 2K Firmware which provides serial terminal communications at 2400 BAUD 8N1 (<ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to use the STG ELF 2K software on your AVI ELF II.
 
-In order to run Robert Armstrongs's STG ELF 2K Firmware, you will need to set jumper J3 on the AVI ELF II main board, just below the CDP1861 Pixie Graphics Chip, to 161. Set Jumper 11 on the main board to NO and set Jumper 9 on the main board to EF1. 
+In order to run Robert Armstrongs's STG ELF 2K Firmware, you will need to set jumper J3 on the AVI ELF II main board, just below the CDP1861 Pixie Graphics Chip, to 161. Set Jumper 11 on the main board to I69 and set Jumper 9 on the main board to DISP ST. 
 
-For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Inverted Q and Inverted EF3. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q inverted for Tx and EF3 inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground. If the system is unstable at a BAUD rate of 2400, it is probably best to set the BAUD rate on your terminal to 1200.  
+For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Inverted Q and Inverted EF3. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q inverted for Tx and EF3 inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground. 
 
 When you flip the run switch from RESET to RUN on your ELF II, the STG Firmware will run a system check and the status codes will be displayed on the data LED's. If the firmware runs into an issue, a status code will be displayed and you can look up the reason in the STG ELF2K Manual (available on the STG website). When the data LED's display the Hex code 16, the system is waiting for you to press a key on your terminal keyboard. When you press a key, you will receive the following message in your terminal window:
 
