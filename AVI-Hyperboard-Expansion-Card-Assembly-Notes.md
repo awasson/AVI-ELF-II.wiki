@@ -216,8 +216,8 @@ For the serial connection, you will need to set the jumpers on your Hyperboard f
 
 When you flip the run switch from RESET to RUN on your ELF II, the STG Firmware will run a system check and the status codes will be displayed on the data LED's. If the firmware runs into an issue, a status code will be displayed and you can look up the reason in the STG ELF2K Manual (available on the STG website). When the data LED's display the Hex code 16, the system is waiting for you to press a key on your terminal keyboard. When you press a key, you will receive the following message in your terminal window:
 
-_COSMAC ELF 2000  EPROM V120 CHECKSUM F0CB  SRAM 32K INITIALIZED
-Copyright (C) 2004-2020 by Spare Time Gizmos.  All rights reserved.
+_COSMAC ELF 2000  EPROM V120 CHECKSUM F0CB  SRAM 32K INITIALIZED\
+Copyright (C) 2004-2020 by Spare Time Gizmos.  All rights reserved.\
 ElfOS BIOS Copyright (C) 2004-2020 by Mike Riley._
 
 More to come...
