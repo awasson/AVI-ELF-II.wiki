@@ -224,13 +224,13 @@ ElfOS BIOS Copyright (C) 2004-2020 by Mike Riley._
 
 **Typing HELP will bring up the STG Firmware Feature-set and Programs**
 
-|PROGRAM CONTROL COMMANDS                                                    |
+|PROGRAM CONTROL COMMANDS        |                                           |
 |    B[oot]                      |-- Boot ElfOS disk operating system|
 |    CALL addr                   |-- CALL an application program w/SCRT (P=3)|
 |    RUN [addr]                  |-- RUN an application program (P=0)|
 |    CONT[inue]                  |-- continue after a break point|
-|                                                                            |
-|BUILT IN LANGUAGES                                                          |
+|                                |                                           |
+|BUILT IN LANGUAGES              |                                           |
 |    BAS[ic] [NEW|OLD]           |-- rc/BASIC L2 interpreter|
 |    FOR[th] [NEW|OLD]           |-- rc/Forth interpreter|
 |    ASM [NEW|OLD]               |-- interactive editor and assembler|
