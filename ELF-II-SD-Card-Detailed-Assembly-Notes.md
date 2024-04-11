@@ -80,3 +80,6 @@ The final component is the DB9 Serial port connector. The connector will snap in
 ## Using the ELF II SD Card
 
 In progress... 
+
+## Troubleshooting
+Currently we have not run into any issues that have required troubleshooting but this document is being actively maintained and we will update it with any troubleshooting issues and fixes as we come across them. 
