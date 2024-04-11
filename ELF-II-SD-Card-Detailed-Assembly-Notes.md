@@ -41,5 +41,13 @@ After the diodes, resistors are the next smallest components so they are next to
 
 ![IMG_0649](https://github.com/awasson/AVI-ELF-II/assets/2935397/58d96aef-d0ca-4ade-ae35-522d759482b6)
 
+### 4 - Capacitors
+The 19 capacitors that populate the board are the next smallest components after the resistors so they are the next components to install.
+
+The shape of the capacitors make them a little tricky to solder in vertically but with some care and attention they should be reasonably simple to install. Take care not to overheat the capacitors when you install them. It should only take a fraction of a second to solder each end with a good soldering iron and good quality solder.
+
+**Note:** There are 5 tantalum 1uf capacitors that support the MAX232 chip. In this example build, I chose to install 3 SMD (surface mount) 1uf tantalum capacitors and 2 through-hole 1uf tantalum capacitors. This was just personal preference and there is no performance advantage using SMD over through-hole parts. Install the style of capacitors that you are most comfortable working with.  
+
+![IMG_0650 2](https://github.com/awasson/AVI-ELF-II/assets/2935397/c022ec23-ab17-4efd-94b0-566ee959d0dd)
 
 In progress... 
