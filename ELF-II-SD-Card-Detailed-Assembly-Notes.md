@@ -16,9 +16,23 @@ We suggest that all integrated circuits for your ELF II SD expansion card are in
 ### Start Small
 The easiest way to build the ELF II SD expansion card is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction. 
 
-### 1 - Diodes
-Our build methodology begins with installing the 7-1N914 diodes. Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
+### 1 - SD Drive Socket
+Generally on a PC board build, we would suggest starting with diodes, resistors and capacitors before installing a socket however due to the surface mount nature of the SD Socket and the positioning of components around it, we have chosen to install the SD Card Socket first. 
+
+In this example build, I have used non-corrosive solder paste on the PC board pads and used small strips of painter's tape to hold the socket in place for soldering. You will want a very fine tipped soldering iron and small gauge solder; I used 0.5mm diameter solder. 
+
+![IMG_0643](https://github.com/awasson/AVI-ELF-II/assets/2935397/e1ade1ff-8470-405b-8e6e-e9d5a0a16591)
+
+After ensuring that the alignment was perfect, I soldered the metal tabs at the top of the socket to the board and then soldered the 11 conductors to the pads on the PC board. I used a toothpick to clean up any left over solder paste. 
+
+![IMG_0646](https://github.com/awasson/AVI-ELF-II/assets/2935397/e3819ef2-651a-4bc4-8e36-3865693447a8)
+
+### 2 - Diodes
+Next up in this build, we installed the 7-1N914 diodes. I bent the leads at 90 degrees with with small needle nose pliers, then inserted the diodes and taped them in place on the top of the board with painter's tape to hold them in place. After soldering them in I removed the tape. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
 
 **Note:** If 1N914 diodes are unavailable, for our purposes 1N4148 diodes are a suitable substitute.
+
+![IMG_0647](https://github.com/awasson/AVI-ELF-II/assets/2935397/89dee151-d8da-4f70-9747-8f6b7c124203)
+
 
 In progress... 
