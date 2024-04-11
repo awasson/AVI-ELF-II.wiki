@@ -34,5 +34,12 @@ Next up in this build, we installed the 7-1N914 diodes. I bent the leads at 90 d
 
 ![IMG_0647](https://github.com/awasson/AVI-ELF-II/assets/2935397/89dee151-d8da-4f70-9747-8f6b7c124203)
 
+### 3 - Resistors
+After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the 12 resistors on the board.
+
+**Note:** There is 1 resistor networks to install on the board but we tend to install resistor networks later during the build after all of the lower profile components have been installed.
+
+![IMG_0649](https://github.com/awasson/AVI-ELF-II/assets/2935397/58d96aef-d0ca-4ade-ae35-522d759482b6)
+
 
 In progress... 
