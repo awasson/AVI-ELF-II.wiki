@@ -50,4 +50,29 @@ The shape of the capacitors make them a little tricky to solder in vertically bu
 
 ![IMG_0650 2](https://github.com/awasson/AVI-ELF-II/assets/2935397/c022ec23-ab17-4efd-94b0-566ee959d0dd)
 
+### 5 - Resistor Network
+
+Install the resistor network component next (RN1). These resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing it to make sure that you have them oriented in the correct direction. RN1 has the common pin located on the first pin on the left of the device.
+
+### 6 - Status LED’s 
+
+Install the 8 LED's for Boot ROM, Status and Communications, taking care to make sure that they are oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead.
+
+### 7 - 78L33 3.3V 100MA Voltage Regulator 
+
+### 8 - IC Sockets
+
+We have taken care with the SD Card Expansion Card board to orient all IC's consistently. All IC's are oriented vertically with the notch locating pin #1 up. Please take care to install your IC sockets and IC's accordingly.
+
+### 9 - Jumper Pin Headers
+
+The jumper pins are made up from Breakaway Male Pins Headers that come in rows of 40 conductors that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses.
+
+Note: For JP2 (SD Card Enable), we are using a micro sized SPDT switch. This allows us to switch between ALWAYS and  BOOT. We purchased these switches from Amazon. They were describes as: "uxcell uxcell55 Pcs 3 Terminals PCB Mount 2 Position SPDT Mini Slide Switch"
+
+### 10 - DB9 Serial Plug Connector
+The final component is the DB9 Serial port connector. The connector will snap in place and you can then solder the friction connectors on each side of the plug to the board as well as the connections for the 9 pins. 
+
+
+
 In progress... 
