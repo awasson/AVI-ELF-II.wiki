@@ -212,7 +212,7 @@ will be displayed on the readouts and the Q LED will come on.
 
 The AVI ELF II and Hyperboard can be configured to be used with Robert Armstrongs's STG ELF 2K Firmware which provides serial terminal communications at 2400 BAUD 8N1 (<ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to use the STG ELF 2K software on your AVI ELF II.
 
-![IMG_0636](https://github.com/awasson/AVI-ELF-II/assets/2935397/27b77b06-4cf4-4ebe-9083-ce66e5ec6687)
+![IMG_0653](https://github.com/awasson/AVI-ELF-II/assets/2935397/01b66452-4ac1-4f8c-837a-9508cc3bbaa9)
 
 In order to run Robert Armstrongs's STG ELF 2K Firmware, you will need to set jumper J3 on the AVI ELF II main board, just below the CDP1861 Pixie Graphics Chip, to 161. Set Jumper 11 on the main board to I69 and set Jumper 9 on the main board to DISP ST. 
 
