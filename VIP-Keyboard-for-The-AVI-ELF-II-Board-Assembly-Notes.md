@@ -1,6 +1,6 @@
 ## Assembly Manual
 
-![AVI ELF II VIP Personality Board](https://github.com/awasson/AVI-ELF-II/blob/a2db4a514dcb3d19f901ae8c9ed2e4b699068a16/notes/AVIELF2-VIP/AVIELF2-VIP.jpg)
+<img src="https://github.com/awasson/AVI-ELF-II/blob/8b53b2ec36446c2e50bac4996d5d2eec87617d4d/photos/IMG_0656.jpeg" width="50%" />
 
 **This page documents the detailed assembly notes for building the VIP Keyboard for The AVI ELF II Card**. 
 
