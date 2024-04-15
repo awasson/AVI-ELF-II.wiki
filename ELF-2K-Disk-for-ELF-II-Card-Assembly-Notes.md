@@ -1,6 +1,6 @@
 ## Assembly Manual
 
-![ELF 2K Disk for ELF II Card Image](https://github.com/awasson/AVI-ELF-II/blob/9f5d8f6f4a10ec8a94ddcc0aa3b1373e03efc178/notes/AVIELFSTGDISK0/AVIELFSTGDISK0.jpg)
+![ELF 2K Disk for ELF II Card Image](https://github.com/awasson/AVI-ELF-II/blob/8928c67fba4fe1b0681573f0c9db759c360ad798/photos/IMG_0655.jpeg)
 
 **This page documents the detailed assembly notes for building the ELF 2K Disk for ELF II Expansion Card**. 
 
