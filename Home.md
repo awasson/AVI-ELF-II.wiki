@@ -1,4 +1,4 @@
-![ELF II Rev D Variant](https://github.com/awasson/AVI-ELF-II/assets/2935397/c3a29e74-81d0-480c-ba23-b4aa290f1078)
+![ELF II REV D Image A](https://github.com/awasson/AVI-ELF-II/assets/2935397/32ca2b62-0126-47d9-955c-341ba5b3abbf)
 
 ## Welcome to the AVI ELF II Build Wiki!
 
