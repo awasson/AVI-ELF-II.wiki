@@ -1,5 +1,5 @@
 ## Assembly Manual
-![ELF II LED Matrix Display](https://github.com/awasson/AVI-ELF-II/assets/2935397/00e07c38-4f78-40bb-ba13-83aaf9ded826)
+<img src="https://github.com/awasson/AVI-ELF-II/assets/2935397/00e07c38-4f78-40bb-ba13-83aaf9ded826" alt="ELF II LED Matrix Display" width="50%" />
 
 **This page documents the detailed assembly notes for building the ELF II LED Matrix Display plugin daughter board**. 
 
