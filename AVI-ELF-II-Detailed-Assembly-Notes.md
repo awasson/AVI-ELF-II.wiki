@@ -1,5 +1,5 @@
 ## Assembly Manual
-![IELF II REV D Image A](https://github.com/awasson/AVI-ELF-II/assets/2935397/58e33401-bc9b-4b24-893e-4966054c3481)
+![ELF II REV D Image A](https://github.com/awasson/AVI-ELF-II/assets/2935397/32ca2b62-0126-47d9-955c-341ba5b3abbf)
 
 **This page documents the detailed assembly notes for building the AVI ELF II Rev D Variant main board**. 
 ## Notes
