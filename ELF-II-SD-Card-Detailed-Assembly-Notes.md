@@ -66,6 +66,8 @@ Install the 8 LED's for Boot ROM, Status and Communications, taking care to make
 
 We have taken care with the SD Card Expansion Card board to orient all IC's consistently. All IC's are oriented vertically with the notch locating pin #1 up. Please take care to install your IC sockets and IC's accordingly.
 
+![IMG_0694](https://github.com/awasson/AVI-ELF-II/assets/2935397/bef45377-9ae0-4a86-950e-2c3ed67e8d64)
+
 ### 8 - 78L33 3.3V 100MA Voltage Regulator 
 
 ### 9 - Jumper Pin Headers
