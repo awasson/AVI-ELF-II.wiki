@@ -54,9 +54,13 @@ The shape of the capacitors make them a little tricky to solder in vertically bu
 
 Install the resistor network component next (RN1). These resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing it to make sure that you have them oriented in the correct direction. RN1 has the common pin located on the first pin on the left of the device.
 
+![IMG_0691](https://github.com/awasson/AVI-ELF-II/assets/2935397/02d2528f-9de6-4b7a-b2ff-e803094ef6ed)
+
 ### 6 - Status LED’s 
 
 Install the 8 LED's for Boot ROM, Status and Communications, taking care to make sure that they are oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead.
+
+![IMG_0693](https://github.com/awasson/AVI-ELF-II/assets/2935397/9c9db780-6e13-41f4-b4ee-d963c7227e1c)
 
 ### 7 - IC Sockets
 
