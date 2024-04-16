@@ -58,11 +58,11 @@ Install the resistor network component next (RN1). These resistor networks have 
 
 Install the 8 LED's for Boot ROM, Status and Communications, taking care to make sure that they are oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead.
 
-### 7 - 78L33 3.3V 100MA Voltage Regulator 
-
-### 8 - IC Sockets
+### 7 - IC Sockets
 
 We have taken care with the SD Card Expansion Card board to orient all IC's consistently. All IC's are oriented vertically with the notch locating pin #1 up. Please take care to install your IC sockets and IC's accordingly.
+
+### 8 - 78L33 3.3V 100MA Voltage Regulator 
 
 ### 9 - Jumper Pin Headers
 
