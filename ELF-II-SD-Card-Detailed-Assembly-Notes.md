@@ -70,14 +70,20 @@ We have taken care with the SD Card Expansion Card board to orient all IC's cons
 
 ### 8 - 78L33 3.3V 100MA Voltage Regulator 
 
+![IMG_0696](https://github.com/awasson/AVI-ELF-II/assets/2935397/f0753bf2-b08c-4dad-8fb2-579589a83804)
+
 ### 9 - Jumper Pin Headers
 
 The jumper pins are made up from Breakaway Male Pins Headers that come in rows of 40 conductors that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses.
 
 **Note:** For JP2 (SD Card Enable), we are using a micro sized SPDT switch. This allows us to switch between ALWAYS and  BOOT. We purchased these switches from Amazon. They were describes as: "uxcell uxcell55 Pcs 3 Terminals PCB Mount 2 Position SPDT Mini Slide Switch"
 
+![IMG_0698](https://github.com/awasson/AVI-ELF-II/assets/2935397/3877ec37-979b-4513-90c0-4cc7fe4b482c)
+
 ### 10 - DB9 Serial Plug Connector
 The final component is the DB9 Serial port connector. The connector will snap in place and you can then solder the friction connectors on each side of the plug to the board as well as the connections for the 9 pins. 
+
+![IMG_0699](https://github.com/awasson/AVI-ELF-II/assets/2935397/72f332e7-c8f7-48e8-bf60-6b51c30ae4d1)
 
 ## Final Checkout and Testing
 
