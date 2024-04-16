@@ -76,7 +76,7 @@ We have taken care with the SD Card Expansion Card board to orient all IC's cons
 
 The jumper pins are made up from Breakaway Male Pins Headers that come in rows of 40 conductors that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses.
 
-**Note:** For JP2 (SD Card Enable), we are using a micro sized SPDT switch. This allows us to switch between ALWAYS and  BOOT. We purchased these switches from Amazon. They were describes as: "uxcell uxcell55 Pcs 3 Terminals PCB Mount 2 Position SPDT Mini Slide Switch"
+**Note:** For JP1 (BOOT) and JP2 (SD Card Enable), we are using a micro sized SPDT switches. This allows us to easily switch BOOT on and between SD Card Enable, ALWAYS and  BOOT. We purchased these switches from Amazon. They were describes as: "uxcell uxcell55 Pcs 3 Terminals PCB Mount 2 Position SPDT Mini Slide Switch"
 
 ![IMG_0698](https://github.com/awasson/AVI-ELF-II/assets/2935397/3877ec37-979b-4513-90c0-4cc7fe4b482c)
 
