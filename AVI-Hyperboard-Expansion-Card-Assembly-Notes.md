@@ -214,7 +214,10 @@ The AVI ELF II and Hyperboard can be configured to be used with Robert Armstrong
 
 ![IMG_0653](https://github.com/awasson/AVI-ELF-II/assets/2935397/01b66452-4ac1-4f8c-837a-9508cc3bbaa9)
 
-In order to run Robert Armstrongs's STG ELF 2K Firmware, you will need to set jumper J3 on the AVI ELF II main board, just below the CDP1861 Pixie Graphics Chip, to 161. Set Jumper 11 on the main board to I69 and set Jumper 9 on the main board to DISP ST. 
+In order to run Robert Armstrongs's STG ELF 2K Firmware, you will need to set jumpers on the AVI ELF II main board as follows: 
+* Jumper J3 to "I61"  by placing a jumper shorting connector on the left and middle pins of J3.
+* Jumper J9 to "DISP ST" by placing a jumper shorting connector on the top and middle pins of J9.
+* Jumper J11 to "I69" by placing a jumper shorting connector on the top and middle pins of J11.
 
 For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Inverted Q and Inverted EF3. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q inverted for Tx and EF3 inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground. 
 
