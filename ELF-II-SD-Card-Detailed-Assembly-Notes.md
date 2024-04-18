@@ -1,6 +1,6 @@
 ## Assembly Manual
 
-![ELF II SD Card Image](https://github.com/awasson/AVI-ELF-II/blob/1bfc77380dd94983261b12c793b2182d6d5cee69/notes/AVIELF2SD/AVIELF2SD.jpg)
+![ELF II SD Card Image](https://github.com/awasson/AVI-ELF-II/assets/2935397/98062211-f7fe-47b1-995b-0dfa917cf243)
 
 ## Notes
 ### Gerber files
@@ -86,6 +86,8 @@ The final component is the DB9 Serial port connector. The connector will snap in
 ![IMG_0699](https://github.com/awasson/AVI-ELF-II/assets/2935397/72f332e7-c8f7-48e8-bf60-6b51c30ae4d1)
 
 ## Final Checkout and Testing
+
+![ELF II SD Card Image](https://github.com/awasson/AVI-ELF-II/assets/2935397/98062211-f7fe-47b1-995b-0dfa917cf243)
 
 ### Jumper Settings 
 
