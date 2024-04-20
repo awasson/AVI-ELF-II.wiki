@@ -4,6 +4,9 @@
 **This page documents the detailed assembly notes for building the ELF II LED Matrix Display plugin daughter board**. 
 
 ## Notes
+
+The ELF II LED Matrix Display adds a 4 digit 16-bit address displays to your AVI ELF II, in addition to the 2 data displays, using 3 8x8 LED matrix displays for a larger easy to read display. The Address displays also provide added messaging when the computer is switched to reset or load. It is a departure from the period look of the AVI ELF II but it’s a better reading display and the address displays are a welcome addition. 
+
 ### Gerber files
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/d58185ccbfacd12410af62a62a0e43cace9a93d8/gerbers/AVIELF2DISPLAYMAX7219/AVIELF2DISPLAYMAX7219-Gerbers.zip) to produce your ELF II LED Matrix Display daughter board. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
