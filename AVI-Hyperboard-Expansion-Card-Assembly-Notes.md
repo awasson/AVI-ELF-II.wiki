@@ -4,6 +4,11 @@
 **This page documents the detailed assembly notes for building the AVI ELF II Hyperboard Expansion Card**. 
 
 ## Notes
+
+The Hyperboard is a decendant of the Netronics ELF II Giant Board with modern enhancements for additional RAM and EEPROM, input/output ports and serial connections. If your goal is to have a replica of an expanded ELF II system with all of the bells and whistles of the late 70’s, the Hyperboard is a good addition. 
+
+This build page documents the assembly of the board and settings to use it with a variety of monitors and firmware old and new so that you can connect your ELF II to a terminal using a serial connection or use it with the Netronics Giant Monitor to save and load files from a cassette tape recorder. 
+
 ### Gerber files
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/Hyperboard/AVIELF2HYPERBOARD-Gerbers.zip) to produce your AVI ELF II Hyperboard Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
