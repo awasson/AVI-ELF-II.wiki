@@ -8,6 +8,10 @@ The ELF II SD Card board was designed to “VIP an ELF”, a reference coined in
 
 The ELF II SD Card board, VIP Keypad for ELF II and firmware provide a non-permanent, plug and play method to swap keyboards and turn your AVI ELF II into a VIP computer. It includes an SD Card for storing your software library and accurately mimics the VIP computer. It also includes screens for reviewing, loading and running software on the SD Card. In addition, the ELF II SD Card board can be connected to a host computer with a terminal emulator like Teraterm to access and review the software in the SD Card. 
 
+Reference Docs:
+* [RCA COSMAC VIP CDP188711 Instruction Manual](http://www.bitsavers.org/components/rca/cosmac/COSMAC_VIP_Instruction_Manual_1978.pdf)
+* [RCA COSMAC VIP, Game Manua](http://www.bitsavers.org/components/rca/cosmac/VP-710_RCA_COSMAC_VIP_Game_Manual_Dec78.pdf)
+
 ### Gerber files
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2SD/AVIELF2SD-Gerbers.zip) to produce your ELF II SD Card Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
