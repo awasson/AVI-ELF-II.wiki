@@ -10,7 +10,7 @@ The ELF II SD Card board, VIP Keypad for ELF II and firmware provide a non-perma
 
 **Reference Docs:**
 * [RCA COSMAC VIP CDP188711 Instruction Manual PDF](http://www.bitsavers.org/components/rca/cosmac/COSMAC_VIP_Instruction_Manual_1978.pdf)
-* [RCA COSMAC VIP, Game Manual PDF](http://www.bitsavers.org/components/rca/cosmac/VP-710_RCA_COSMAC_VIP_Game_Manual_Dec78.pdf)
+* [RCA COSMAC VIP Game Manual PDF](http://www.bitsavers.org/components/rca/cosmac/VP-710_RCA_COSMAC_VIP_Game_Manual_Dec78.pdf)
 
 ### Gerber files
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2SD/AVIELF2SD-Gerbers.zip) to produce your ELF II SD Card Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
