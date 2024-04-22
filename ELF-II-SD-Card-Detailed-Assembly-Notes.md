@@ -104,13 +104,13 @@ In progress…
 
 ### Jumper Settings
 
-In order to run the ELF II SD Card and Firmware, you will need to set jumpers on the AVI ELF II main board as follows:
+In order to run the ELF II SD Card and Firmware, you will need to set jumpers on the <ins>AVI ELF II main board</ins> as follows:
 
 * Set J3 to "I61" by placing a shorting jumper on the left and middle pins of J3.
 * Set J9 to "EF1" by placing a shorting jumper on the lower and middle pins of J9.
 * Set J11 to "I69" by placing a shorting jumper on the top and middle pins of J11.
 
-The ELF II SD Card Jumpers should be set as follows:
+The <ins> ELF II SD Card</ins> Jumpers should be set as follows:
 * Set JP1 (BOOT) to ON
 * Set JP2 (SD CARD ENABLE) to ALWAYS
 * Set JP4/JP5 to COM1 RS232 by placing a shorting jumper vertically on JP4 and placing a shorting jumper vertically on JP5
