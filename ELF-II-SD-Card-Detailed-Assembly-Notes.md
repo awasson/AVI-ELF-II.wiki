@@ -98,9 +98,11 @@ The final component is the DB9 Serial port connector. The connector will snap in
 
 ![ELF II SD Card Image](https://github.com/awasson/AVI-ELF-II/assets/2935397/98062211-f7fe-47b1-995b-0dfa917cf243)
 
-### Jumper Settings 
+In progress… 
 
 ## Using the ELF II SD Card Board
+
+### Jumper Settings
 
 In order to run the ELF II SD Card and Firmware, you will need to set jumpers on the AVI ELF II main board as follows:
 
