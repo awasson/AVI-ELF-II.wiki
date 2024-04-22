@@ -117,5 +117,8 @@ The <ins> ELF II SD Card</ins> Jumpers should be set as follows:
 
 **Note:** If you’ve inserted the tiny slide switches in place of J1 and J2 on the ELF II SD Card board you can toggle the switches to BOOT [ON] and SD CARD ENABLE [ALWAYS].  
 
+### Compatible SD Card Types
+For consistency, we have designed the firmware for the ELF II SD Card to work with a narrow group of cards that we know work well. The cards that will work with the ELF II SD Card board are Type 2 SD Cards that do not exceed 2GB. 
+
 ## Troubleshooting
 Currently we have not run into any issues that have required troubleshooting but this document is being actively maintained and we will update it with any troubleshooting issues and fixes as we come across them. 
