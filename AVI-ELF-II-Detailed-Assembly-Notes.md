@@ -295,7 +295,12 @@ In the resources below, there are some programs that you can use to exercise the
 0001 69
 
 **Run the program**\
-Make sure that you have your VIDEO OUT jack connected to the RCA Composite Video input on your TV or compatible monitor and if you are happy with the two instruction contents of the program, flip the Memory Protect and the Load toggles down to reset the computer and flip the Run toggle up. If everything is entered correctly, your video monitor with have a black background with a rectangle of random video "noise" displaying the random contents of the computer's memory.
+Make sure that you have your VIDEO OUT jack connected to the RCA Composite Video input on your TV or compatible monitor and that you have set the following Jumper settings on the main board:
+* Jumper J3 to "GND" by placing a jumper shorting connector on the middle pin and right side pin of J3.
+* Jumper J9 to "N0" by placing a jumper shorting connector on the middle and bottom pins of J9.
+* Jumper J11 to "EF1" by placing a jumper shorting connector on the middle and bottom pins of J11.
+
+If you are happy with the two instruction contents of the program, flip the Memory Protect and the Load toggles down to reset the computer and flip the Run toggle up. If everything is entered correctly, your video monitor with have a black background with a rectangle of random video "noise" displaying the random contents of the computer's memory.
 
 ## A short Course in Programming
 Learn how to program your AVI ELF II Rev D Variant through the lessons in the [Short Course in Programming by Tom Pittman](http://www.cosmacelf.com/publications/books/short-course-in-programming.html).
