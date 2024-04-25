@@ -137,7 +137,7 @@ The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's 
 [Download the HEX file for VELF here and program it into a EPROM or EEPROM for use with the AVI Hyperboard](https://github.com/awasson/AVI-ELF-II/blob/fe610658f293cbec41269a2b52b3772cca4d71eb/notes/Hyperboard/VELF.hex).
 
 To use the VELF software with your AVI Hyperboard in the AVI ELF II, you will need to have your ELF II main board configured as follows: 
-* Jumper J3 to "GND"  by placing a jumper shorting connector on the left and middle pins of J3.
+* Jumper J3 to "I61"  by placing a jumper shorting connector on the left and middle pins of J3.
 * Jumper J9 to "DISP ST" by placing a jumper shorting connector on the top and middle pins of J9.
 * Jumper J11 to "I69" by placing a jumper shorting connector on the top and middle pins of J11.
 
