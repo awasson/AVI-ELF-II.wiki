@@ -287,6 +287,16 @@ After you have loaded the program completely, it is a good idea to check that yo
 **Run the program**\
 If you are happy with the contents of the program, flip the Memory Protect and the Load toggles down to reset the computer and flip the Run toggle up. If everything is entered correctly, you will see the computer count from 00-FF.
 
+### A Simple Video Test
+In the resources below, there are some programs that you can use to exercise the CDP1861 Video Chip but the simplest way to test the video chip to make sure that it is at least working is the following two instruction program that simply turns on the video and tells it to display the contents of the RAM.
+
+**Instructions**\
+0000 61\
+0001 69
+
+**Run the program**\
+Make sure that you have your VIDEO OUT jack connected to the RCA Composite Video input on your TV or compatible monitor and if you are happy with the two instruction contents of the program, flip the Memory Protect and the Load toggles down to reset the computer and flip the Run toggle up. If everything is entered correctly, your video monitor with have a black background with a rectangle of random video "noise" displaying the random contents of the computer's memory.
+
 ## A short Course in Programming
 Learn how to program your AVI ELF II Rev D Variant through the lessons in the [Short Course in Programming by Tom Pittman](http://www.cosmacelf.com/publications/books/short-course-in-programming.html).
 
