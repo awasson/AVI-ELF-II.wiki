@@ -154,7 +154,7 @@ For the serial connection, you will need to set the jumpers on your Hyperboard f
   * **E**: Enter code at a specific stating address; each op code is entered when it’s typed in and the address is automatically incremented to the next nibble. Press esc to return to the VELF monitor.
   * **R**: Run from a specific starting address. 
 
-**Note**: The VELF Firmware is case sensitive, meaning that  the commands and Data (addresses/op codes) must be entered in upper case.
+**Note**: The VELF Firmware is CASE SENSITIVE, meaning that  the commands and Data (addresses/op codes) must be entered in UPPER CASE.
 
 More to come regarding using the CDP 1854 UART with VELF. 
 
