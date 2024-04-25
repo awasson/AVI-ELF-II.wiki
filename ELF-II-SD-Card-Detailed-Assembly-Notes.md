@@ -16,7 +16,7 @@ The ELF II SD Card board, VIP Keypad for ELF II and firmware provide a non-perma
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2SD/AVIELF2SD-Gerbers.zip) to produce your ELF II SD Card Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
 ### Bill of Materials (BOM)
-Please download the [ELF II SD Card Expansion Card Bill of Materials Excel spreadsheet](https://github.com/awasson/AVI-ELF-II/blob/1bfc77380dd94983261b12c793b2182d6d5cee69/notes/AVIELF2SD/AVIELF2SD-BOM.xlsx) to help you to acquire all of the components for the board. We have included links to all of the components that we were able to source from known electronics parts houses and have included notes for the components that may be difficult to find. 
+Please download the [ELF II SD Card Expansion Card Bill of Materials Excel spreadsheet](https://github.com/awasson/AVI-ELF-II/blob/64dbb59e60f5303fa773e98f8b85098b8602ad29/notes/AVIELF2SD/AVIELF2SD-BOM.xlsx) to help you to acquire all of the components for the board. We have included links to all of the components that we were able to source from known electronics parts houses and have included notes for the components that may be difficult to find. 
 
 ### Socket Your IC's
 We suggest that all integrated circuits for your ELF II SD expansion card are installed with high quality sockets. We have found that "cheap" turned pin machine sockets have failed us on more than one occasion. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail.
