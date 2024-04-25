@@ -136,7 +136,12 @@ The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's 
 
 [Download the HEX file for VELF here and program it into a EPROM or EEPROM for use with the AVI Hyperboard](https://github.com/awasson/AVI-ELF-II/blob/fe610658f293cbec41269a2b52b3772cca4d71eb/notes/Hyperboard/VELF.hex).
 
-To use the VELF software with your AVI Hyperboard, you will need to have your ELF II main board configured to use the expansion card by setting jumper J9 to "DISP ST" as described above. You will also need to set the jumpers for a serial connection using Teraterm or other VT100 emulation on a PC, Max, Linux terminal, as described above.
+To use the VELF software with your AVI Hyperboard in the AVI ELF II, you will need to have your ELF II main board configured as follows: 
+* Jumper J3 to "GND"  by placing a jumper shorting connector on the left and middle pins of J3.
+* Jumper J9 to "DISP ST" by placing a jumper shorting connector on the top and middle pins of J9.
+* Jumper J11 to "I69" by placing a jumper shorting connector on the top and middle pins of J11.
+
+You will also need to set the jumpers for a serial connection using Teraterm or other VT100 emulation on a PC, Max, Linux terminal, as described above.
 
 You will need to set your Hyperboard memory settings at J8 to place RAM Low and ROM High. 
 
