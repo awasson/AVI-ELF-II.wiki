@@ -376,7 +376,7 @@ Mike Riley's "Diskless" Firmware uses a number driven menu. After the computer i
 
 ### Using the Hyperboard with Mike Riley's Pico ELF V2 "Diskless" Firmware.
 **Experimental**\
-_Mike Riley's Pico ELF V2 "Diskless" Firmware conflicts with the ELF II CDP1861 Pixie Video Chip so if you wish to run this firmware, you will need to remove the CDP1861 Chip from your ELF II main board. At the time of this writing, the Pico ELF V2 "Diskless" Firmware we are using is PicoDisklessOSv173.bin which was written by Mike Riley with updates by Al Williams and Gaston Williams and compiled by Gaston Williams. It can be found on the Fourstix GitHub Repo and burned to a 27C256 EPROM or a 28C256 EEPROM. [Get the firmware here](https://github.com/fourstix/Elfos-Diskless-Rom/releases)._  
+_Mike Riley's Pico ELF V2 "Diskless" Firmware conflicts with the ELF II CDP1861 Pixie Video Chip. If you wish to run this firmware, you will need to remove the CDP1861 Chip from your ELF II main board. At the time of this writing, the Pico ELF V2 "Diskless" Firmware we are using is PicoDisklessOSv173.bin which was written by Mike Riley with updates by Al Williams and Gaston Williams and compiled by Gaston Williams. It can be found on the Fourstix GitHub Repo and burned to a 27C256 EPROM or a 28C256 EEPROM. [Get the firmware here](https://github.com/fourstix/Elfos-Diskless-Rom/releases)._  
 
 In order to run Mike Riley's Pico ELF V2 "Diskless" Firmware, you will need to set jumpers on the AVI ELF II main board as follows:
 * Remove The CDP1861 Chip 
