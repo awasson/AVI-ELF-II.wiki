@@ -122,9 +122,9 @@ The firmware packages described below utilize a serial connected terminal to ena
 The simplest but most common connection is a Bit-Bang Serial connection where a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground and the specific signals that the firmware requires are configured using J15. This typically involves setting the Tx signal to Q or inverted-Q and setting Rx to one of the EF lines either inverted or non-inverted. In the photo above, the bit-bang serial configuration is set to use Q non-inverted for Tx and EF2 non inverted for Rx. 
 
 The COM1 Serial Connections are as follows:
-* Tx from COM 1 on the Hyperboard connects to Rx on you TTL/Serial USB adapter.
-* Rx from COM 1 on the Hyperboard connects to Tx on you TTL/Serial USB adapter.
-* GND (Ground) from COM 1 on the Hyperboard connects to GND on you TTL/Serial USB adapter.
+* Tx from COM1 on the Hyperboard connects to Rx on your TTL/Serial USB adapter.
+* Rx from COM1 on the Hyperboard connects to Tx on your TTL/Serial USB adapter.
+* GND (Ground) from COM1 on the Hyperboard connects to GND on your TTL/Serial USB adapter.
 
 **Using the CDP1854 with the CDP1863 Frequency Generator**\
 More to come...
