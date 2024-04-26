@@ -222,6 +222,8 @@ will be displayed on the readouts and the Q LED will come on.
 
 The AVI ELF II and Hyperboard can be configured to be used with Robert Armstrongs's STG ELF 2K Firmware which provides serial terminal communications at 2400 BAUD 8N1 (<ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to use the STG ELF 2K software on your AVI ELF II.
 
+You will need to set your Hyperboard memory settings at J8 to place RAM Low and ROM High.
+
 ![IMG_0653](https://github.com/awasson/AVI-ELF-II/assets/2935397/01b66452-4ac1-4f8c-837a-9508cc3bbaa9)
 
 In order to run Robert Armstrongs's STG ELF 2K Firmware, you will need to set jumpers on the AVI ELF II main board as follows: 
