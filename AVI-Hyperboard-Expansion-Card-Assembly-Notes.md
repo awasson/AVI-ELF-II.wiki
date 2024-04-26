@@ -352,7 +352,7 @@ All commands are UPPERCASE. All numbers are HEX. &lt;ESC&gt; aborts a command.
 
 ### Using the Hyperboard with Mike Riley's "Diskless" Firmware for MemberCHIP.
 **Experimental**\
-_With the Hyperboard configured as described above for use with Lee Hart's MemberCHIP Card firmware, we can also run Mike Riley's "Diskless" Firmware for MemberCHIP. The firmware we can use to achieve this with was written by Mike Riley with updates by Al Williams and Gaston Williams and compiled by Gaston Williams. It can be found on the Fourstix GitHub Repo. [Get the firmware here](https://github.com/fourstix/Elfos-Diskless-Rom)._  
+_With the Hyperboard configured as described above for use with Lee Hart's MemberCHIP Card firmware, we can also run Mike Riley's "Diskless" Firmware for MemberCHIP. At the time of this writing, the Pico ELF V2 "Diskless" Firmware we are using is **MChipElfOSv173.bin** which was written by Mike Riley with updates by Al Williams and Gaston Williams and compiled by Gaston Williams. It can be found on the Fourstix GitHub Repo and burned to a 27C256 EPROM or a 28C256 EEPROM. [Get the firmware here](https://github.com/fourstix/Elfos-Diskless-Rom/releases)._  
 
 The image below is a photo of the Hyperboard configured to use the MemberCHIP Card version of Mike Riley's Diskless OS. The ELF II is running with the 74HC74 bypassed so that it can run at 3.579MHz and the terminal BAUD rate is 4800.  
 
@@ -361,6 +361,38 @@ The image below is a photo of the Hyperboard configured to use the MemberCHIP Ca
 Mike Riley's "Diskless" Firmware uses a number driven menu. After the computer is switched to RUN mode, press the Enter key on your computer running the terminal program to prompt the commands menu; then select the command that you would like to run. 
 
 **Mike Riley's "Diskless" Firmware for MemberCHIP ROM contains the following feature-set:**
+
+|Commands |Description|
+|-------- |-----------|
+|1.| Rc/Basic L2|
+|2.| Rc/Forth|
+|3.| Rc/Lisp|
+|4.| EDTASM|
+|5.| VTL2|
+|6.| Visual/02|
+|7.| Minimon|
+|8.| Dump Memory|
+|9.| Load Memory|
+
+### Using the Hyperboard with Mike Riley's Pico ELF V2 "Diskless" Firmware.
+**Experimental**\
+_Mike Riley's Pico ELF V2 "Diskless" Firmware conflicts with the ELF II CDP1861 Pixie Video Chip so if you wish to run this firmware, you will need to remove the CDP1861 Chip from your ELF II main board. At the time of this writing, the Pico ELF V2 "Diskless" Firmware we are using is PicoDisklessOSv173.bin which was written by Mike Riley with updates by Al Williams and Gaston Williams and compiled by Gaston Williams. It can be found on the Fourstix GitHub Repo and burned to a 27C256 EPROM or a 28C256 EEPROM. [Get the firmware here](https://github.com/fourstix/Elfos-Diskless-Rom/releases)._  
+
+In order to run Mike Riley's Pico ELF V2 "Diskless" Firmware, you will need to set jumpers on the AVI ELF II main board as follows:
+* Remove The CDP1861 Chip 
+* Jumper J3 to "I61"  by placing a jumper shorting connector on the left and middle pins of J3.
+* Jumper J9 to "EF1" by placing a jumper shorting connector on the bottom and middle pins of J9.
+* Jumper J11 to "N0" by placing a jumper shorting connector on the bottom and middle pins of J11.
+
+For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Q (non-inverted) and EF2 (non-inverted). Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q non-inverted for Tx and EF2 non-inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground. The terminal BAUD rate should be set to 2400 BAUD.
+
+The image below is a photo of the Hyperboard configured to use Mike Riley's Diskless OS for Pico ELF V2. The ELF II is running without the CDP1861 Pixie Display Chip.  
+
+![Hyperboard with Diskless Firmware Settings](https://github.com/awasson/AVI-ELF-II/assets/2935397/43a4ab9a-9c7d-48ae-9b53-f0b85a93fdef)
+
+Mike Riley's "Diskless" Firmware uses a number driven menu. After the computer is switched to RUN mode, press the Enter key on your computer running the terminal program to prompt the commands menu; then select the command that you would like to run. 
+
+**Mike Riley's "Diskless" Firmware for Pico ELF V2 ROM contains the following feature-set:**
 
 |Commands |Description|
 |-------- |-----------|
