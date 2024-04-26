@@ -116,10 +116,15 @@ In order to use the Hyperboard, there are a number of jumpers that need to be se
 ![IMG_0573](https://github.com/awasson/AVI-ELF-II/assets/2935397/784a78da-cea7-486d-be37-fcf9579e5765)
 
 ### Configuring the Hyperboard for serial communications
-Using a PC / Mac / Linux computer with a VT100 terminal emulator (Teraterm, Minicom, Serial, SCREEN, etc.), you can connect to your ELF II with the Hyperboard to automate and expand upon your computing activities. The firmware described below utilize a serial connected terminal to enable the use of advanced features that are included in the firmware.  
+The firmware packages described below utilize a serial connected terminal to enable the use of advanced features that are included in the firmware. With the Hyperboard, you can connect to your ELF II to a computer running a terminal program (PC / Mac / Linux computer with a VT100 terminal emulator [Teraterm, Minicom, Serial, SCREEN, etc.]). 
 
 **Serial bit-bang**\
 The simplest but most common connection is a Bit-Bang Serial connection where a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground and the specific signals that the firmware requires are configured using J15. This typically involves setting the Tx signal to Q or inverted-Q and setting Rx to one of the EF lines either inverted or non-inverted. In the photo above, the bit-bang serial configuration is set to use Q non-inverted for Tx and EF2 non inverted for Rx. 
+
+The COM1 Serial Connections are as follows:
+* Tx from COM 1 on the Hyperboard connects to Rx on you TTL/Serial USB adapter.
+* Rx from COM 1 on the Hyperboard connects to Tx on you TTL/Serial USB adapter.
+* GND (Ground) from COM 1 on the Hyperboard connects to GND on you TTL/Serial USB adapter.
 
 **Using the CDP1854 with the CDP1863 Frequency Generator**\
 More to come...
