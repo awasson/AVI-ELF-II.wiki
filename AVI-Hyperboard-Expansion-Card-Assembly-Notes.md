@@ -143,12 +143,12 @@ The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's 
 
 To use the VELF software with your AVI Hyperboard in the AVI ELF II, you will need to have your ELF II main board configured as follows: 
 * Jumper J3 to "I61"  by placing a jumper shorting connector on the left and middle pins of J3.
-* Jumper J9 to "DISP ST" by placing a jumper shorting connector on the top and middle pins of J9.
+* Jumper J9 to "EF1" by placing a jumper shorting connector on the bottom and middle pins of J9.
 * Jumper J11 to "I69" by placing a jumper shorting connector on the top and middle pins of J11.
 
 You will also need to set the jumpers for a serial connection using Teraterm or other VT100 emulation on a PC, Max, Linux terminal, as described above.
 
-You will need to set your Hyperboard memory settings at J8 to place RAM Low and ROM High. 
+You will need to set your Hyperboard memory settings at J8 to place RAM Low and ROM High. It may also be necessary to un-jumper the jumper point at J7.
 
 For the serial connection, you will need to set the jumpers on your Hyperboard for bit-bang serial connection on Q/EF2. Set J15 on the Hyperboard to connect Hyperboard COM1 (top right side) to Q non-inverted for Tx and EF2 non inverted for Rx; a TTL/Serial USB adapter can be connected to the Hyperboard on COM1 for Tx/Rx/Ground.
 
