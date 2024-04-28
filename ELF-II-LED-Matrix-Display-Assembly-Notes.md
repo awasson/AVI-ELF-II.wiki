@@ -8,10 +8,10 @@
 The ELF II LED Matrix Display adds a 4 digit 16-bit address display to your AVI ELF II, in addition to the 2 data displays. The board uses 3 8x8 LED matrix displays for a larger easy to read display and the Address displays also provide additional messaging when the computer is switched to reset or load. This board is a departure from the period look of the AVI ELF II but it’s a better reading display and the address displays are a welcome addition. 
 
 ### Gerber files
-Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/d58185ccbfacd12410af62a62a0e43cace9a93d8/gerbers/AVIELF2DISPLAYMAX7219/AVIELF2DISPLAYMAX7219-Gerbers.zip) to produce your ELF II LED Matrix Display daughter board. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
+Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2DISPLAYMAX7219/AVIELF2DISPLAYMAX7219-Gerbers.zip) to produce your ELF II LED Matrix Display daughter board. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
 ### PIC Micro Hex File
-You will need to program the two PIC 16F1826 chips with the following listing. [Get the Hex listing file here](https://github.com/awasson/AVI-ELF-II/blob/19ecfcae0258084bfbac0fc2b84b086628049ee4/notes/AVIELF2DISPLAYMAX7219/HexDisp.HEX).
+You will need to program the two PIC 16F1826 chips with the following listing. [Get the Hex listing file here](https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVIELF2DISPLAYMAX7219/HexDisp.HEX).
 
 ### Bill of Materials (BOM)
 In progress...
