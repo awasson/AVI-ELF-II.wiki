@@ -6,10 +6,10 @@
 
 ## Notes
 ### Gerber files
-Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/1bfc77380dd94983261b12c793b2182d6d5cee69/gerbers/AVIELF2-VIP/AVIELF2-VIP-Gerbers.zip) to produce your VIP Keyboard for The AVI ELF II Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
+Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2-VIP/AVIELF2-VIP-Gerbers.zip) to produce your VIP Keyboard for The AVI ELF II Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
 ### Bill of Materials (BOM)
-Please download the [VIP Keyboard for The AVI ELF II Card Bill of Materials Excel spreadsheet](https://github.com/awasson/AVI-ELF-II/blob/64dbb59e60f5303fa773e98f8b85098b8602ad29/notes/AVIELF2-VIP/AVIELF2-VIP-BOM.xlsx) to help you to acquire all of the components for the board. We have included links to all of the components that we were able to source from known electronics parts houses and have included notes for the components that may be difficult to find. 
+Please download the [VIP Keyboard for The AVI ELF II Card Bill of Materials Excel spreadsheet](https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVIELF2-VIP/AVIELF2-VIP-BOM.xlsx) to help you to acquire all of the components for the board. We have included links to all of the components that we were able to source from known electronics parts houses and have included notes for the components that may be difficult to find. 
 
 **Note:** This board contains two 45xx series devices that are no longer in production. We have been able to source them for our prototype boards Digikey and Jameco as noted in the BOM file. It may be necessary to resort to Ebay to find these devices if they aren't stocked at the vendors noted in the BOM.
 
