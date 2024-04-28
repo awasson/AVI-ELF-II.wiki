@@ -13,7 +13,7 @@ This build page documents the assembly of the board and settings to use it with 
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/Hyperboard/AVIELF2HYPERBOARD-Gerbers.zip) to produce your AVI ELF II Hyperboard Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
 ### Bill of Materials (BOM)
-Please download the [AVI Hyperboard Expansion Card Bill of Materials Excel spreadsheet](https://github.com/awasson/AVI-ELF-II/blob/notes/Hyperboard/AVIELF2HYPERBOARD-BOM.xlsx) to help you to acquire all of the components for the board. We have included links to all of the components that we were able to source from known electronics parts houses and have included notes for the components that may be difficult to find. 
+Please download the [AVI Hyperboard Expansion Card Bill of Materials Excel spreadsheet](https://github.com/awasson/AVI-ELF-II/blob/main/notes/Hyperboard/AVIELF2HYPERBOARD-BOM.xlsx) to help you to acquire all of the components for the board. We have included links to all of the components that we were able to source from known electronics parts houses and have included notes for the components that may be difficult to find. 
 
 **Note:** This board contains several RCA or Intersil COSMAC components that are no longer in production. We have been able to source them for our prototype boards through EBay sellers. 
 
