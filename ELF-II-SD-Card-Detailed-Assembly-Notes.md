@@ -14,6 +14,9 @@ In order to VIP your ELF II computer, you will need an AVI ELF II main board wit
 * [RCA COSMAC VIP CDP188711 Instruction Manual PDF](http://www.bitsavers.org/components/rca/cosmac/COSMAC_VIP_Instruction_Manual_1978.pdf)
 * [RCA COSMAC VIP Game Manual PDF](http://www.bitsavers.org/components/rca/cosmac/VP-710_RCA_COSMAC_VIP_Game_Manual_Dec78.pdf)
 
+### SD Card Firmware
+Download the [SD Card Firmware](https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVIELF2SD/AEVIP.hex) and burn it to the 27C256 EPROM in position U14. 
+
 ### Gerber files
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2SD/AVIELF2SD-Gerbers.zip) to produce your ELF II SD Card Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
