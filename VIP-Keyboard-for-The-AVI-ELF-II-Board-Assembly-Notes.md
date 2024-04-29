@@ -5,6 +5,8 @@
 **This page documents the detailed assembly notes for building the VIP Keyboard for The AVI ELF II Card**. 
 
 ## Notes
+The VIP Keyboard for The AVI ELF II is an add-on card that works in tandem with the ELF II SD Card board to provide VIP compatibility to your AVI ELF II computer. The resulting system can be used to load VIP programs in binary or hex format from the SD Card and run them using the Chip8 interpreter. An add-on cassette tape interface board allows for loading and saving form a cassette tape recorder. 
+
 ### Gerber files
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELF2-VIP/AVIELF2-VIP-Gerbers.zip) to produce your VIP Keyboard for The AVI ELF II Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
@@ -108,12 +110,12 @@ The most effective method I have found for installing the 8 connectors to the VI
 
 ![IMG_0629](https://github.com/awasson/AVI-ELF-II/assets/2935397/748161d1-6b9c-426e-92c7-53e4064a7038)
 
-In Progress...
-
-### Initial Testing
+Before installing the VIP Keyboard for the AVI ELF II on your computer, double check all of your connections for shorts and bridges.  
 
 ### Jumper Settings
 
+There are two jumper settings for your VIP Keyboard for AVI ELF II. The single jumper point just to the right of the 2N3906 transistor mutes the speaker so that you can use the system without the speaker making beeping sounds. The three position, dual row jumper header on the right side of the board sets the EF line for the keypad. For our purposes, we will set it for EF3 as shown in the photo. 
+
 ## Using the VIP Keyboard for the AVI ELF II
 
-In Progress...
+As noted above, the VIP Keyboard for AVI ELF II was designed to complement the ELF II SD Card expansion board and requires the SD Board firmware to function. Please visit the documentation for the ELF II SD Card expansion board for details of how to complete and run your VIP’d ELF II system. 
