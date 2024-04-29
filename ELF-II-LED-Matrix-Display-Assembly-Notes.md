@@ -14,7 +14,7 @@ Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF
 You will need to program the two PIC 16F1826 chips with the following listing. [Get the Hex listing file here](https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVIELF2DISPLAYMAX7219/HexDisp.HEX).
 
 ### Bill of Materials (BOM)
-In progress...
+Please download the [ELF II LED Matrix Display Bill of Materials Excel spreadsheet](https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVIELF2DISPLAYMAX7219/AVIELF2DISPLAYMAX7219.xlsx) to help you to acquire all of the components for the board. We have included links to all of the components that we were able to source from known electronics parts houses and have included notes for the components that may be difficult to find.
 
 ### Socket Your IC's
 We suggest that all integrated circuits for your ELF II LED Matrix Display are installed with high quality sockets. We have found that "cheap" turned pin machine sockets have failed us on more than one occasion. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail.
