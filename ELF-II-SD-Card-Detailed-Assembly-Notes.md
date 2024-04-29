@@ -8,6 +8,8 @@ The ELF II SD Card board was designed to “VIP an ELF”, a reference coined in
 
 The ELF II SD Card board, VIP Keypad for ELF II and firmware provide a non-permanent, plug and play method to swap keyboards and turn your AVI ELF II into a VIP computer. It includes an SD Card for storing your software library and accurately mimics the VIP computer. It also includes screens for reviewing, loading and running software on the SD Card. In addition, the ELF II SD Card board can be connected to a host computer with a terminal emulator like Teraterm to access and review the software in the SD Card. 
 
+In order to VIP your ELF II computer, you will need an AVI ELF II main board with at least one 86 pin expansion socket for the ELF II SD Card board, the VIP Keyboard for AVI ELF II and the mezzanine connectors to insert the VIP Keyboard for AVI ELF II board in place of the standard ELF II Hex keypad. 
+
 **Reference Docs:**
 * [RCA COSMAC VIP CDP188711 Instruction Manual PDF](http://www.bitsavers.org/components/rca/cosmac/COSMAC_VIP_Instruction_Manual_1978.pdf)
 * [RCA COSMAC VIP Game Manual PDF](http://www.bitsavers.org/components/rca/cosmac/VP-710_RCA_COSMAC_VIP_Game_Manual_Dec78.pdf)
@@ -98,7 +100,7 @@ The final component is the DB9 Serial port connector. The connector will snap in
 
 ![ELF II SD Card Image](https://github.com/awasson/AVI-ELF-II/assets/2935397/98062211-f7fe-47b1-995b-0dfa917cf243)
 
-In progress… 
+Carefully inspect your SD Card board for shorts, solder bridges and cold solder joints and when you are satisfied with your work, install the board on your AVI ELF II computer without any of the integrated circuits or jumpers so that you can ensure that there are no shorts. Turn on your ELF II and check that it is functioning correctly. Check that the LED data displays are operating at normal illumination. Check the LM3905 voltage regulator to insure that it is just slightly warm. Run a demo program to make sure that your ELF II is operating correctly. If all goes well, turn off power to your ELF II computer, remove the SD Card board and populate it with the integrated circuit “chips” taking care to install the chips in their correct orientation. 
 
 ## Using the ELF II SD Card Board
 
@@ -116,6 +118,8 @@ The <ins> ELF II SD Card</ins> Jumpers should be set as follows:
 * Set JP4/JP5 to COM1 RS232 by placing a shorting jumper vertically on JP4 and placing a shorting jumper vertically on JP5
 
 **Note:** If you’ve inserted the tiny slide switches in place of J1 and J2 on the ELF II SD Card board you can toggle the switches to BOOT [ON] and SD CARD ENABLE [ALWAYS].  
+
+The <ins>VIP Keyboard for AVI ELF II</ins> jumpers should be set to use EF3 for the VIP style keyboard.
 
 ### Compatible SD Card Types
 For consistency, we have designed the firmware for the ELF II SD Card to work with a narrow group of cards that we know work well. The cards that will work with the ELF II SD Card board are Type C2 SD Cards that do not exceed 2GB. Your SD Card must be formatted for MS FAT-16.
