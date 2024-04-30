@@ -127,5 +127,13 @@ The <ins>VIP Keyboard for AVI ELF II</ins> jumpers should be set to use EF3 for 
 ### Compatible SD Card Types
 For consistency, we have designed the firmware for the ELF II SD Card to work with a narrow group of cards that we know work well. The cards that will work with the ELF II SD Card board are Type C2 SD Cards that do not exceed 2GB. Your SD Card must be formatted for MS FAT-16.
 
+### Set up SD Card
+Format your SD card as MS FAT-16 and copy over the VIP files that you wish to run. You will need to load Chip8.hex in order to run most VIP software so make sure that you include Chip8.hex in the files that you copy to your SD Card. 
+
+**Note:** You can find a library of VIP programs and the Chip8.hex interpreter in the Data files of the EMMA 02 COSMAC 1802 Emulator. Get the EMMA 02 Emulator at [the official EMMA 02 Website](https://www.emma02.hobby-site.com/).
+
+### Boot the System
+in progress... 
+
 ## Troubleshooting
 Currently we have not run into any issues that have required troubleshooting but this document is being actively maintained and we will update it with any troubleshooting issues and fixes as we come across them. 
