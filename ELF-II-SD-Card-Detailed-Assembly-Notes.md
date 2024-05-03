@@ -136,7 +136,7 @@ Format your SD card as MS FAT-16 and copy over the VIP files that you wish to ru
 in progress... 
 
 ### QuickStart with Serial Terminal Connection 
-If, rather than using your AVI ELF II as a COSMAC VIP computer, you would rather use the ELF II SD Card for loading and running other 1802 programs you can use the DB9 serial connector or COM1 header on the ELF II SD Card board to connect to a Windows, MAC or Linux PC that is running a terminal emulator like Teraterm, Realterm, Minicom, or any terminal program that provides a serial connection to your adapter or serial cable set to 9600 BAUD (8N1 - 8 bit, Parity None, 1 stop bit with no flow control).
+If, rather than using your AVI ELF II as a COSMAC VIP computer, you would rather use the ELF II SD Card for loading and running other 1802 programs, you can use the DB9 serial connector or COM1 header on the ELF II SD Card board to connect to a Windows, MAC or Linux PC that is running a terminal emulator like Teraterm, Realterm, Minicom, or any terminal program that provides a serial connection to your adapter or serial cable set to 9600 BAUD (8N1 - 8 bit, Parity None, 1 stop bit with no flow control).
 
 With the SD Card connected to a PC serial connector or TTL/USB Serial Adapter and installed in an expansion slot of your AVI ELF II, configured as described above, you can boot into a serial session between the ELF II and the PC when you toggle the ELF II from RESET to RUN. 
 
