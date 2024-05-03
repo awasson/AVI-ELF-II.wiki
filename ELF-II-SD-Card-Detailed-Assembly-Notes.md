@@ -135,6 +135,8 @@ Format your SD card as MS FAT-16 and copy over the VIP files that you wish to ru
 **Note:** You can find a library of VIP programs and the Chip8.hex interpreter in the Data files of the EMMA 02 COSMAC 1802 Emulator. Get the EMMA 02 Emulator at [the official EMMA 02 Website](https://www.emma02.hobby-site.com/).
 
 ### QuickStart with Composite Video (CDP1861)
+![IMG_0707](https://github.com/awasson/AVI-ELF-II/assets/2935397/b656f9b0-d913-48fa-939a-ce799976af83)
+
 The objective of the ELF II SD Card is to provide a dependable and easy to operate COSMAC VIP compatible system using the AVI ELF II as the foundation. The following is a QuickStart summary of how to achieve this objective. You will need:
 
 * An AVI ELF II with a functioning CDP1861 or AVI1861 “Pixie” Display Chip, connected to a composite monitor or a composite video adapter connected to a computer monitor. 
