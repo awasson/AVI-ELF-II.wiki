@@ -132,8 +132,12 @@ Format your SD card as MS FAT-16 and copy over the VIP files that you wish to ru
 
 **Note:** You can find a library of VIP programs and the Chip8.hex interpreter in the Data files of the EMMA 02 COSMAC 1802 Emulator. Get the EMMA 02 Emulator at [the official EMMA 02 Website](https://www.emma02.hobby-site.com/).
 
-### Boot the System
+### QuickStart with Composite Video (CDP1861)
 in progress... 
+
+### QuickStart with Serial Terminal Connection 
+In progress...
+
 
 ## Troubleshooting
 Currently we have not run into any issues that have required troubleshooting but this document is being actively maintained and we will update it with any troubleshooting issues and fixes as we come across them. 
