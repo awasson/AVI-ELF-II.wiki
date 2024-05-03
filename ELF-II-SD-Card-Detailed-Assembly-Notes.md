@@ -136,8 +136,57 @@ Format your SD card as MS FAT-16 and copy over the VIP files that you wish to ru
 in progress... 
 
 ### QuickStart with Serial Terminal Connection 
-In progress...
+If rather than using your AVI ELF II as a COSMAC VIP computer, you would rather use the ELF II SD Card for loading and running other 1802 programs you can use the DB9 serial connector or COM1 header on the ELF II SD Card board to connect to a Windows, MAC or Linux PC that is running a terminal emulator like Teraterm, Realterm, Minicom, or any terminal program that provides a serial connection to your adapter or serial cable set to 9600 BAUD (8N1 - 8 bit, Parity None, 1 stop bit with no flow control).
 
+With the SD Card connected to a PC serial connector or TTL/USB Serial Adapter and installed in an expansion slot of your AVI ELF II, configured as described above, you can boot into a serial session between the ELF II and the PC when you toggle the ELF II from RESET to RUN. 
+
+When in RUN mode, the terminal screen will immediately respond with:
+```
+AVI ELF II - VIP v0.2
+```
+The SD Card firmware will then poll the ELF II and SD Card hardware to check for the CDP1861 or equivalent, the keyboard type (ELF II / VIP) and the RAM. After the system check has run, the a message of the results will be returned to the terminal screen:
+```
+PIXIE-PRESENT
+SYS RAM-GOOD
+VIP KEYPAD
+<Any> to cancel PIXIE and run Serial Interface only
+```
+After you press a key on the terminal, the firmware will check the SD Card and provide information on the card:
+```
+Init SD Type#2 ACMD41+MBR S Type:06 PBR S VOL=VIPELF      SYS=FAT16   .......
+MAIN-RAM
+Enter Command
+>
+```
+Pressing the Return key on your terminal will provide a list of commands:
+```
+DIR-DIRECTORY
+CD-CHANGE DIRECTORY [|..]
+X-EXECUTE MAIN RAM [/R] (BootRAM)
+S-SECTOR READ [/C] (Cluster)
+L-LOAD FILE [A|B|H] (Ascii|Binary|Hex) /R (BootRAM)
+V-VIEW FILE [A|B|H]
+E-EDIT RAM
+D-DUMP RAM [/S] (Shadow RAM)
+B-BOOT RAM
+M-MAIN RAM
+H-HEX UPLOAD
+
+>
+```
+For instance, `DIR` will provide a directory, file listing of the SD Card:
+```
+ >DIR
+Volume: ALife..
+0-CHIP8.HEX     1-KALEID.HEX    10-SNA~1.HEX    13-HI-LO.HEX    15-DOT~1.HEX
+16-MAZE2.HEX    18-SHO~1.HEX    2-VIPD~1.HEX    20-CAR~1.HEX    3-WIPE~1.HEX
+4-SPAC~1.HEX    5-PICT~1.BIN    7-TICTAC.HEX    8-SPOOKY.HEX    9-JACK~1.HEX
+ANIMAL.HEX      BLAKJACK.HEX    LUNAR-LD.HEX    PINBALL.HEX     SPACEF.BIN
+STARS.HEX       SWORDF~1.BIN
+22 FILES
+>
+```
+Use the commands to navigate the SD Card and view or load software. 
 
 ## Troubleshooting
 Currently we have not run into any issues that have required troubleshooting but this document is being actively maintained and we will update it with any troubleshooting issues and fixes as we come across them. 
