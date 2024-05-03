@@ -196,7 +196,20 @@ Card Removed
 
 >
 ```
-When the SD Card is reinserted or another card is inserted, it will be read and accessible again. In this way, you can have several catalogues of software that you can review and load.  
+When the SD Card is reinserted or another card is inserted, it will be read and accessible again. 
+
+```
+Card Inserted
+
+Init SD Type#1 ACMD41+MBR S Type:04 PBR S VOL=NO NAME     SYS=FAT16   ..
+>DIR
+Volume: VIPELFII
+CURSES.BIN      CURSES~1.BIN    DRAGON.BIN      PICTURE.BIN
+4 FILES
+>
+```
+
+In this way, you can have several catalogues of software that you can review and load.  
 
 ## Troubleshooting
 At this time the only issues that we have run into have been with SD Cards that were incompatible with the firmware. We have found some older Camera SD Cards have worked well and we have found that SanDisk Ultra II SD Cards that are 2GB or less have worked well in the SD Card. Other than that, we have not run into any issues that have required troubleshooting but this document is being actively maintained and we will update it with any troubleshooting issues and fixes as we come across them. 
