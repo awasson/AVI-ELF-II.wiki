@@ -9,7 +9,7 @@ The ELF II SD Card board was designed to “VIP an ELF”, a reference coined in
 The ELF II SD Card board, VIP Keypad for ELF II and firmware provide a non-permanent, plug and play method to swap keyboards and turn your AVI ELF II into a VIP computer. It includes an SD Card for storing your software library and accurately mimics the VIP computer. It also includes screens for reviewing, loading and running software on the SD Card. In addition, the ELF II SD Card board can be connected to a host computer with a terminal emulator like Teraterm to access and review the software in the SD Card. 
 
 In order to VIP your ELF II computer, you will need: 
-* An AVI ELF II main board with at least one 86 pin expansion socket for the ELF II SD Card board 
+* An AVI ELF II main board with a CDP1861 "Pixie" Display Chip and at least one 86 pin expansion socket for the ELF II SD Card board. 
 * The VIP Keyboard for AVI ELF II and the mezzanine connectors to insert the VIP Keyboard for AVI ELF II board in place of the standard ELF II Hex keypad. 
 
 **Reference Docs:**
