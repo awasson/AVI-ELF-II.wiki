@@ -186,7 +186,15 @@ STARS.HEX       SWORDF~1.BIN
 22 FILES
 >
 ```
-Use the commands to navigate the SD Card and view or load software. 
+Use the commands to navigate the SD Card and view or load software.
+
+If you Eject the SD Card while the system is running, the Terminal will respond with a message indicating that the card was ejected: 
+```
+Card Removed
+
+>
+```
+When the SD Card is reinserted, it will be read and accessible again.  
 
 ## Troubleshooting
-Currently we have not run into any issues that have required troubleshooting but this document is being actively maintained and we will update it with any troubleshooting issues and fixes as we come across them. 
+At this time the only issues that we have run into have been with SD Cards that were incompatible with the firmware. We have found some older Camera SD Cards have worked well and we have found that SanDisk Ultra II SD Cards that are 2GB or less have worked well in the SD Card. Other than that, we have not run into any issues that have required troubleshooting but this document is being actively maintained and we will update it with any troubleshooting issues and fixes as we come across them. 
