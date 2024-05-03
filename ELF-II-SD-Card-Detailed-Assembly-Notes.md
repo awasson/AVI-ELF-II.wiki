@@ -135,10 +135,58 @@ Format your SD card as MS FAT-16 and copy over the VIP files that you wish to ru
 **Note:** You can find a library of VIP programs and the Chip8.hex interpreter in the Data files of the EMMA 02 COSMAC 1802 Emulator. Get the EMMA 02 Emulator at [the official EMMA 02 Website](https://www.emma02.hobby-site.com/).
 
 ### QuickStart with Composite Video (CDP1861)
-in progress... 
+The objective of the ELF II SD Card is to provide a dependable and easy to operate COSMAC VIP compatible system using the AVI ELF II as the foundation. The following is a QuickStart summary of how to achieve this objective. You will need:
+
+* An AVI ELF II with a functioning CDP1861 or AVI1861 “Pixie” Display Chip, connected to a composite monitor or a composite video adapter connected to a computer monitor. 
+* A VIP Keypad for ELF II (described elsewhere in the Wiki).
+* The ELF II SD Card with a compatible SD Card, formatted Fat-16 and loaded with VIP programs and the Chip8.hex file.
+
+**NOTE:** The ELF II main board settings must be set as follows:
+
+* Set J3 to "I61" by placing a shorting jumper on the left and middle pins of J3.
+* Set J9 to "EF1" by placing a shorting jumper on the lower and middle pins of J9.
+* Set J11 to "I69" by placing a shorting jumper on the top and middle pins of J11.
+
+When you toggle the ELF II from RESET to RUN, the Data displays will show the value 31 and the AVI ELF II VIP firmware will poll the system to ensure that the RAM, VIP Keypad and Pixie Chip are available. All going well, you will be greeted with the following welcome screen on your composite monitor:
+
+[SCREENSHOT]
+
+Press 1 on the VIP Keypad to continue:
+
+[SCREENSHOT]
+
+Press D on the VIP Keypad to read the SD Card:
+
+[SCREENSHOT]
+
+Press F on the VIP Keypad to page down the SD Card directory and press E on the VIP Keypad to page up the SD Card directory. 
+
+[SCREENSHOT]
+
+Choose a program to load by selecting it’s number (1 to 5) in the listing:
+
+[SCREENSHOT]
+
+**NOTE:** After the program has been loaded into memory, don’t run it yet. You will need to load the Chip8.hex interpreter. To prevent the newly loaded program from being run, press the number 0 on the VIP Keypad until you are back at the main action screen and press D to load the directory again:
+
+[SCREENSHOT]
+
+After the SD Card has been read, use the E and F keys on the VIP Keypad to find and load the Chip8.hex program. 
+
+[SCREENSHOT]
+
+After the Chip8.hex program has been loaded, you can run it and the program that you loaded earlier will be interpreted ans Chip8 code and run.
+
+[SCREENSHOT]
 
 ### QuickStart with Serial Terminal Connection 
 If, rather than using your AVI ELF II as a COSMAC VIP computer, you would rather use the ELF II SD Card for loading and running other 1802 programs, you can use the DB9 serial connector or COM1 header on the ELF II SD Card board to connect to a Windows, MAC or Linux PC that is running a terminal emulator like Teraterm, Realterm, Minicom, or any terminal program that provides a serial connection to your adapter or serial cable set to 9600 BAUD (8N1 - 8 bit, Parity None, 1 stop bit with no flow control).
+
+**NOTE:** The ELF II main board settings must be set as follows:
+
+* Set J3 to "I61" by placing a shorting jumper on the left and middle pins of J3.
+* Set J9 to "EF1" by placing a shorting jumper on the lower and middle pins of J9.
+* Set J11 to "I69" by placing a shorting jumper on the top and middle pins of J11.
 
 With the SD Card connected to a PC serial connector or TTL/USB Serial Adapter and installed in an expansion slot of your AVI ELF II, configured as described above, you can boot into a serial session between the ELF II and the PC when you toggle the ELF II from RESET to RUN. 
 
