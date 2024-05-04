@@ -152,13 +152,15 @@ The goal for the ELF II SD Card is to provide a dependable and easy to operate C
 When you toggle the ELF II from RESET to RUN, the Data displays will show the value 31 and the AVI ELF II VIP firmware will poll the system to ensure that the RAM, VIP Keypad and Pixie Chip are available. All going well, you will be greeted with the following welcome screen on your composite monitor:
 ![IMG_0872](https://github.com/awasson/AVI-ELF-II/assets/2935397/e0c07178-316b-44b4-9cfa-d9c35bd66637)
 
-Press 1 on the VIP Keypad to continue:
+**NOTE:** If you have removed the “mute” jumper on your VIP Keypad for ELF II, you will hear the VIP beeping tones.
+
+Press <ins>**1**</ins> on the VIP Keypad to continue:
 ![IMG_0873](https://github.com/awasson/AVI-ELF-II/assets/2935397/37499f4b-9167-4bc5-baad-3e4b1c1ea9ae)
 
-Press D on the VIP Keypad to read the SD Card:
+Press <ins>**D**</ins> on the VIP Keypad to read the SD Card:
 ![IMG_0875](https://github.com/awasson/AVI-ELF-II/assets/2935397/0caa3d60-df48-4741-8065-580408c27d1d)
 
-Press F on the VIP Keypad to page down the SD Card directory and press E on the VIP Keypad to page up the SD Card directory. 
+Press <ins>**F**</ins> on the VIP Keypad to page down the SD Card directory and press E on the VIP Keypad to page up the SD Card directory. 
 ![IMG_0882](https://github.com/awasson/AVI-ELF-II/assets/2935397/cd2404c4-2154-4575-9077-f94fa5f4b32b)
 
 Choose a program to load by selecting it’s number (1 to 5) in the listing. I selected Animal Race `ANIMAL.HEX` and loaded it by pressing the 1 charcter on the VIP Keypad:
@@ -168,7 +170,7 @@ Choose a program to load by selecting it’s number (1 to 5) in the listing. I s
 
 [SCREENSHOT]
 
-After the SD Card has been read, use the E and F keys on the VIP Keypad to find and load the Chip8.hex program. 
+After the SD Card has been read, use the <ins>**E**</ins> and <ins>**F**</ins> keys on the VIP Keypad to find and load the Chip8.hex program. 
 
 [SCREENSHOT]
 
