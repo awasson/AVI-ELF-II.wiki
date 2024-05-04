@@ -173,7 +173,7 @@ I selected Animal Race `ANIMAL.HEX` and loaded it by pressing the 1 charcter on 
 
 **NOTE:** After the program has been loaded into memory, don’t run it yet. You will need to load the Chip8.hex interpreter in order to run the program. To prevent the newly loaded program from being run before you load the Chip8 interpreter, press the number <ins>**0**</ins> on the VIP Keypad until you are back at the main action screen and press <ins>**D**</ins> to load the directory again:
 
-<img src=“https://github.com/awasson/AVI-ELF-II/assets/2935397/abe90f28-ad15-4c62-b4c1-a71b12f155ce” width=“25%” /> &nbsp; <img src=“https://github.com/awasson/AVI-ELF-II/assets/2935397/cae0e652-5282-40a5-8792-9c33dc482694” width=“25%” /> &nbsp; <img src=“https://github.com/awasson/AVI-ELF-II/assets/2935397/0caa3d60-df48-4741-8065-580408c27d1d”  width=“25% />
+<img src=“https://github.com/awasson/AVI-ELF-II/assets/2935397/abe90f28-ad15-4c62-b4c1-a71b12f155ce” width=“25%” />  <img src=“https://github.com/awasson/AVI-ELF-II/assets/2935397/cae0e652-5282-40a5-8792-9c33dc482694” width=“25%” />  <img src=“https://github.com/awasson/AVI-ELF-II/assets/2935397/0caa3d60-df48-4741-8065-580408c27d1d”  width=“25% />
 
 After the SD Card has been read, use the <ins>**E**</ins> and <ins>**F**</ins> keys on the VIP Keypad to find and load the Chip8.hex program. 
 
