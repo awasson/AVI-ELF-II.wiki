@@ -412,7 +412,7 @@ Mike Riley's "Diskless" Firmware uses a number driven menu. After the computer i
 |9.| Load Memory|
 
 ## Troubleshooting
-The Hyperboard has been extremely stable however since it is a bit of a jack of all trades card that provides a lot of room for experimentation, we will monitor and document any issues we find as they come up.
+The Hyperboard has been extremely stable however since it is a bit of a jack of all trades card for experimentation using software that was designed for other platforms, there is always the opportunity for gremlins to show up. We will monitor and document any issues we find as they come up.
 
 ### Terminal Instability Bit-Banged Serial Connection
 During testing with a variety of firmwares we discovered that when a serial connection requires an inverted Q and/or EF line, the serial can become erratic and undependable. The issue appears to be surrounding the Integrated Circuit A6, a CD4069 hex inverter. If you find that your terminal sessions become unstable or that the screen commands and responses become garbled, replace the CD4069 with a 74HC04. Our experience has been that this will clear up the issue.
