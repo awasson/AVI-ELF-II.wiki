@@ -134,7 +134,7 @@ Format your SD card as MS FAT-16 and copy over the VIP files that you wish to ru
 
 **Note:** You can find a library of VIP programs and the Chip8.hex interpreter in the Data files of the EMMA 02 COSMAC 1802 Emulator. Get the EMMA 02 Emulator at [the official EMMA 02 Website](https://www.emma02.hobby-site.com/).
 
-### QuickStart with Composite Video (CDP1861)
+### QuickStart Guide With Composite Video (CDP1861)
 ![IMG_0872](https://github.com/awasson/AVI-ELF-II/assets/2935397/58d4c72b-6625-4139-b53e-5499829e1fb3)
 
 The goal for the ELF II SD Card is to provide a dependable and easy to operate COSMAC VIP compatible system using the AVI ELF II as the foundation. The following is a QuickStart summary of how to achieve this goal; you will need the following:
@@ -171,7 +171,9 @@ I selected Animal Race `ANIMAL.HEX` and loaded it by pressing the 1 charcter on 
 
 ![IMG_0878](https://github.com/awasson/AVI-ELF-II/assets/2935397/d1aacd94-27f1-4c69-976a-959621e5e76d)
 
-**NOTE:** After the program has been loaded into memory, don’t run it yet. You will need to load the Chip8.hex interpreter in order to run the program. To prevent the newly loaded program from being run before you load the Chip8 interpreter, press the number <ins>**0**</ins> on the VIP Keypad until you are back at the main action screen and press <ins>**D**</ins> to load the directory again:
+**NOTE:** After the program has been loaded into memory, don’t run it yet. You will need to load the Chip8.hex interpreter in order to run the program. 
+
+To prevent the newly loaded program from being run before you load the Chip8 interpreter, press the number <ins>**0**</ins> on the VIP Keypad until you are back at the main action screen and press <ins>**D**</ins> to load the directory again:
 
 <img src=https://github.com/awasson/AVI-ELF-II/assets/2935397/cae0e652-5282-40a5-8792-9c33dc482694 width=50% /><img src=https://github.com/awasson/AVI-ELF-II/assets/2935397/abe90f28-ad15-4c62-b4c1-a71b12f155ce width=50% /><img src=https://github.com/awasson/AVI-ELF-II/assets/2935397/37499f4b-9167-4bc5-baad-3e4b1c1ea9ae width=50% /><img src=https://github.com/awasson/AVI-ELF-II/assets/2935397/0caa3d60-df48-4741-8065-580408c27d1d  width=50% />
 
@@ -185,7 +187,7 @@ After the Chip8.hex program has been loaded, you can run it by pressing the numb
 ![IMG_0891](https://github.com/awasson/AVI-ELF-II/assets/2935397/a3257e3b-f076-4343-8934-69dca1a22e55)
 
 
-### QuickStart with Serial Terminal Connection 
+### QuickStart Guide With Serial Terminal Connection 
 If, rather than using your AVI ELF II as a COSMAC VIP computer, you would rather use the ELF II SD Card for loading and running other 1802 programs, you can use the DB9 serial connector or COM1 header on the ELF II SD Card board to connect to a Windows, MAC or Linux PC that is running a terminal emulator like Teraterm, Realterm, Minicom, or any terminal program that provides a serial connection to your adapter or serial cable set to 9600 BAUD (8N1 - 8 bit, Parity None, 1 stop bit with no flow control).
 
 **NOTE:** The ELF II main board settings must be set as follows:
