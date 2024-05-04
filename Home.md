@@ -17,6 +17,8 @@ This Expansion Card is equipped with 128KB RAM / 32KB EPROM, an SD Card slot, MA
 [Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/ELF-II-SD-Card-Detailed-Assembly-Notes)  
 
 ### VIP Keyboard for The AVI ELF II
+
+The VIP Keyboard for The AVI ELF II is an add-on card that works in tandem with the ELF II SD Card board to provide VIP compatibility to your AVI ELF II computer. The resulting system can be used to load VIP programs in binary or hex format from the SD Card and run them using the Chip8 interpreter. An add-on cassette tape interface board allows for loading and saving form a cassette tape recorder.\
 [Build Notes and Assembly Manual](https://github.com/awasson/AVI-ELF-II/wiki/VIP-Keyboard-for-The-AVI-ELF-II-Board-Assembly-Notes)
 
 ### AVI ELF II Hyperboard Expansion Card
