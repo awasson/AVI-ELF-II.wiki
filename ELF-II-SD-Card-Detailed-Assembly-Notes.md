@@ -177,7 +177,7 @@ I selected Animal Race `ANIMAL.HEX` and loaded it by pressing the 1 charcter on 
 
 After the SD Card has been read, use the <ins>**E**</ins> and <ins>**F**</ins> keys on the VIP Keypad to find and load the Chip8.hex program. 
 
-
+![IMG_0876](https://github.com/awasson/AVI-ELF-II/assets/2935397/038e39bf-4e29-4cc1-8b92-7a00596b8e12)
 
 After the Chip8.hex program has been loaded, you can run it by pressing the number <ins>**0**</ins> on the VIP Keypad until you are back at the main action screen and press <ins>**C**</ins> to run in VIP mode:
 
