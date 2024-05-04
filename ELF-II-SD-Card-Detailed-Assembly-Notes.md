@@ -181,7 +181,9 @@ After the SD Card has been read, use the <ins>**E**</ins> and <ins>**F**</ins> k
 
 After the Chip8.hex program has been loaded, you can run it by pressing the number <ins>**0**</ins> on the VIP Keypad until you are back at the main action screen and press <ins>**C**</ins> to run in VIP mode:
 
-[SCREENSHOT]
+![IMG_0887](https://github.com/awasson/AVI-ELF-II/assets/2935397/e3a9ace0-5d6d-48ec-a4f2-19f0418c6498)
+![IMG_0891](https://github.com/awasson/AVI-ELF-II/assets/2935397/a3257e3b-f076-4343-8934-69dca1a22e55)
+
 
 ### QuickStart with Serial Terminal Connection 
 If, rather than using your AVI ELF II as a COSMAC VIP computer, you would rather use the ELF II SD Card for loading and running other 1802 programs, you can use the DB9 serial connector or COM1 header on the ELF II SD Card board to connect to a Windows, MAC or Linux PC that is running a terminal emulator like Teraterm, Realterm, Minicom, or any terminal program that provides a serial connection to your adapter or serial cable set to 9600 BAUD (8N1 - 8 bit, Parity None, 1 stop bit with no flow control).
