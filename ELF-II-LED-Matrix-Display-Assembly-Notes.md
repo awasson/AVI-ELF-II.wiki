@@ -19,7 +19,7 @@ Please download the [ELF II LED Matrix Display Bill of Materials Excel spreadshe
 ### Socket Your IC's
 We suggest that all integrated circuits for your ELF II LED Matrix Display are installed with high quality sockets. We have found that "cheap" turned pin machine sockets have failed us on more than one occasion. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail.
 
-**Note:** For our build we soldered the 8x8 LED matrix displays directly to the PC board but the choice to use sockets is entirely up to the builder of the board. 
+**Note:** The pins on the 8x8 LED matrix displays used on this display board are of a very small gauge and will not insert and seat firmly in a standard IC socket. For our build we soldered the 8x8 LED matrix displays directly to the PC board and recommend doing so but the choice to use sockets is entirely up to the builder of the board. 
 
 ## Board Assembly
 ### Start Small
@@ -44,6 +44,8 @@ The final pieces to install on this board are the four 16-pin headers that conne
 
 ### 6 - Testing and Checkout
 
-More to come soon...
+After you have finished assembling the ELF II LED Matrix display card, check your connections under a magnifying lens for cold solder joints and bridges. Once you are satisfied that the board has no flaws, insert the IC’s and insert the board on your AVI ELF II using the four 16-pin headers and sockets. You can leave the existing LED data displays in place on the main board or remove them. The amount of added current they use is negligible and will not affect the system’s performance. 
+
+When you toggle power on the AVI ELF II with the Matrix Display, you will have 4 Address Displays and 2 Data displays. When you toggle from RUN to RESET, the Address display will momentarily indicate that the computer is in reset mode. When you toggle into LOAD mode the displays will indicate that you are in load mode and if you toggle the LOAD switch up while in RUN mode, the display will indicate that you are in PAUSE mode. 
 
 ![IMG_0525](https://github.com/awasson/AVI-ELF-II/assets/2935397/e11cdc0e-ea73-437a-8cc2-faf7328438dc)
