@@ -135,7 +135,7 @@ Format your SD card as MS FAT-16 and copy over the VIP files that you wish to ru
 **Note:** You can find a library of VIP programs and the Chip8.hex interpreter in the Data files of the EMMA 02 COSMAC 1802 Emulator. Get the EMMA 02 Emulator at [the official EMMA 02 Website](https://www.emma02.hobby-site.com/).
 
 ### QuickStart with Composite Video (CDP1861)
-![IMG_0707](https://github.com/awasson/AVI-ELF-II/assets/2935397/b656f9b0-d913-48fa-939a-ce799976af83)
+![IMG_0872](https://github.com/awasson/AVI-ELF-II/assets/2935397/58d4c72b-6625-4139-b53e-5499829e1fb3)
 
 The objective of the ELF II SD Card is to provide a dependable and easy to operate COSMAC VIP compatible system using the AVI ELF II as the foundation. The following is a QuickStart summary of how to achieve this objective. You will need:
 
@@ -150,16 +150,13 @@ The objective of the ELF II SD Card is to provide a dependable and easy to opera
 * Set J11 to "I69" by placing a shorting jumper on the top and middle pins of J11.
 
 When you toggle the ELF II from RESET to RUN, the Data displays will show the value 31 and the AVI ELF II VIP firmware will poll the system to ensure that the RAM, VIP Keypad and Pixie Chip are available. All going well, you will be greeted with the following welcome screen on your composite monitor:
-
-[SCREENSHOT]
+![IMG_0872](https://github.com/awasson/AVI-ELF-II/assets/2935397/e0c07178-316b-44b4-9cfa-d9c35bd66637)
 
 Press 1 on the VIP Keypad to continue:
-
-[SCREENSHOT]
+![IMG_0873](https://github.com/awasson/AVI-ELF-II/assets/2935397/37499f4b-9167-4bc5-baad-3e4b1c1ea9ae)
 
 Press D on the VIP Keypad to read the SD Card:
-
-[SCREENSHOT]
+![IMG_0875](https://github.com/awasson/AVI-ELF-II/assets/2935397/0caa3d60-df48-4741-8065-580408c27d1d)
 
 Press F on the VIP Keypad to page down the SD Card directory and press E on the VIP Keypad to page up the SD Card directory. 
 
