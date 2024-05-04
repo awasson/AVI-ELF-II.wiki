@@ -137,10 +137,10 @@ Format your SD card as MS FAT-16 and copy over the VIP files that you wish to ru
 ### QuickStart with Composite Video (CDP1861)
 ![IMG_0872](https://github.com/awasson/AVI-ELF-II/assets/2935397/58d4c72b-6625-4139-b53e-5499829e1fb3)
 
-The objective of the ELF II SD Card is to provide a dependable and easy to operate COSMAC VIP compatible system using the AVI ELF II as the foundation. The following is a QuickStart summary of how to achieve this objective. You will need:
+The goal for the ELF II SD Card is to provide a dependable and easy to operate COSMAC VIP compatible system using the AVI ELF II as the foundation. The following is a QuickStart summary of how to achieve this goal; you will need the following:
 
 * An AVI ELF II with a functioning CDP1861 or AVI1861 “Pixie” Display Chip, connected to a composite monitor or a composite video adapter connected to a computer monitor. 
-* A VIP Keypad for ELF II (described elsewhere in the Wiki).
+* A VIP Keypad for ELF II (as described in the Wiki).
 * The ELF II SD Card with a compatible SD Card, formatted Fat-16 and loaded with VIP programs and the Chip8.hex file.
 
 **NOTE:** The ELF II main board settings must be set as follows:
