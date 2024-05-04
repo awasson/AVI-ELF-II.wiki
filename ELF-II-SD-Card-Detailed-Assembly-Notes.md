@@ -150,6 +150,7 @@ The goal for the ELF II SD Card is to provide a dependable and easy to operate C
 * Set J11 to "I69" by placing a shorting jumper on the top and middle pins of J11.
 
 When you toggle the ELF II from RESET to RUN, the Data displays will show the value 31 and the AVI ELF II VIP firmware will poll the system to ensure that the RAM, VIP Keypad and Pixie Chip are available. All going well, you will be greeted with the following welcome screen on your composite monitor:
+
 ![IMG_0872](https://github.com/awasson/AVI-ELF-II/assets/2935397/e0c07178-316b-44b4-9cfa-d9c35bd66637)
 
 **NOTE:** If you have removed the “mute” jumper on your VIP Keypad for ELF II, you will hear the VIP beeping tones.
@@ -170,7 +171,7 @@ I selected Animal Race `ANIMAL.HEX` and loaded it by pressing the 1 charcter on 
 
 ![IMG_0878](https://github.com/awasson/AVI-ELF-II/assets/2935397/d1aacd94-27f1-4c69-976a-959621e5e76d)
 
-**NOTE:** After the program has been loaded into memory, don’t run it yet. You will need to load the Chip8.hex interpreter. To prevent the newly loaded program from being run, press the number 0 on the VIP Keypad until you are back at the main action screen and press D to load the directory again:
+**NOTE:** After the program has been loaded into memory, don’t run it yet. You will need to load the Chip8.hex interpreter. To prevent the newly loaded program from being run before you load the Chip8 interpreter, press the number 0 on the VIP Keypad until you are back at the main action screen and press D to load the directory again:
 
 [SCREENSHOT]
 
