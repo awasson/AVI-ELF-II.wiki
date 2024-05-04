@@ -190,7 +190,7 @@ After the Chip8.hex program has been loaded, you can run it by pressing the numb
 This QuickStart Guide has been an introduction to the features of the AVI ELF II SD Card board and firmware to quickly get you up and running but there is so much more to discover. Equipped with the SD Card and VIP Keypad, your ELF II is functionally compatible with the original RCA COSMAC VIP and you should be able to run any VIP programs you may find or create.    
 
 ## QuickStart Guide With Serial Terminal Connection 
-If, rather than using your AVI ELF II as a COSMAC VIP computer, you would rather use the ELF II SD Card for loading and running other 1802 programs, you can use the DB9 serial connector or COM1 header on the ELF II SD Card board to connect to a Windows, MAC or Linux PC that is running a terminal emulator like Teraterm, Realterm, Minicom, or any terminal program that provides a serial connection to your adapter or serial cable set to 9600 BAUD (8N1 - 8 bit, Parity None, 1 stop bit with no flow control).
+In addition to using your AVI ELF II as a COSMAC VIP computer, you can use the ELF II SD Card for loading and running other 1802 programs via the DB9 serial connector or COM1 header on the ELF II SD Card board connected to a Windows, MAC or Linux PC. Your PC will need to run a terminal emulator like Teraterm, Realterm, Minicom, or any terminal program that provides a serial connection to your adapter or serial cable and the port setting in your terminal program will need to be set to 9600 BAUD (8N1 - 8 bit, Parity None, 1 stop bit with no flow control).
 
 **NOTE:** The ELF II main board settings must be set as follows:
 
