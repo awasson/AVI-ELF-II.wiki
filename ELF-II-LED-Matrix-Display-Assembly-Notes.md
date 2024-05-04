@@ -43,11 +43,12 @@ The next component is the Q-LED. Insert the Q-LED for installation taking care t
 The final pieces to install on this board are the four 16-pin headers that connect the LED Matrix Display to the main board. In order to ensure proper alignment of the pins, we pushed the pin headers for the display board into the sockets on the main board and then placed the display board on the exposed pins and soldered them in place. 
 
 ### 6 - Testing and Checkout
-![IMG_0525](https://github.com/awasson/AVI-ELF-II/assets/2935397/e11cdc0e-ea73-437a-8cc2-faf7328438dc)
+<img src="https://github.com/awasson/AVI-ELF-II/assets/2935397/e11cdc0e-ea73-437a-8cc2-faf7328438dc" alt="ELF II LED Matrix Display Completed" width="50%" />
 
 After you have finished assembling the ELF II LED Matrix display card, check your connections under a magnifying lens for cold solder joints and bridges. Once you are satisfied that the board has no flaws, insert the IC’s and insert the board on your AVI ELF II using the four 16-pin headers and sockets. You can leave the existing LED data displays in place on the main board or remove them. The amount of added current they use is negligible and will not affect the system’s performance. 
 
 <img src="https://github.com/awasson/AVI-ELF-II/assets/2935397/00e07c38-4f78-40bb-ba13-83aaf9ded826" alt="ELF II LED Matrix Display" width="50%" />
+
 
 When you toggle power on the AVI ELF II with the Matrix Display, you will have 4 Address Displays and 2 Data displays. When you toggle from RUN to RESET, the Address display will momentarily indicate that the computer is in reset mode. When you toggle into LOAD mode the displays will indicate that you are in load mode and if you toggle the LOAD switch up while in RUN mode, the display will indicate that you are in PAUSE mode. 
 
