@@ -11,12 +11,15 @@ Please download the [AVI ELF II Bill of Materials Excel spreadsheet](https://git
 ### Socket Your IC's
 We suggest that all integrated circuits for the ELF II main board are installed with high quality sockets. We have assembled many prototype boards for this project and have found that "cheap" turned pin machine sockets have failed us on more than one occasion and caused us to troubleshoot problems that ended up being directly the result of faulty sockets. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail. 
 
-### Triangular End Pieces 
+### Triangular End Pieces (original) 
 The Original Netronics ELF II kit was shipped with wooden triangular end pieces that attached to the main board with four screws. During assembly it will be handy to make a set of these triangular pieces and attach them to the bare PC board so that you have a way to hold the board off the table top when you place your components for soldering. The triangular pieces have the following dimensions: 1/2 inch wide veneered Wood 2-3/4 inches tall by 7 inches long with an 1/8 inch bevel on the very front tip so it's not sharp down to a point. The hypotenuse of the trangle is attached to the PC board and measures approximately 7-1/2 inches long.
 
 **Note:** You will need to slightly notch the left side triangular piece to clear J11 and C4. During this example build, I only installed the right side triangle and then added the left side after J11 and C4 had been installed.
 
 <img width="75%" alt="ELF II Wedge" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/e9879572-83f0-482d-8936-0f0cca02f471">
+
+### Triangular End Pieces (modern 3D printed)
+During the building and testing phase, Costas Skordis came up with a set of 3D printed end pieces. You can download the STL files and print them for your own AVI ELF II main board. 
 
 ### Data Display Options
 The AVI ELF II Main Board was designed to provide several options for displaying the data and in some cases the location on the address bus. This is achieved through two options on the main board and two options that use plug-in display cards. 
