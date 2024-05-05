@@ -27,6 +27,8 @@ The easiest way to build the VIP Keyboard for The AVI ELF II card is to start sm
 
 The Microspeaker was designed to be mounted with the spring-loaded conductors on the backside of the microspeaker mated to pads on a PC board, however, we are mounting ours in the opposite direction with the face of the speaker mated to the PC board where a grill has been routed. This being the case, the wax paper on the front of the speaker can be removed, revealing double sided adhesive to connect the speaker to the PC board grill. For my build I chose to use 4 standard header pins, soldered at the PC board eyelets at each corner of the microspeaker, which I trimmed and soldered to the conductors on the microspeaker. The two pins that line up with the spring-loaded conductors needed to be arced slightly to follow the radius of the spring-loaded conductors.   
 
+**NOTE:** The speaker is located directly above the resistor networks on the main board so if you find that they are preventing the VIP Keypad from seating properly, you can always mount the speaker on the top side of the PC board. 
+
 ![IMG_0588](https://github.com/awasson/AVI-ELF-II/assets/2935397/0bcbb57b-9d84-4b71-9b3b-1099818e4295)
 
 ![IMG_0587](https://github.com/awasson/AVI-ELF-II/assets/2935397/d59e0346-2001-4497-b1b1-26f140ed7590)
