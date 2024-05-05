@@ -102,7 +102,7 @@ In my builds I have socketed the clock crystal so that I can swap it out with di
 ### 7 - Resistor Networks
 Install the 4 resistor network components next (RN1-RN4). These resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing them to make sure that you have them oriented in the correct direction. RN1, RN3 & RN4 have the common pin in the top location. RN2 has the common pin in the bottom location.
 
-**Note:** As noted in step 5 RN5 & RN6 DIP resistor networks are only necessary if you are installing the HP5082-7740 7-segment LED data displays and should be installed directly to the board so that there is room above them for the mini speaker on the VIP Keypad for ELF II board should you decide to add on the VIP Keypad daughter board. You can also install separate resistors in place of the DIP resistor networks which may reduce the footprint further. 
+**Note:** As noted in step 5, RN5 & RN6 DIP resistor networks are only necessary if you are installing the HP5082-7740 7-segment LED data displays and should be installed directly to the board so that there is room above them for the mini speaker on the VIP Keypad for ELF II board should you decide to add on the VIP Keypad daughter board. You can also install separate resistors in place of the DIP resistor networks which may reduce the footprint further. 
 
 ![IMG_0401](https://github.com/awasson/AVI-ELF-II/assets/2935397/a6d490ab-dc8a-4c27-b3af-7606c468821c)
 
