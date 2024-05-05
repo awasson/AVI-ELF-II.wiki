@@ -84,7 +84,9 @@ In the bill of materials we are recommending a LM-7805 or V7805-2000R, which is 
 ### 5 - IC Sockets
 We have taken care with the AVI ELF II Rev D Variant main board to orient all IC's consistently. All vertical IC's are oriented with the notch locating pin 1 up and all horizontally placed IC's are oriented with the notch locating pin 1 to the left. Please take care to install your IC sockets and IC's accordingly. 
 
-The number of sockets to install will be determined by the display option you have chosen for your build. I have chosen to use the original HP5082-7740 7-segment LED displays for my build which means that I will need four additional sockets for the display drivers and resistor networks. In my build I will be installing 20 IC sockets. If I were to use the HP5082-7340 dot matrix LED displays, I would only need to install 16 IC sockets. I've chosen dual leaf IC sockets except for the socket for the CDP1861 Pixie Graphics chip, which I had a quality 24-pin turned pin machine socket for.  
+The number of sockets to install will be determined by the display option you have chosen for your build. I have chosen to use the original HP5082-7740 7-segment LED displays for my build which means that I will need two additional sockets for the display drivers (I will solder the resistor networks directly to the board). In my build I will be installing 18 IC sockets. If I were to use the HP5082-7340 dot matrix LED displays, I would only need to install 16 IC sockets. I've chosen dual leaf IC sockets except for the socket for the CDP1861 Pixie Graphics chip, which I had a quality 24-pin turned pin machine socket for.  
+
+**NOTE:** If you are planning to install the 7-segment HP displays that require RN5 & RN6 DIP resistor networks, we recommend that the DIP Resistor Networks are soldered directly to the PC board so that they do not interfere with any mezzanine type display cards like the VIP Keypad for ELF II.
 
 ![IMG_0396](https://github.com/awasson/AVI-ELF-II/assets/2935397/177230b6-956a-48cb-9d5b-dbf94cd49219)
 
@@ -100,7 +102,7 @@ In my builds I have socketed the clock crystal so that I can swap it out with di
 ### 7 - Resistor Networks
 Install the 4 resistor network components next (RN1-RN4). These resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing them to make sure that you have them oriented in the correct direction. RN1, RN3 & RN4 have the common pin in the top location. RN2 has the common pin in the bottom location.
 
-**Note:** RN5 & RN6 DIP resistor networks are only necessary if you are installing the HP5082-7740 7-segment LED data displays and should be installed directly to the board so that there is room above them for the mini speaker on the VIP Keypad should you decide to add on the VIP Keypad daughter board. 
+**Note:** As noted in step 5 RN5 & RN6 DIP resistor networks are only necessary if you are installing the HP5082-7740 7-segment LED data displays and should be installed directly to the board so that there is room above them for the mini speaker on the VIP Keypad for ELF II board should you decide to add on the VIP Keypad daughter board. You can also install separate resistors in place of the DIP resistor networks which may reduce the footprint further. 
 
 ![IMG_0401](https://github.com/awasson/AVI-ELF-II/assets/2935397/a6d490ab-dc8a-4c27-b3af-7606c468821c)
 
