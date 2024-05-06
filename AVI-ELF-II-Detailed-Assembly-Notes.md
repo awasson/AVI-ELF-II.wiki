@@ -21,6 +21,8 @@ The Original Netronics ELF II kit was shipped with wooden triangular end pieces 
 ### Triangular End Pieces (modern 3D printed)
 During the building and testing phase, Costas Skordis came up with a set of 3D printed end pieces. You can [Download the STL files here](https://github.com/awasson/AVI-ELF-II/blob/main/notes/ELF-II/ELF_VIP_II_Triangle.stl) to print them for your own AVI ELF II main board. 
 
+<img width="75%" alt="Triangle-STL-File" src="https://github.com/awasson/AVI-ELF-II/assets/2935397/f1c15777-8524-4192-af3e-e1c0cd6b1ab6">
+
 ### Data Display Options
 The AVI ELF II Main Board was designed to provide several options for displaying the data and in some cases the location on the address bus. This is achieved through two options on the main board and two options that use plug-in display cards. 
 
