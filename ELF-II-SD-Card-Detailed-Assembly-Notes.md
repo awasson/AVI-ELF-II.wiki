@@ -143,8 +143,7 @@ The goal for the ELF II SD Card is to provide a dependable and easy to operate C
 * A VIP Keypad for ELF II (as described in the Wiki).
 * The ELF II SD Card with a compatible SD Card, formatted Fat-16 and loaded with VIP programs and the Chip8.hex file. As noted above, you can find a library of VIP programs and the Chip8.hex interpreter in the Data files of the EMMA 02 COSMAC 1802 Emulator. Get the EMMA 02 Emulator at [the official EMMA 02 Website](https://www.emma02.hobby-site.com/).
 
-**NOTE:** The ELF II main board settings must be set as follows.
-
+**NOTE:** The ELF II main board settings must be set as follows
 * Set J3 to "I61" by placing a shorting jumper on the left and middle pins of J3.
 * Set J9 to "EF1" by placing a shorting jumper on the lower and middle pins of J9.
 * Set J11 to "I69" by placing a shorting jumper on the top and middle pins of J11.
