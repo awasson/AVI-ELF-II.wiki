@@ -5,6 +5,7 @@
 **This page documents the detailed assembly notes for building the ELF 2K Disk for ELF II Expansion Card**. 
 
 ## Notes
+The board is feature complete and ready to go. The docs and Bill of Materials are in progress and will be done soon. 
 ### Gerber files
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELFSTGDISK0/AVIELFSTGDISK0-Gerbers.zip) to produce your ELF 2K Disk for ELF II Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
