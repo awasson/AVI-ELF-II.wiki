@@ -20,3 +20,23 @@ We suggest that all integrated circuits for your AVI ELF II expansion cards are 
 The easiest way to build the ELF 2K Disk for ELF II Expansion Card is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction. 
 
 More to come soon...
+
+## Testing and Usage
+### Jumper Settings ELF II Main Board
+In order to run Robert Armstrongs's STG ELF 2K Firmware, you will need to set jumpers on the AVI ELF II main board as follows:
+
+* Jumper J3 to "I61" by placing a jumper shorting connector on the left and middle pins of J3.
+* Jumper J9 to "DISP ST" by placing a jumper shorting connector on the top and middle pins of J9.
+* Jumper J11 to "I69" by placing a jumper shorting connector on the top and middle pins of J11. 
+
+### Jumper Settings STG ELF 2K Disk for ELF II Card (General Settings)
+The STG ELF 2K Disk for ELF II Card has several jumper settings that should be set as follows:
+* **Jumper JP6:** Set auto boot On or Off to boot the STG ELF 2K Firmware when the ELF II RUN switch is toggled on.
+* **Jumper JP7:** Set according to the type of EPROM/EEPROM device you are using. See the silkscreen legend above the jumper block.
+* **Jumper JP8:** Set to power Pin 20 of the IDE connector to provide +5 volts to an IDE to CF Drive adapter. You will use this if you choose not to install the surface mount CF Socket.
+
+### Jumper Settings STG ELF 2K Disk for ELF II Card (J3 for Serial Connection)
+
+The jumper block for J3 provides options for connecting your ELF II to a remote computer terminal. There are options to use the DB9 type serial connector on the STG ELF 2K Disk for ELF II Card as well as the mini-USB connection via the surface mount FT232 chip as well as through a TTL/Serial USB adapter cable using the COM1/COM2 headers at J8 and J7.   
+
+More to come soon...
