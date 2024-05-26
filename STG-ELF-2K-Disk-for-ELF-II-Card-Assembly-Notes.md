@@ -30,10 +30,10 @@ Typically we start with the smallest components first however, several parts are
 ![IMG_0941](https://github.com/awasson/AVI-ELF-II/assets/2935397/b7bb4bb5-7c18-4839-b742-d7a7ea1588f1)
 
 ### FT232RL USB 2.0 UART Interface 
-The next surface mount component is a 28 pin SSOP FT232RL USB 2.0 UART Interface. If you are planning to use the mini USB connection for you terminal connection, this is a required component. If you choose to use the COM1 header or COM2 header for your terminal connection this part is not required. 
+The next surface mount component is a 28 pin SSOP FT232RL USB 2.0 UART Interface. If you are planning to use the mini USB connection for you terminal connection, this is a required component. If you choose to use the COM1 header or COM2 header for your terminal connection or the DB9 serial connector, this part is not required. 
 
 ### USB - mini B USB 2.0 Receptacle
-The final surface mount device is the USB - mini B USB 2.0 Receptacle. The BOM recommends using a EDAC Inc. part #690-005-299-043 which can be found at DigiKey and Mouser. 
+The final surface mount device is the USB - mini B USB 2.0 Receptacle. The BOM recommends using a EDAC Inc. part #690-005-299-043 which can be found at DigiKey and Mouser. As noted above, if you choose to use the COM1 header or COM2 header for your terminal connection or the DB9 serial connector, this part is not required. 
 
 
 
