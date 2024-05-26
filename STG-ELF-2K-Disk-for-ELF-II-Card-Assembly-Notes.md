@@ -10,6 +10,9 @@ The board is feature complete and ready to go. The docs and Bill of Materials ar
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELFSTGDISK0/AVIELFSTGDISK0-Gerbers.zip) to produce your ELF 2K Disk for ELF II Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
 ### Bill of Materials (BOM)
+Download the [preliminary Bill of Materials Excel file]
+(https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVIELFSTGDISK0/AVIELFSTGDISK0-BOM.xlsx). The preliminary BOM details all of the parts required and will be updated shortly with links to DigiKey and Mouser.
+
 In progress...
 
 ### Socket Your IC's
@@ -18,6 +21,21 @@ We suggest that all integrated circuits for your AVI ELF II expansion cards are 
 ## Board Assembly
 ### Start Small
 The easiest way to build the ELF 2K Disk for ELF II Expansion Card is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction. 
+
+## CF Card Socket
+Generally we start with the smallest components first however, several parts are surface mount components and it is generally easier to install surface mount components on a bare board than when other components have populated the board. With this in mind, we will install the CF Card Socket first. The BOM recommends using a 3M N7E50-M516RB-40 50 Position Card Connector CompactFlash® - Type I, II Surface Mount, Right Angle socket which can be found at Digikey and Mouser. 
+
+**Note:** If you are planning to use a IDE to CF Card adapter then you don't need to install the CF Card Socket.
+
+![IMG_0941](https://github.com/awasson/AVI-ELF-II/assets/2935397/b7bb4bb5-7c18-4839-b742-d7a7ea1588f1)
+
+## FT232RL USB 2.0 UART Interface 
+The next surface mount component is a 28 pin SSOP FT232RL USB 2.0 UART Interface. If you are planning to use the mini USB connection for you terminal connection, this is a required component. If you choose to use the COM1 header or COM2 header for your terminal connection this part is not required. 
+
+## USB - mini B USB 2.0 Receptacle
+The final surface mount device is the USB - mini B USB 2.0 Receptacle. The BOM recommends using a EDAC Inc. part #690-005-299-043 which can be found at DigiKey and Mouser. 
+
+
 
 More to come soon...
 
