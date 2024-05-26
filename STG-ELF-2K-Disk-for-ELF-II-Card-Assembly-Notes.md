@@ -7,11 +7,10 @@
 ## Notes
 The board is feature complete and ready to go. The docs and Bill of Materials are in progress and will be done soon. 
 ### Gerber files
-Download the ![zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELFSTGDISK0/AVIELFSTGDISK0-Gerbers.zip) to produce your ELF 2K Disk for ELF II Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
+Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELFSTGDISK0/AVIELFSTGDISK0-Gerbers.zip) to produce your ELF 2K Disk for ELF II Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
 ### Bill of Materials (BOM)
-Download the [preliminary Bill of Materials Excel file]
-(https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVIELFSTGDISK0/AVIELFSTGDISK0-BOM.xlsx). The preliminary BOM details all of the parts required and will be updated shortly with links to DigiKey and Mouser.
+Download the [preliminary Bill of Materials Excel file](https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVIELFSTGDISK0/AVIELFSTGDISK0-BOM.xlsx). The preliminary BOM details all of the parts required and will be updated shortly with links to DigiKey and Mouser.
 
 In progress...
 
