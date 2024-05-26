@@ -23,7 +23,7 @@ We suggest that all integrated circuits for your AVI ELF II expansion cards are 
 The easiest way to build the ELF 2K Disk for ELF II Expansion Card is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction. 
 
 ### CF Card Socket
-Generally we start with the smallest components first however, several parts are surface mount components and it is generally easier to install surface mount components on a bare board than when other components have populated the board. With this in mind, we will install the CF Card Socket first. The BOM recommends using a 3M N7E50-M516RB-40 50 Position Card Connector CompactFlash® - Type I, II Surface Mount, Right Angle socket which can be found at Digikey and Mouser. 
+Typically we start with the smallest components first however, several parts are surface mount components and it is generally easier to install surface mount components on a bare board than when other components have populated the board. With this in mind, we will install the CF Card Socket first. The BOM recommends using a 3M N7E50-M516RB-40 50 Position Card Connector CompactFlash® - Type I, II Surface Mount, Right Angle socket which can be found at Digikey and Mouser. 
 
 **Note:** If you are planning to use a IDE to CF Card adapter then you don't need to install the CF Card Socket.
 
