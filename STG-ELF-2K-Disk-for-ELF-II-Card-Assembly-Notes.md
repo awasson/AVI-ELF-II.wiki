@@ -39,7 +39,7 @@ The final surface mount device is the USB - mini B USB 2.0 Receptacle. The BOM r
 ![IMG_0946](https://github.com/awasson/AVI-ELF-II/assets/2935397/fce0f6eb-2d9d-4a92-9e2f-3cf28942412b)
 
 ### 4 - Diodes
-Our build methodology begins with installing the 4-1N914 diodes. Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
+After the surface mount components have been attended to, our build methodology continues with installing the 4-1N914 diodes. Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
 
 **Note:** If 1N914 diodes are unavailable, for our purposes 1N4148 diodes are a suitable substitute.
 
