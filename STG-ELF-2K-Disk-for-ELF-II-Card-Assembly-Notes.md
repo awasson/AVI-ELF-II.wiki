@@ -36,24 +36,36 @@ The next surface mount component is a 28 pin SSOP FT232RL USB 2.0 UART Interface
 ### 3 - USB - mini B USB 2.0 Receptacle
 The final surface mount device is the USB - mini B USB 2.0 Receptacle. The BOM recommends using a EDAC Inc. part #690-005-299-043 which can be found at DigiKey and Mouser. As noted above, if you choose to use the COM1 header or COM2 header for your terminal connection or the DB9 serial connector, this part is not required. 
 
+![IMG_0946](https://github.com/awasson/AVI-ELF-II/assets/2935397/fce0f6eb-2d9d-4a92-9e2f-3cf28942412b)
+
 ### 4 - Diodes
 Our build methodology begins with installing the 4-1N914 diodes. Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
 
 **Note:** If 1N914 diodes are unavailable, for our purposes 1N4148 diodes are a suitable substitute.
+
+![IMG_0949](https://github.com/awasson/AVI-ELF-II/assets/2935397/63e2e6c2-f332-4a7e-8bdc-bfc16b50ef87)
 
 ### 5 - Resistors
 After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the 7 resistors on the board. 
 
 **Note:** There is 1 resistor networks to install on the board but we tend to install resistor networks later during the build after all of the lower profile components have been installed.  
 
+![IMG_0950](https://github.com/awasson/AVI-ELF-II/assets/2935397/8d41eaa4-1937-49d1-98bf-aa6ba94c54b5)
+
 ### 6 - Ceramic Capacitors
 The 15 ceramic capacitors that populate the board are the next smallest components after the resistors so they are the next components to install. The shape of the capacitors make them a little tricky to solder in vertically but with some care and attention they should be reasonably simple to install. Take care not to overheat the capacitors when you install them. It should only take a fraction of a second to solder each end with a good soldering iron and good quality solder.
+
+![IMG_0952](https://github.com/awasson/AVI-ELF-II/assets/2935397/e0d46a83-fe78-43d4-b263-9e4076bedc76)
 
 ### 7 - Crystal
 The next lowest profile item to install is the 2.4576Mhz. 
 
+![IMG_0953](https://github.com/awasson/AVI-ELF-II/assets/2935397/558d491d-2463-4e99-9090-7735942d8eb0)
+
 ### 8 - IC Sockets
 We have taken care with the STG ELF 2K Disk for ELF II board to orient all IC's consistently. All vertical IC's are oriented with the notch locating pin 1 up and all horizontally mounted IC's are oriented with the notch locating pin 1 on the right side. Please take care to install your IC sockets and IC's accordingly. 
+
+![IMG_0954](https://github.com/awasson/AVI-ELF-II/assets/2935397/13223201-e62c-432e-8f5b-b25f3cf45182)
 
 ### 9 - Resistor Network
 Install the resistor network next. Resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing it to make sure that you have it oriented in the correct direction. RN1 has the common pin in the leftmost location.
