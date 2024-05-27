@@ -72,18 +72,21 @@ We have taken care with the STG ELF 2K Disk for ELF II board to orient all IC's 
 ### 9 - Resistor Network
 Install the resistor network next. Resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing it to make sure that you have it oriented in the correct direction. RN1 has the common pin in the leftmost location.
 
-### 10 - Status LED's
+### 10 - 2N3906 Transistor
+The next component to install is the PNP 2N3906 transistor. The spacing between the pads on the PC board is tight so a narrow tipped soldering iron will be necessary when soldering the transistor leads to the board. As with the LED and diode, make your connections quickly so as to avoid overheating the transistor. Download the pinout of the 2N3906 to ensure that you orient the base, emitter and collector leads properly.
+
+### 11 - Status LED's
 Install the 8 LED's for Boot ROM, Status and Communications, taking care to make sure that they are oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead.
 
-### 11 - Jumper Pin Headers
+### 12 - Jumper Pin Headers
 The jumper pins are made up from Breakaway Male Pins Headers that come in rows of 40 conductors that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. 
 
 **Note:** For JP6 (Boot ROM Enabled/Disabled), we are using a micro sized SPDT switch. This allows us to switch between the run switch automatically booting the ROM or not. We purchased these switches from Amazon. They were describes as: "_uxcell uxcell55 Pcs 3 Terminals PCB Mount 2 Position SPDT Mini Slide Switch_"
 
-### 12 - Dual Row Pin Headers
+### 13 - Dual Row Pin Headers
 The dual row pin headers are made up from Breakaway Male Dual Pin Headers that come in dual rows of 40 conductors on each side that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. 
 
-### 10 - Electrolytic Capacitors 
+### 14 - Electrolytic Capacitors 
 The last components to install are the 7 electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity. 
 
 More to come soon...
