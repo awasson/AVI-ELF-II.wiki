@@ -60,7 +60,7 @@ The 15 ceramic capacitors that populate the board are the next smallest componen
 ![IMG_0952](https://github.com/awasson/AVI-ELF-II/assets/2935397/e0d46a83-fe78-43d4-b263-9e4076bedc76)
 
 ### 7 - Crystal
-The next lowest profile item to install is the 2.4576Mhz. 
+The next lowest profile item to install is the 2.4576Mhz crystal. 
 
 ![IMG_0953](https://github.com/awasson/AVI-ELF-II/assets/2935397/558d491d-2463-4e99-9090-7735942d8eb0)
 
