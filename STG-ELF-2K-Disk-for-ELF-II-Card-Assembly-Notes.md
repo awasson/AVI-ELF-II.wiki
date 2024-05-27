@@ -21,22 +21,56 @@ We suggest that all integrated circuits for your AVI ELF II expansion cards are 
 ### Start Small
 The easiest way to build the ELF 2K Disk for ELF II Expansion Card is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction. 
 
-### CF Card Socket
+### 1 - CF Card Socket
 Typically we start with the smallest components first however, several parts are surface mount components and it is generally easier to install surface mount components on a bare board than when other components have populated the board. With this in mind, we will install the CF Card Socket first. The BOM recommends using a 3M N7E50-M516RB-40 50 Position Card Connector CompactFlash® - Type I, II Surface Mount, Right Angle socket which can be found at Digikey and Mouser. 
 
 **Note:** If you are planning to use a IDE to CF Card adapter then you don't need to install the CF Card Socket.
 
 ![IMG_0941](https://github.com/awasson/AVI-ELF-II/assets/2935397/b7bb4bb5-7c18-4839-b742-d7a7ea1588f1)
 
-### FT232RL USB 2.0 UART Interface 
+### 2 - FT232RL USB 2.0 UART Interface 
 The next surface mount component is a 28 pin SSOP FT232RL USB 2.0 UART Interface. If you are planning to use the mini USB connection for you terminal connection, this is a required component. If you choose to use the COM1 header or COM2 header for your terminal connection or the DB9 serial connector, this part is not required. 
 
 ![IMG_0942](https://github.com/awasson/AVI-ELF-II/assets/2935397/fed3f158-50f1-4b5e-9291-52adf82cab35)
 
-### USB - mini B USB 2.0 Receptacle
+### 3 - USB - mini B USB 2.0 Receptacle
 The final surface mount device is the USB - mini B USB 2.0 Receptacle. The BOM recommends using a EDAC Inc. part #690-005-299-043 which can be found at DigiKey and Mouser. As noted above, if you choose to use the COM1 header or COM2 header for your terminal connection or the DB9 serial connector, this part is not required. 
 
+### 4 - Diodes
+Our build methodology begins with installing the 4-1N914 diodes. Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.  
 
+**Note:** If 1N914 diodes are unavailable, for our purposes 1N4148 diodes are a suitable substitute.
+
+### 5 - Resistors
+After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the 7 resistors on the board. 
+
+**Note:** There is 1 resistor networks to install on the board but we tend to install resistor networks later during the build after all of the lower profile components have been installed.  
+
+### 6 - Ceramic Capacitors
+The 15 ceramic capacitors that populate the board are the next smallest components after the resistors so they are the next components to install. The shape of the capacitors make them a little tricky to solder in vertically but with some care and attention they should be reasonably simple to install. Take care not to overheat the capacitors when you install them. It should only take a fraction of a second to solder each end with a good soldering iron and good quality solder.
+
+### 7 - Crystal
+The next lowest profile item to install is the 2.4576Mhz. 
+
+### 8 - IC Sockets
+We have taken care with the STG ELF 2K Disk for ELF II board to orient all IC's consistently. All vertical IC's are oriented with the notch locating pin 1 up and all horizontally mounted IC's are oriented with the notch locating pin 1 on the right side. Please take care to install your IC sockets and IC's accordingly. 
+
+### 9 - Resistor Network
+Install the resistor network next. Resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing it to make sure that you have it oriented in the correct direction. RN1 has the common pin in the leftmost location.
+
+### 10 - Status LED's
+Install the 8 LED's for Boot ROM, Status and Communications, taking care to make sure that they are oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead.
+
+### 11 - Jumper Pin Headers
+The jumper pins are made up from Breakaway Male Pins Headers that come in rows of 40 conductors that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. 
+
+**Note:** For JP6 (Boot ROM Enabled/Disabled), we are using a micro sized SPDT switch. This allows us to switch between the run switch automatically booting the ROM or not. We purchased these switches from Amazon. They were describes as: "_uxcell uxcell55 Pcs 3 Terminals PCB Mount 2 Position SPDT Mini Slide Switch_"
+
+### 12 - Dual Row Pin Headers
+The dual row pin headers are made up from Breakaway Male Dual Pin Headers that come in dual rows of 40 conductors on each side that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. 
+
+### 10 - Electrolytic Capacitors 
+The last components to install are the 7 electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity. 
 
 More to come soon...
 
