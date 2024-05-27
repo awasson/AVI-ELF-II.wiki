@@ -86,7 +86,10 @@ The jumper pins are made up from Breakaway Male Pins Headers that come in rows o
 ### 13 - Dual Row Pin Headers
 The dual row pin headers are made up from Breakaway Male Dual Pin Headers that come in dual rows of 40 conductors on each side that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. 
 
-### 14 - Electrolytic Capacitors 
+### 14 - 40-Pin IDE Socket 
+If you are planning to use an IDE to CF Card adapter, you will need to install the 40-Pin IDE socket. On our example build, we are using a female IDE socket but in some use cases a male socket may be preferable. Install the IDE socket with the locating key-way facing inward (to the left side of the board. 
+
+### 15 - Electrolytic Capacitors 
 The last components to install are the 7 electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity. 
 
 More to come soon...
