@@ -55,7 +55,7 @@ After the diodes, resistors are the next smallest components so they are next to
 ### 6 - Ceramic Capacitors
 The 15 ceramic capacitors that populate the board are the next smallest components after the resistors so they are the next components to install. The shape of the capacitors make them a little tricky to solder in vertically but with some care and attention they should be reasonably simple to install. Take care not to overheat the capacitors when you install them. It should only take a fraction of a second to solder each end with a good soldering iron and good quality solder.
 
-Note: In this example build, I have used 3 0.1 uf disk ceramic capacitors and the remaining 0.1 uf capacitors are general purpose modern capacitors. This was a decision based on the capacitors I had on hand and have no effect on the performance of the board. 
+**Note:** In this example build, I have used 3 0.1 uf disk ceramic capacitors and the remaining 0.1 uf capacitors are general purpose modern capacitors. This was a decision based on the capacitors I had on hand and have no effect on the performance of the board. 
 
 ![IMG_0952](https://github.com/awasson/AVI-ELF-II/assets/2935397/e0d46a83-fe78-43d4-b263-9e4076bedc76)
 
