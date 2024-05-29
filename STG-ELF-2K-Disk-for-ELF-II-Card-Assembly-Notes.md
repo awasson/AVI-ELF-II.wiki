@@ -90,7 +90,10 @@ The dual row pin headers are made up from Breakaway Male Dual Pin Headers that c
 If you are planning to use an IDE to CF Card adapter, you will need to install the 40-Pin IDE socket. On our example build, we are using a male IDE socket but in some use cases a female socket may be preferable; the decision is up to you and your needs. Install the IDE socket with the locating key-way facing inward (to the left side of the board. 
 
 ### 15 - Electrolytic Capacitors 
-The last components to install are the 7 electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity. 
+The next components to install are the 7 electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity. 
+
+### 16 - 9 Position D-Sub Receptacle
+If you plan on using a traditional 9-pin serial connector then install the 9 Position D-Sub Receptacle, Female Sockets Connector next.
 
 More to come soon...
 
