@@ -111,8 +111,19 @@ The STG ELF 2K Disk for ELF II Card has several jumper settings that should be s
 * **Jumper JP7:** Set according to the type of EPROM/EEPROM device you are using. See the silkscreen legend above the jumper block.
 * **Jumper JP8:** Set to power Pin 20 of the IDE connector to provide +5 volts to an IDE to CF Drive adapter. You will use this if you choose not to install the surface mount CF Socket.
 
-### Jumper Settings STG ELF 2K Disk for ELF II Card (J3 for Serial Connection)
+## Serial Connection Settings
+The STG ELF 2K Disk for ELF II card provides options for connecting your ELF II to a remote computer terminal through the mini-USB, DB9 Connector or through the TTL Serial Connection headers J8 (COM1) and J7 (COM2). 
 
-The jumper block for J3 provides options for connecting your ELF II to a remote computer terminal. There are options to use the DB9 type serial connector on the STG ELF 2K Disk for ELF II Card as well as the mini-USB connection via the surface mount FT232 chip as well as through a TTL/Serial USB adapter cable using the COM1/COM2 headers at J8 and J7.   
+### J8 (COM1)
+J8, COM1 provides a header for connecting an TTL/USB Serial adapter for bit-bang serial using the inverted Q output and inverted EF3. It is limited to 2400 BAUD at the standard ELF II clock speed. In order to use J8 for your connection, you must not have any jumpers set on the J3 jumper block.
+
+### J6 (DB9 Serial Connection) 
+The DB9 Serial Connection uses the MAX232 to relay the bit-bang serial using the inverted Q output and inverted EF3. In order to use the DB9 connection on the STG ELF 2K Disk for ELF II Card, you will need to jumper TX1 -> 232 and RX1 -> 232 on the J3 jumper block.
+
+### J7 (COM2)
+J7, COM2 provides a header for connecting an TTL/USB Serial adapter to the 16C450 UART chip which provides a higher speed serial connection of up to 19200 BAUD at the standard ELF II clock speed. In order to use J7 for your connection, you must not have any jumpers set on the J3 jumper block.
+
+### J5 (Mini-USB Serial Connection)
+J5, the mini-USB connection provides a serial connection through the 16C450 UART chip providing a serial connection of up to 19200 BAUD at the standard ELF II clock speed. In order to use the mini-USB serial connection on the STG ELF 2K Disk for ELF II Card, you will need to jumper USB -> TX2 and USB -> RX2 on the J3 jumper block.
 
 More to come soon...
