@@ -109,7 +109,10 @@ In order to run Robert Armstrongs's STG ELF 2K Firmware, you will need to set ju
 The STG ELF 2K Disk for ELF II Card has several jumper settings that should be set as follows:
 * **Jumper JP6:** Set auto boot On or Off to boot the STG ELF 2K Firmware when the ELF II RUN switch is toggled on.
 * **Jumper JP7:** Set according to the type of EPROM/EEPROM device you are using. See the silkscreen legend above the jumper block.
+
+### Jumper Settings STG ELF 2K Disk for ELF II Card (CF Disk Settings)
 * **Jumper JP8:** Set to power Pin 20 of the IDE connector to provide +5 volts to an IDE to CF Drive adapter. You will use this if you choose not to install the surface mount CF Socket.
+* **Jumper JP4 (CSEL):** Set to make the CF Disk in the CF Socket Disk 0. If you are using an IDE to CF Drive adapter for your CD Disk, you can ignore this jumper.  
 
 ## Serial Connection Settings
 The STG ELF 2K Disk for ELF II card provides options for connecting your ELF II to a remote computer terminal through the mini-USB, DB9 Connector or through the TTL Serial Connection headers J8 (COM1) and J7 (COM2). 
