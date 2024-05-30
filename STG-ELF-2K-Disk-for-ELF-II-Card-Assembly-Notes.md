@@ -98,6 +98,8 @@ If you plan on using a traditional 9-pin serial connector then install the 9 Pos
 More to come soon...
 
 ## Testing and Usage
+![ELF 2K Disk for ELF II Card Image](https://github.com/awasson/AVI-ELF-II/blob/main/photos/IMG_0655.jpeg)
+The STG ELF 2K Disk for ELF II Card in the above photo is configured to boot into the STG ELF2K firmware when the ELF II is toggled from RESET to RUN. The jumpers on the J3 jumper block are set to be connected to a serial terminal via the DB9 serial connector or the mini-USB plug. The JP7 jumper block configures the card for a 28C256 EEPROM. JP4 (CSEL) configures the board to put the CF Card socket at Disk 0. 
 ### Jumper Settings ELF II Main Board
 In order to run Robert Armstrongs's STG ELF 2K Firmware, you will need to set jumpers on the AVI ELF II main board as follows:
 
