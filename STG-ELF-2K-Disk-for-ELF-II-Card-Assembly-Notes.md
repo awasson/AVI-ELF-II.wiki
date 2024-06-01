@@ -5,7 +5,15 @@
 **This page documents the detailed assembly notes for building the ELF 2K Disk for ELF II Expansion Card**. 
 
 ## Notes
-The board is feature complete and ready to go. The docs and Bill of Materials are in progress and will be done soon. 
+Works with an original Netronics ELF II or the AVI ELF II Rev D described in these documents. 
+
+The ELF 2K Disk for ELF II expansion board provides four serial connection ports with two options for high speed UART serial connections and two options for low speed bit-bang serial connections to a remote terminal, a real time clock chip with non-volatile RAM (for settings) and a Compact Flash hard drive to be used with Mike Riley’s ELF/OS; the current version of ELF/OS is version 5.x. In order to provide the features described, the board relies on Robert Armstrong’s STG ELF2K firmware; the current STG ELF2K firmware is version 120 and this board should work with any of the earlier version. 
+
+Robert Armstrong’s STG ELF2K firmware Can be found in the COSMAC ELF Group files area: [STG ELF2K Files Directory at the COSMAC ELF Group site](https://groups.io/g/cosmacelf/files/STG%20Elf2K).
+
+Mike Riley’s ELF/OS can be found on [his GitHub repo](https://github.com/rileym65/ElfosV5) and prebuilt ELF/OS 5.1.0 images can be found at the following link: [ELF/OS Prebuilt Image Downloads](https://files.misty.com/elf/elfos/).
+
+The board is feature complete, tested and ready to go. The docs and Bill of Materials are in progress and will be finalized soon. 
 ### Gerber files
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/AVIELFSTGDISK0/AVIELFSTGDISK0-Gerbers.zip) to produce your ELF 2K Disk for ELF II Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
