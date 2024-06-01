@@ -12,6 +12,9 @@ Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF
 ### Bill of Materials (BOM)
 Download the [preliminary Bill of Materials Excel file](https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVIELFSTGDISK0/AVIELFSTGDISK0-BOM.xlsx). The preliminary BOM details all of the parts required and will be updated shortly with links to DigiKey and Mouser.
 
+### Schematic Diagram
+[View the schematic diagram here](https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVIELFSTGDISK0/AVIELFSTGDISK0-SCH.pdf)
+
 In progress...
 
 ### Socket Your IC's
