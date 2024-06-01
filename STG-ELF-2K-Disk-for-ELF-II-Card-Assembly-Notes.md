@@ -15,8 +15,6 @@ Download the [preliminary Bill of Materials Excel file](https://github.com/awass
 ### Schematic Diagram
 [View the schematic diagram here](https://github.com/awasson/AVI-ELF-II/blob/main/notes/AVIELFSTGDISK0/AVIELFSTGDISK0-SCH.pdf)
 
-In progress...
-
 ### Socket Your IC's
 We suggest that all integrated circuits for your AVI ELF II expansion cards are installed with high quality sockets. We have found that "cheap" turned pin machine sockets have failed us on more than one occasion. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail.
 
