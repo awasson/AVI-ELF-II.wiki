@@ -104,7 +104,7 @@ The STG ELF 2K Disk for ELF II Card in the above photo is configured to boot int
 In order to run Robert Armstrongs's STG ELF 2K Firmware, you will need to set jumpers on the AVI ELF II main board as follows:
 
 * **Jumper J3** to "I61" by placing a jumper shorting connector on the left and middle pins of J3.
-* **Jumper J9** to "DISP ST" by placing a jumper shorting connector on the top and middle pins of J9.
+* **Jumper J9** to "EF1" by placing a jumper shorting connector on the bottom and middle pins of J9.
 * **Jumper J11** to "I69" by placing a jumper shorting connector on the top and middle pins of J11. 
 
 ### Jumper Settings STG ELF 2K Disk for ELF II Card (General Settings)
