@@ -124,11 +124,12 @@ The STG ELF 2K Disk for ELF II Card has several jumper settings that should be s
 ### Jumper Settings STG ELF 2K Disk for ELF II Card (CF Disk Settings)
 * **Jumper JP8:** If you are using a 40-pin IDE to Compact Flash Disk adapter for your ELF/OS hard drive, place a jumper here in order to power Pin 20 of the IDE connector with +5 volts for the IDE to CF Drive adapter.\
 \
-**Note:** If you are using the the surface mount CF Socket, you can ignore this jumper.
+**Note:** If you are using the the surface mount CF Socket, you can ignore this jumper.\
+\
 * **Jumper JP4 (CSEL):** If you are using the surface mount Compact Flash Disk socket, set this jumper to make the CF Socket, Disk 0.\
 \
-**Note:** If you are using an IDE to CF Drive adapter for your Disk, you can ignore this jumper.\
-\
+**Note:** If you are using an IDE to CF Drive adapter for your Disk, you can ignore this jumper.
+
 ## Serial Connection Settings
 The STG ELF 2K Disk for ELF II card provides options for connecting your ELF II to a remote computer terminal through the mini-USB, DB9 Connector or through the TTL Serial Connection headers J8 (COM1) and J7 (COM2). 
 
