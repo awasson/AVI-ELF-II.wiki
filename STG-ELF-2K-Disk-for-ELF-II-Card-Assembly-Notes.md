@@ -9,7 +9,7 @@ Works with an original Netronics ELF II or the AVI ELF II Rev D Variant describe
 
 The ELF 2K Disk for ELF II expansion board provides four serial connection ports with two options for high speed UART serial connections and two options for low speed bit-bang serial connections to a remote terminal, a real time clock chip with non-volatile RAM (for settings) and a Compact Flash hard drive to be used with Mike Riley’s ELF/OS; the current version of ELF/OS is version 5.x. In order to provide the features described, the board relies on Robert Armstrong’s STG ELF2K firmware; the current STG ELF2K firmware is version 120 and this board should work with any of the earlier version. 
 
-Robert Armstrong’s STG ELF2K firmware Can be found in the COSMAC ELF Group files area (requires a membership at the COSMAC ELF Group https://groups.io/g/cosmacelf): 
+Robert Armstrong’s STG ELF2K firmware Can be found in the COSMAC ELF Group files area (requires a membership at the COSMAC ELF Group): 
 * The firmware this card supports is the STG ELF2K firmware which is version 120 at the time of this writing. [STG ELF2K Files Directory at the COSMAC ELF Group site](https://groups.io/g/cosmacelf/files/STG%20Elf2K). 
 
 Mike Riley’s ELF/OS can be found on: 
