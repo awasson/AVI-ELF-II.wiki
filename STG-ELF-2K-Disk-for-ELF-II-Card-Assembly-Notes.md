@@ -147,6 +147,9 @@ The STG ELF 2K Disk for ELF II Card has several jumper settings that should be s
 \
 **Note:** If you are using an IDE to CF Drive adapter for your Disk, you can ignore this jumper.
 
+### Jumper Settings STG ELF 2K Disk for ELF II Card (RTC CLEAR)
+JP5 is the RTC CLEAR jumper. It must be left open when power is applied to the system. This jumper will clear the board settings in the non-volatile RAM in the real time clock device. If you change the serial connection or serial connection baud rate, you will need to power the system off, jumper the JP5 RTC CLEAR jumper for a second to clear the settings and then leave it open before you power up the system again. This jumper is a helpful tool when troubleshooting any issues that may arise when you first put this board into service. 
+
 ## Serial Connection Settings
 The STG ELF 2K Disk for ELF II card provides options for connecting your ELF II to a remote computer terminal through the mini-USB, DB9 Connector or through the TTL Serial Connection headers J8 (COM1) and J7 (COM2). 
 
