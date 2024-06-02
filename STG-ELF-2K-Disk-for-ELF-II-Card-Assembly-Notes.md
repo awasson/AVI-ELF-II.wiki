@@ -84,30 +84,44 @@ We have taken care with the STG ELF 2K Disk for ELF II board to orient all IC's 
 ### 9 - Resistor Network
 Install the resistor network next. Resistor networks have a common pin which is often marked on the resistor network with a circle or solid dot. If in doubt, use an ohm meter to assess which pin is the common pin and take care when placing it to make sure that you have it oriented in the correct direction. RN1 has the common pin in the leftmost location.
 
+![IMG_0966](https://github.com/awasson/AVI-ELF-II/assets/2935397/8ae7b60d-01ca-4866-8c02-b718f0ebb66b)
+
 ### 10 - 2N3906 Transistor
 The next component to install is the PNP 2N3906 transistor. The spacing between the pads on the PC board is tight so a narrow tipped soldering iron will be necessary when soldering the transistor leads to the board. As with the LED and diode, make your connections quickly so as to avoid overheating the transistor. Download the pinout of the 2N3906 to ensure that you orient the base, emitter and collector leads properly.
 
+![IMG_0968](https://github.com/awasson/AVI-ELF-II/assets/2935397/a38e8534-e2e5-4cae-8e09-9141ff43403d)
+
 ### 11 - Status LED's
 Install the 8 LED's for Boot ROM, Status and Communications, taking care to make sure that they are oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead.
+
+![IMG_0969](https://github.com/awasson/AVI-ELF-II/assets/2935397/f110251a-480e-4a27-9ec1-eed601a111f7)
 
 ### 12 - Jumper Pin Headers
 The jumper pins are made up from Breakaway Male Pins Headers that come in rows of 40 conductors that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. 
 
 **Note:** For JP6 (Boot ROM Enabled/Disabled), we are using a micro sized SPDT switch. This allows us to switch between the run switch automatically booting the ROM or not. We purchased these switches from Amazon. They were describes as: "_uxcell uxcell55 Pcs 3 Terminals PCB Mount 2 Position SPDT Mini Slide Switch_"
 
+![IMG_0971](https://github.com/awasson/AVI-ELF-II/assets/2935397/5537d1a4-5579-4ad7-9ff8-3179ef315be1)
+
 ### 13 - Dual Row Pin Headers
 The dual row pin headers are made up from Breakaway Male Dual Pin Headers that come in dual rows of 40 conductors on each side that are easily snapped into headers of however many conductors you need. In this case we are using some that were purchased from Digikey but they are commonly available from most electronic supply houses. 
+
+![IMG_0972](https://github.com/awasson/AVI-ELF-II/assets/2935397/5ab768bb-de17-417f-aee3-d07b6aa316f5)
 
 ### 14 - 40-Pin IDE Socket 
 If you are planning to use an IDE to CF Card adapter, you will need to install the 40-Pin IDE socket. On our example build, we are using a male IDE socket but in some use cases a female socket may be preferable; the decision is up to you and your needs. Install the IDE socket with the locating key-way facing inward (to the left side of the board. 
 
+![IMG_0978](https://github.com/awasson/AVI-ELF-II/assets/2935397/d33469a9-76a6-4bcc-a12d-c08d1e8076bf)
+
 ### 15 - Electrolytic Capacitors 
 The next components to install are the 7 electrolytic capacitors. Be careful to ensure that you’re installing them according to their correct polarity. 
+
+![IMG_0974](https://github.com/awasson/AVI-ELF-II/assets/2935397/6751156e-8459-4b04-bccc-75e7bdb16802)
 
 ### 16 - 9 Position D-Sub Receptacle
 If you plan on using a traditional 9-pin serial connector then install the 9 Position D-Sub Receptacle, Female Sockets Connector next.
 
-More to come soon...
+![IMG_0976](https://github.com/awasson/AVI-ELF-II/assets/2935397/f6acfad6-9499-48c2-9847-2b46fbbad41c)
 
 ## Testing and Usage
 ![ELF 2K Disk for ELF II Card Image](https://github.com/awasson/AVI-ELF-II/blob/main/photos/IMG_0655.jpeg)
