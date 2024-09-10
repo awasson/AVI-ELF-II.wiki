@@ -8,7 +8,7 @@
 * C10 should be 47pF not 330pF
 * A16 should be 74LS74 not 74HC74 
 
-We will be updating the BOM, Schematic and PCB Gerbers.
+We will be updating the BOM, Schematic and PCB Gerbers. This note will be removed when we have updated them.
 
 ### Gerber files
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/ELF-II/AVIELF2v1-Gerbers.zip) to produce your AVI ELF II PC Board. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost. 
@@ -330,6 +330,8 @@ The [COSMAC ELF Website](https://www.cosmacelf.com) is a wonderful resource for 
 
 ## Troubleshooting
 We have done our best to make sure that the AVI ELF II microcomputer is as rugged and dependable as the original Netronics computer; nonetheless cutting edge 1970’s technology can be temperamental. Below are two troubleshooting areas that we have encountered and the steps that we followed to resolve them. An oscilloscope that can work in frequencies at 5MHz or better is a handy tool to have when troubleshooting microcomputers like the AVI ELF II. 
+
+Please see the note at the top of this page regarding an errata for the clock circuit components.  
 
 ### Unresponsive Hex Keyboard
 If you find that keystrokes are not being registered on the data displays each time you press the input button when the ELF II is in program entry mode, it may be that the crystal controlled clock is not working. If this is the case, more than likely the HEX data displays will register 00 and will not step through the program memory or accept entries into the program memory. 
