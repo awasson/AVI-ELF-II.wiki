@@ -3,6 +3,13 @@
 
 **This page documents the detailed assembly notes for building the AVI ELF II Rev D Variant main board**. 
 ## Notes
+**NOTE:** We have discovered an error with the components that we selected for the clock circuit which may cause it to be unstable. The issue is only in the components selected and no changes to the PCB need to be made. The change is as follows:
+* R30 and R36 should be 2.2K resistors, not 10K
+* C10 should be 47pF not 330pF
+* A16 should be 74LS74 not 74HC74 
+
+We will be updating the BOM, Schematic and PCB Gerbers.
+
 ### Gerber files
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/ELF-II/AVIELF2v1-Gerbers.zip) to produce your AVI ELF II PC Board. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost. 
 ### Bill of Materials (BOM)
