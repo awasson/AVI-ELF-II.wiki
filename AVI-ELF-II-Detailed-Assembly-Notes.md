@@ -3,10 +3,22 @@
 
 **This page documents the detailed assembly notes for building the AVI ELF II Rev D Variant main board**. 
 ## Notes
-**NOTE:** We have discovered an error with the components that we selected for the clock circuit which may cause it to be unstable. The issue is only in the components selected and no changes to the PCB need to be made. The change is as follows:
+**Note 1: The Clock Circuit for the AVI ELF II Rev D.**\
+We have recently discovered that due to differences in production of integrated circuits over the past 40 or 50 years,the values for the components in the clock circuit may produce erroneous results. Problems we have noted are a clock that runs the CPU and the Pixie Graphics chip at 3.579MHz, a clock that runs it a harmonic of the clock crystal or a clock that is too misshapen to be useful.  
+
+**1a:** A15, the clock driver IC is a TTL 74LS00. We have found that in some cases a modern 74LS00 will not produce a useable clock signal. If you are able to source an older SN7400 or SN74LS00 or similar TTL 7400 chip, you will likely have better success than with a new 74LS00. We have tested our stock of TTL chips and have produced a good clock source with 7400 and 74LS00 IC's with date codes from the early 1970's to the late 1980's and 90's.
+
+**1b:** The components for the frequency divider (A16, R30, R36 and C10) should be changed to work in accordance to the newer TTL chips on the, market; specifically the 74LS74; no changes to the PCB need to be made.\ 
+The changes are as follows:
 * R30 and R36 should be 2.2K resistors, not 10K
 * C10 should be 47pF not 330pF
 * A16 should be 74LS74 not 74HC74 
+
+**1c:** If you can not manage to find a 74LS00 IC that will produce a decent clock signal, you can substitute a 3.579545 MHz XO (Standard) TTL Oscillator 5V 14-DIP, 4 Leads (Full Size, Metal Can) in place of the 74LS00 IC. I have tested this and found that all functions work perfectly using a 3.579545 MHz crystal oscillator, including the 1861 Pixie Graphics IC.
+
+Photo of the 3.579545 MHz crystal oscillator in place of the SN7400 on my working AVI ELF II:
+
+<img width="50%" alt="Crystal Oscillator replacement for 74LS00" src="https://github.com/user-attachments/assets/17428227-975c-4a3e-8b7d-bb67a05cf8b5">
 
 We will be updating the BOM, Schematic and PCB Gerbers. This note will be removed when we have updated them.
 
