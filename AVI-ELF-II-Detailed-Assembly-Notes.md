@@ -4,19 +4,20 @@
 **This page documents the detailed assembly notes for building the AVI ELF II Rev D Variant main board**. 
 ## Notes
 **Note 1: The Clock Circuit for the AVI ELF II Rev D.**\
-We have recently discovered that due to differences in production of integrated circuits over the past 40 or 50 years,the values for the components in the clock circuit may produce erroneous results. Problems we have noted are a clock that runs the CPU and the Pixie Graphics chip at 3.579MHz, a clock that runs it a harmonic of the clock crystal or a clock that is too misshapen to be useful.  
+We have recently discovered that due to differences in production of integrated circuits since the original Netronics ELF II was produced, the values for the components in the clock circuit may produce erroneous results. Problems we have noted are a clock that runs the CPU and the Pixie Graphics chip at 3.579MHz, a clock that runs it a harmonic of the clock crystal or a clock that is too misshapen to be useful.  
 
 **1a:** A15, the clock driver IC is a TTL 74LS00. We have found that in some cases a modern 74LS00 will not produce a useable clock signal. If you are able to source an older SN7400 or SN74LS00 or similar TTL 7400 chip, you will likely have better success than with a new 74LS00. We have tested our stock of TTL chips and have produced a good clock source with 7400 and 74LS00 IC's with date codes from the early 1970's to the late 1980's and 90's.
 
-**1b:** The components for the frequency divider (A16, R30, R36 and C10) should be changed to work in accordance to the newer TTL chips on the, market; specifically the 74LS74; no changes to the PCB need to be made.\ 
+**1b:** The components for the frequency divider (A16, R30, R36 and C10) should be changed to work in accordance to the newer TTL chips on the, market; specifically the 74LS74; no changes to the PCB need to be made.
+
 The changes are as follows:
+* A16 should be 74LS74 not 74HC74 
 * R30 and R36 should be 2.2K resistors, not 10K
 * C10 should be 47pF not 330pF
-* A16 should be 74LS74 not 74HC74 
 
-**1c:** If you can not manage to find a 74LS00 IC that will produce a decent clock signal, you can substitute a 3.579545 MHz XO (Standard) TTL Oscillator 5V 14-DIP, 4 Leads (Full Size, Metal Can) in place of the 74LS00 IC. I have tested this and found that all functions work perfectly using a 3.579545 MHz crystal oscillator, including the 1861 Pixie Graphics IC.
+**1c:** If you can not manage to find a 74LS00 IC that will produce a decent clock signal, you can substitute a 3.579545 MHz TTL Oscillator 5V 14-DIP, 4 Leads (Full Size, Metal Can) in place of the 74LS00 IC. We have tested this and found that all functions work using a 3.579545 MHz crystal oscillator, including the 1861 Pixie Graphics IC. The unit I have used can be found at Digikey at the [This URL](https://www.digikey.com/en/products/detail/ecs-inc/ECS-100AX-035/827253).
 
-Photo of the 3.579545 MHz crystal oscillator in place of the SN7400 on my working AVI ELF II:
+Photo of the 3.579545 MHz crystal oscillator in place of the SN7400 on a working AVI ELF II:
 
 <img width="50%" alt="Crystal Oscillator replacement for 74LS00" src="https://github.com/user-attachments/assets/17428227-975c-4a3e-8b7d-bb67a05cf8b5">
 
@@ -345,23 +346,37 @@ We have done our best to make sure that the AVI ELF II microcomputer is as rugge
 
 Please see the note at the top of this page regarding an errata for the clock circuit components.  
 
-### Unresponsive Hex Keyboard
-If you find that keystrokes are not being registered on the data displays each time you press the input button when the ELF II is in program entry mode, it may be that the crystal controlled clock is not working. If this is the case, more than likely the HEX data displays will register 00 and will not step through the program memory or accept entries into the program memory. 
+### Unresponsive Hex Keyboard (bad clock circuit)
+If you find that keystrokes are not being registered on the data displays each time you key in a pair of values and press the input button when the ELF II is in program entry mode, it may be that the crystal controlled clock is not working. If this is the case, more than likely the HEX data displays will register some random value and will not step through the program memory or accept entries into the program memory. 
 
 An oscilloscope that is capable of handling signals up to 5MHz would be a handy tool to see if the clock is oscillating and at what frequency. Probe pin 1 of the CDP1802 to see if it is getting a clock signal. It should see a clock signal of approximately 1.79MHz. You can also probe the expansion bus pads on the main board where it is marked 3.57MHz where you should find the corresponding clock signal. 
 
+We have recently discovered that due to differences in production of integrated circuits since the original Netronics ELF II was produced, the values for the components in the clock circuit may produce erroneous results. Problems we have noted are a clock that runs the CPU and the Pixie Graphics chip at 3.579MHz, a clock that runs it a harmonic of the clock crystal or a clock that is too misshapen to be useful.  
+
+**The clock driver IC A15:** We have found that in some cases a modern 74LS00 will not produce a useable clock signal. If you are able to source an older SN7400 or SN74LS00 or similar TTL 7400 chip, you will likely have better success than with a new 74LS00. We have tested our stock of TTL chips and have produced a good clock source with 7400 and 74LS00 IC's with date codes from the early 1970's to the late 1980's and 90's. We will endeavour to test new 74LS00 IC's to determine how best to make the clock oscillate and update this Wiki page.
+
+**The Frequency Divider A16:** The components for the frequency divider (A16, R30, R36 and C10) should be changed to work in accordance to the newer TTL chips on the market; no changes to the PCB need to be made.
+ 
+The changes are as follows:
+* A16 should be 74LS74 not 74HC74 
+* R30 and R36 should be 2.2K resistors, not 10K
+* C10 should be 47pF not 330pF
+
+**NOTE:** If you can not manage to find a 74LS00 IC that will produce a decent clock signal, you can substitute a 3.579545 MHz TTL Oscillator 5V 14-DIP, 4 Leads (Full Size, Metal Can) in place of the 74LS00 IC. We have tested this and found that all functions work using a 3.579545 MHz crystal oscillator, including the 1861 Pixie Graphics IC. The unit I have used can be found at Digikey at the [This URL](https://www.digikey.com/en/products/detail/ecs-inc/ECS-100AX-035/827253).
+
+Photo of the 3.579545 MHz crystal oscillator in place of the SN7400 on a working AVI ELF II: 
+
+<img width="50%" alt="Crystal Oscillator replacement for 74LS00" src="https://github.com/user-attachments/assets/17428227-975c-4a3e-8b7d-bb67a05cf8b5">
+
+
 If I you are not reading a clock signal at Pin 1 or on the expansion bus then check the 74LS00 located at the bottom of the main board beside the CDP1861 display chip. The 74LS00 is responsible for generating the clock signal in conjunction with the crystal. Although the board is marked for a 74LS00, a 74HC00 is a suitable substitute if you can’t find a 74LS00. 
 
-If you are reading a clock signal at pin 1 of the CDP1802 CPU but it is reading at about 3.57MHz, there may be a couple of things going on. It may be that the clock signal from the 74LS00/74HC00 is overwhelming the 74HC74 and it is no longer dividing the frequency. Although most CDP1802’s will run up to 6MHz, some older 1802 chips are not able to operate above 2.5MHz. check the 74HC74 that is wired as a frequency divider; pin 3 should read 3.57MHz and pins 5 and 6 should read at 1.79MHz. If all three pins read 3.57MHz then the clock is overwhelming the 7474 and a a replacement should be tried. 
-
-**Note**: We recommend using a 74HC74 and not a 74LS74 or SN7474 for the frequency divider because we have found that the 74SN74 devices we have been testing with are not capable of keeping up with the clock circuit and are not dividing the frequency. 
+If you are reading a clock signal at pin 1 of the CDP1802 CPU but it is reading at about 3.57MHz, there may be a couple of things going on. It may be that the clock signal from the 74LS00 is overwhelming the 74LS74 and it is no longer dividing the frequency. Although most CDP1802’s will run up to 6MHz, some older 1802 chips are not able to operate above 2.5MHz. check the 74HC74 that is wired as a frequency divider; pin 3 should read 3.57MHz and pins 5 and 6 should read at 1.79MHz. If all three pins read 3.57MHz then the clock is overwhelming the 7474 and a a replacement should be tried.  
 
 ### No signal from the CDP1861 Pixie Video Circuit
 If you are not receiving a video signal when you try to enable the Pixie Graphics circuit, it is most likely a problem with the clock circuit. If the computer is functioning correctly in all other aspects except for the video output, it is more than likely a problem with the 74HC74 frequency divider. check pin 1 of the CDP1861 chip with an oscilloscope to ensure that it is receiving a 1.79MHz signal. 
 
-If the CDP1861 is getting no clock signal, check pin 3 on the 74HC74 to ensure that it is getting a clock signal of approximately 3.57MHz from the 74LS00. Then check pin 5 of the 74HC74 it should be showing a clock signal of 1.79MHz which goes to the CPU. Check pin 6 of the 74HC74 which is the inverse signal of the CPU clock signal that goes to the CDP1861. It should read 1.79MHz. If you are not getting the expected readings, there is a problem with the clock or the frequency divider. 
-
-**Note**: We recommend using a 74HC74 and not a 74LS74 or SN7474 for the frequency divider because we have found that the 74SN74 devices we have been testing with are not capable of keeping up with the clock circuit and are not dividing the frequency. 
+If the CDP1861 is getting no clock signal, check pin 3 on the A16 74LS74 to ensure that it is getting a clock signal of approximately 3.57MHz from the 74LS00. Then check pin 5 of the A16 74LS74 it should be showing a clock signal of 1.79MHz which goes to the CPU. Check pin 6 of the A16 74LS74 which is the inverse signal of the CPU clock signal that goes to the CDP1861. It should read 1.79MHz. If you are not getting the expected readings, there is a problem with the clock or the frequency divider. 
 
 Happy Computing!!
 
