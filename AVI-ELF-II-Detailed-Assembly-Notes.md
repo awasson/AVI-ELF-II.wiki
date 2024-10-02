@@ -15,7 +15,7 @@ The changes are as follows:
 * R30 and R36 should be 2.2K resistors, not 10K
 * C10 should be 47pF not 330pF
 
-**1c:** If you can not manage to find a 74LS00 IC that will produce a decent clock signal, you can substitute a 3.579545 MHz TTL Oscillator 5V 14-DIP, 4 Leads (Full Size, Metal Can) in place of the 74LS00 IC. We have tested this and found that all functions work using a 3.579545 MHz crystal oscillator, including the 1861 Pixie Graphics IC. The unit I have used can be found at Digikey at the [This URL](https://www.digikey.com/en/products/detail/ecs-inc/ECS-100AX-035/827253).
+**1c:** If you can not manage to find a 74LS00 IC that will produce a decent clock signal, you can substitute a 3.579545 MHz TTL Oscillator 5V 14-DIP, 4 Leads (Full Size, Metal Can) in place of the 74LS00 IC. We have tested this and found that all functions work using a 3.579545 MHz crystal oscillator, including the 1861 Pixie Graphics IC. The unit we have used can be found at Digikey at: [https://www.digikey.com/en/products/detail/ecs-inc/ECS-100AX-035/827253](https://www.digikey.com/en/products/detail/ecs-inc/ECS-100AX-035/827253).
 
 Photo of the 3.579545 MHz crystal oscillator in place of the SN7400 on a working AVI ELF II:
 
@@ -362,7 +362,7 @@ The changes are as follows:
 * R30 and R36 should be 2.2K resistors, not 10K
 * C10 should be 47pF not 330pF
 
-**NOTE:** If you can not manage to find a 74LS00 IC that will produce a decent clock signal, you can substitute a 3.579545 MHz TTL Oscillator 5V 14-DIP, 4 Leads (Full Size, Metal Can) in place of the 74LS00 IC. We have tested this and found that all functions work using a 3.579545 MHz crystal oscillator, including the 1861 Pixie Graphics IC. The unit I have used can be found at Digikey at the [This URL](https://www.digikey.com/en/products/detail/ecs-inc/ECS-100AX-035/827253).
+**NOTE:** If you can not manage to find a 74LS00 IC that will produce a decent clock signal, you can substitute a 3.579545 MHz TTL Oscillator 5V 14-DIP, 4 Leads (Full Size, Metal Can) in place of the 74LS00 IC. We have tested this and found that all functions work using a 3.579545 MHz crystal oscillator, including the 1861 Pixie Graphics IC. The unit we have used can be found at Digikey at: [https://www.digikey.com/en/products/detail/ecs-inc/ECS-100AX-035/827253](https://www.digikey.com/en/products/detail/ecs-inc/ECS-100AX-035/827253).
 
 Photo of the 3.579545 MHz crystal oscillator in place of the SN7400 on a working AVI ELF II: 
 
