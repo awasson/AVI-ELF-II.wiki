@@ -4,7 +4,7 @@
 **This page documents the detailed assembly notes for building the AVI ELF II Rev D Variant main board**. 
 ## Notes
 **Note 1: The Clock Circuit for the AVI ELF II Rev D.**\
-We have recently discovered that due to differences in production of integrated circuits since the original Netronics ELF II was produced, the values for the components in the clock circuit may produce erroneous results. Problems we have noted are a clock that runs the CPU and the Pixie Graphics chip at 3.579MHz, a clock that runs it a harmonic of the clock crystal or a clock that is too misshapen to be useful.  
+We have recently discovered that due to differences in production of integrated circuits since the original Netronics ELF II was produced, the values for the components in the clock circuit may produce erroneous results. Problems we have noted are: A clock that runs the CPU and the Pixie Graphics chip at 3.579MHz, A clock that runs it a harmonic of the clock crystal or A clock that is too misshapen to be useful.  
 
 **1a:** A15, the clock driver IC is a TTL 74LS00. We have found that in some cases a modern 74LS00 will not produce a useable clock signal. If you are able to source an older SN7400 or SN74LS00 or similar TTL 7400 chip, you will likely have better success than with a new 74LS00. We have tested our stock of TTL chips and have produced a good clock source with 7400 and 74LS00 IC's with date codes from the early 1970's to the late 1980's and 90's.
 
@@ -351,7 +351,7 @@ If you find that keystrokes are not being registered on the data displays each t
 
 An oscilloscope that is capable of handling signals up to 5MHz would be a handy tool to see if the clock is oscillating and at what frequency. Probe pin 1 of the CDP1802 to see if it is getting a clock signal. It should see a clock signal of approximately 1.79MHz. You can also probe the expansion bus pads on the main board where it is marked 3.57MHz where you should find the corresponding clock signal. 
 
-We have recently discovered that due to differences in production of integrated circuits since the original Netronics ELF II was produced, the values for the components in the clock circuit may produce erroneous results. Problems we have noted are a clock that runs the CPU and the Pixie Graphics chip at 3.579MHz, a clock that runs it a harmonic of the clock crystal or a clock that is too misshapen to be useful.  
+We have recently discovered that due to differences in production of integrated circuits since the original Netronics ELF II was produced, the values for the components in the clock circuit may produce erroneous results. Problems we have noted are: A clock that runs the CPU and the Pixie Graphics chip at 3.579MHz, A clock that runs it a harmonic of the clock crystal or A clock that is too misshapen to be useful.  
 
 **The clock driver IC A15:** We have found that in some cases a modern 74LS00 will not produce a useable clock signal. If you are able to source an older SN7400 or SN74LS00 or similar TTL 7400 chip, you will likely have better success than with a new 74LS00. We have tested our stock of TTL chips and have produced a good clock source with 7400 and 74LS00 IC's with date codes from the early 1970's to the late 1980's and 90's. We will endeavour to test new 74LS00 IC's to determine how best to make the clock oscillate and update this Wiki page.
 
