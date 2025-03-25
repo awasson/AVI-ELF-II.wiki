@@ -30,7 +30,7 @@ Our build methodology begins with installing the 3-1N4001 diodes. Gather the par
 After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the 12 resistors on the board.
 
 ### 3 - Capacitors
-The next smallest components to the resistors are the 3 0.1uf capacitors. Insert the capacitors into the board and in a similar fashion to the resistors, use masking tape to temporarily position the capacitors for soldering. Solder the capacitors as quickly as possible so as to avoid heat damage the the components. 
+The next smallest components to the resistors are the 8 capacitors. Insert the capacitors into the board and in a similar fashion to the resistors, use masking tape to temporarily position the capacitors for soldering. Solder the capacitors as quickly as possible so as to avoid heat damage the the components. 
 
 ### 4 - IC Sockets
 If you choose to socket the keyboard encoder chip and the shift lock relay, now is the time to install the IC sockets. The output port for the keyboard is a 14 position connector which consists of a 14 pin socket. We suggest that you use a high quality machine pin socket for the output port. Please take care to install your IC sockets and IC's according to the silkscreen markings on the PC board. 
