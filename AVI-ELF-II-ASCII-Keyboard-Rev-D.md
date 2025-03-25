@@ -1,11 +1,11 @@
 ## Assembly Manual
 ![IMG_2642](https://github.com/user-attachments/assets/83270f09-ead6-46a8-b6eb-a47d250a57e4)
 
-**This page documents the detailed assembly notes for building the AVI ASCII Keyboard II Rev D board**. 
+**This page documents the detailed assembly notes for building the AVI ASCII Keyboard Rev D board**. 
 
 ## Notes
 
-The AVI ASCII keyboard II is an updated reproduction of the Netronics ASCII Keyboard II that faithfully reproduces the features of the original ASCII Keyboard II with modern key switches and PCB layout. The board uses the original KR2376 keyboard encoder chip with standard through hole parts and cherry style keyswitches. The board can be built with the power supply circuit that derives +5 volts, Ground and -12 volts from an 8 volt AC supply (for example a doorbell power transformer). Alternatively, power for the keyboard can be provided from the ELF II computer it is connected to and the power supply components can be left unpopulated.   
+The AVI ASCII keyboard is an updated reproduction of the Netronics ASCII Keyboard II that faithfully reproduces the features of the original ASCII Keyboard II with modern key switches and PCB layout. The board uses the original KR2376 keyboard encoder chip with standard through hole parts and cherry style keyswitches. The board can be built with the power supply circuit that derives +5 volts, Ground and -12 volts from an 8 volt AC supply (for example a doorbell power transformer). Alternatively, power for the keyboard can be provided from the ELF II computer it is connected to and the power supply components can be left unpopulated.   
 
 ### Gerber files
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/ASCII-KEYBOARD/Gerbers.zip) to produce your AVI ASCII Keyboard II Rev D board. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
