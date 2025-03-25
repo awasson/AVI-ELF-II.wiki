@@ -30,22 +30,25 @@ Our build methodology begins with installing the 3-1N4001 diodes. Gather the par
 After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the 12 resistors on the board.
 
 ### 3 - Capacitors
-The next smallest components to the resistors are the 8 capacitors. Insert the capacitors into the board and in a similar fashion to the resistors, use masking tape to temporarily position the capacitors for soldering. Solder the capacitors as quickly as possible so as to avoid heat damage the the components. 
+The next smallest components to the resistors are the 8 capacitors. Insert the capacitors into the board and in a similar fashion to the resistors, use masking tape to temporarily position the capacitors for soldering. Solder the capacitors as quickly as possible so as to avoid heat damage the components. 
 
-### 4 - IC Sockets
+### 4 - Voltage Regulators 
+If you intend to build the regulated power supply on the board, you will next want to install the voltage regulators for +5 volts (LM7805) and -12 volts (LM7912). Using pliers, bend the leads at 90 degrees and insert in the board so that the hole in the tab on the voltage regulator lines up with the hole on the circuit board, tape in place and solder the 3 connections on each regulator. Solder the connections as quickly as possible so as to avoid heat damage the components. 
+
+### 5 - IC Sockets
 If you choose to socket the keyboard encoder chip and the shift lock relay, now is the time to install the IC sockets. The output port for the keyboard is a 14 position connector which consists of a 14 pin socket. We suggest that you use a high quality machine pin socket for the output port. Please take care to install your IC sockets and IC's according to the silkscreen markings on the PC board. 
 
-### 5 - Shift Lock LED
+### 6 - Shift Lock LED
 The next component is the Shift lock LED. Insert the LED for installation taking care to make sure that it is oriented correctly. Typically, the negative lead of the LED is dignified by the flat side of the otherwise rounded lens and the negative lead is generally slightly shorter than the positive lead. Use tape to hold the LED in place and solder the pins as quickly as possible. LED’s are highly susceptible to heat and overheating an LED can shorten its lifespan or damage it. 
 
-### 6 Transistors
+### 7 - Transistors
 
-### 7 - Mounting Headers
+### 8 - Mounting Headers
 The next pieces to install on this board are the jumper headers. There are three 2-pin headers beside the output pot that are used to connected power, ground and -12 volts from the host ELF II computer via output port. There are also 3, 3-pin headers for Logic +/-, Text (upper/lower case) and Parity. We used micro-sized slide switches for Logic and Text; the ELF II doesn’t use parity so we left it empty. 
 
-### 8 - Key Switches 
+### 9 - Key Switches 
 
-### 9 - Testing and Checkout
+### 10 - Testing and Checkout
 ![AVI ASCII Keyboard Rev D](https://github.com/user-attachments/assets/83270f09-ead6-46a8-b6eb-a47d250a57e4)
 
 After you have finished assembling the AVI ASCII Keyboard Rev D, check your connections under a magnifying lens for cold solder joints and bridges. Once you are satisfied that the board has no flaws, insert the IC’s. 
