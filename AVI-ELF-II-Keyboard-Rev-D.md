@@ -27,7 +27,7 @@ The easiest way to build the AVI ASCII Keyboard Rev D board is to start small an
 Our build methodology begins with installing the 3-1N4001 diodes. Gather the parts and bend the leads with with small needle nose pliers, then insert the diodes and tape them in place on the top of the board with masking tape to hold them in place while soldering and then remove the tape after the diodes are soldered in place. Solder the diodes as quickly as possible to avoid overheating and damaging them.
 
 ### 2 - Resistors
-After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the 22 resistors on the board.
+After the diodes, resistors are the next smallest components so they are next to be installed. Use the same method you used to install the diodes as you use with the 12 resistors on the board.
 
 ### 3 - Capacitors
 The next smallest components to the resistors are the 3 0.1uf capacitors. Insert the capacitors into the board and in a similar fashion to the resistors, use masking tape to temporarily position the capacitors for soldering. Solder the capacitors as quickly as possible so as to avoid heat damage the the components. 
