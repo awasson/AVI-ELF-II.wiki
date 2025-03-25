@@ -43,7 +43,9 @@ The next component is the Shift lock LED. Insert the LED for installation taking
 ### 7 - Mounting Headers
 The next pieces to install on this board are the jumper headers. There are three 2-pin headers beside the output pot that are used to connected power, ground and -12 volts from the host ELF II computer via output port. There are also 3, 3-pin headers for Logic +/-, Text (upper/lower case) and Parity. We used micro-sized slide switches for Logic and Text; the ELF II doesn’t use parity so we left it empty. 
 
-### 8 - Testing and Checkout
+### 8 - Key Switches 
+
+### 9 - Testing and Checkout
 ![AVI ASCII Keyboard Rev D](https://github.com/user-attachments/assets/83270f09-ead6-46a8-b6eb-a47d250a57e4)
 
 After you have finished assembling the AVI ASCII Keyboard Rev D, check your connections under a magnifying lens for cold solder joints and bridges. Once you are satisfied that the board has no flaws, insert the IC’s. 
