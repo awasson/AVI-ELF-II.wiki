@@ -49,7 +49,7 @@ The next pieces to install on this board are the jumper headers. There are three
 ### 9 - Key Switches 
 
 ### 10 - Testing and Checkout
-![AVI ASCII Keyboard Rev D](https://github.com/user-attachments/assets/83270f09-ead6-46a8-b6eb-a47d250a57e4)
+![AVI ASCII Keyboard Rev D](https://github.com/awasson/AVI-ELF-II/blob/main/notes/ASCII-KEYBOARD/IMG_3334.jpeg)
 
 After you have finished assembling the AVI ASCII Keyboard Rev D, check your connections under a magnifying lens for cold solder joints and bridges. Once you are satisfied that the board has no flaws, insert the IC’s. 
 
