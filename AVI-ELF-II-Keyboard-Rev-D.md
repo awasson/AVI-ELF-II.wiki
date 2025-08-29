@@ -1,5 +1,5 @@
 ## Assembly Manual
-![AVI ASCII Keyboard Rev D](https://github.com/user-attachments/assets/83270f09-ead6-46a8-b6eb-a47d250a57e4)
+![AVI ASCII Keyboard Rev D](https://github.com/awasson/AVI-ELF-II/blob/main/notes/ASCII-KEYBOARD/IMG_3334.jpeg)
 
 **This page documents the detailed assembly notes for building the AVI ASCII Keyboard Rev D board**. 
 
