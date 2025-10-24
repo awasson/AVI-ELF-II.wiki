@@ -54,3 +54,12 @@ The next pieces to install on this board are the jumper headers. There are three
 After you have finished assembling the AVI ASCII Keyboard Rev D, check your connections under a magnifying lens for cold solder joints and bridges. Once you are satisfied that the board has no flaws, insert the IC’s. 
 
 In progress…
+
+## Using with Netronics Tiny BASIC (Pixie display)
+The ASCII Keyboard can be used with the AVI or Netronics ELF II to run a copy of Netronics Tiny BASIC (found in the files area of the Cosmac ELF Group website). This requires a parallel connection between the Keyboard and the ELF II computer using a Netronics Giant Board or AVI Hyperboard and Tiny BASIC will need to be loaded into the ELF II and ready to run via tape or some other method. These directions are for using an ELF II with at least 4KB of RAM and a Hyperboard.
+
+In progress…  
+
+## Using with Netronics BASIC III (ASCII Keyboard with Terminal connection)
+
+In progress…
