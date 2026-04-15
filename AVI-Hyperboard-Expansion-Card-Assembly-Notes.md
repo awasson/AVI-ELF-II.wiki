@@ -1,7 +1,9 @@
 ## Assembly Manual
 ![AVI Hyperboard](https://github.com/awasson/AVI-ELF-II/assets/2935397/77b05e52-6b2e-4bde-aac2-5f38c68dee1f)
 
-**This page documents the detailed assembly notes for building the AVI ELF II Hyperboard Expansion Card**. 
+**This page documents the detailed assembly notes for building the original AVI ELF II Hyperboard Expansion Card**. 
+
+The original AVI Hyperboard has been superseded by the new Rev 2.0 model with COM1/COM2 ports configured to conform with FTDI pinout to allow for simple plug and play serial connections, a method to reserve memory address space for cards that contain onboard memory like the BASIC/MATH/ROM board and -8v (-12v) supply on the Parallel Input Port for powering interfaced with devices like the ASCII Keyboard.    
 
 ## Notes
 
