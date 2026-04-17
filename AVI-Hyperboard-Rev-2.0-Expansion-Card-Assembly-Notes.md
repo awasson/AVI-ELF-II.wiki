@@ -13,7 +13,7 @@ This build page documents the assembly of the board and settings to use it with 
 Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/tree/395106f76fe39cfb483babd42a9f6f95ab241a39/gerbers/Hyperboard-Rev-2) to produce your AVI ELF II Hyperboard Rev 2.0 Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
 ### Bill of Materials (BOM)
-In Progress...
+In Progress... need to add 74HC151, 22k x 8 resistor network and 8 position dip switch. 
 
 **Note:** This board contains several RCA or Intersil COSMAC components that are no longer in production. We have been able to source them for our prototype boards through EBay sellers. 
 
@@ -21,7 +21,7 @@ In Progress...
 We suggest that all integrated circuits for your AVI ELF II expansion cards are installed with high quality sockets. We have found that "cheap" turned pin machine sockets have failed us on more than one occasion. If you can't find affordable high quality machine sockets, then we suggest you rely on dual leaf sockets which are rarely known to fail.
 
 ## Board Assembly
-In Progress...
+In Progress... Need to update images.
 
 ### Start Small
 The easiest way to build the AVI Hyperboard Expansion Card is to start small and move up. Begin your build with the smallest components and then start moving up to larger components. The entries below detail the order of component installation we have chosen for ease of construction. 
