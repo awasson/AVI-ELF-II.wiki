@@ -9,6 +9,8 @@ The original AVI Hyperboard has been superseded by the new Rev 2.0 model with CO
 
 The Hyperboard is a decendant of the Netronics ELF II Giant Board with modern enhancements for additional RAM and EEPROM, input/output ports and serial connections. If your goal is to have a replica of an expanded ELF II system with all of the bells and whistles of the late 70’s, the Hyperboard is a good addition. 
 
+We have included Josh Bensadon's VELF firmware in the repo for the Hyperboard, which contains a terminal connected monitor for adding, inspecting and executing machine language HEX code in your ELF II. The VELF firmware also contains the Netronics GIANT Monitor which runs at location F000 exactly as it would on a period correct ELF II with Giant Board expansion card. Using VELF with the Hyperboard is described in more detail, in the Software/Firmware part of this page. 
+
 This build page documents the assembly of the board and settings to use it with a variety of monitors and firmware old and new so that you can connect your ELF II to a terminal using a serial connection or use it with the Netronics Giant Monitor to save and load files from a cassette tape recorder. 
 
 ### Gerber files
@@ -141,7 +143,9 @@ The following entries describe how to use your ELF II with the AVI Hyperboard ex
 
 The AVI ELF II and Hyperboard can be configured to be used with Josh Bensadon's VELF Firmware which provides serial terminal communications at 9600 BAUD (8N1 - <ins>**8**</ins> bit, Parity <ins>**N**</ins>one, <ins>**1**</ins> stop bit with no flow control) to provide a useful terminal connection to Enter, Inspect and RUN programs on your AVI ELF II. The VELF Firmware also contains the Giant Board Monitor to enable you to use your ELF II as a period correct, expanded ELF II from the late 70's. 
 
-[Download the HEX file for VELF here and program it into a EPROM or EEPROM for use with the AVI Hyperboard](https://github.com/awasson/AVI-ELF-II/blob/fe610658f293cbec41269a2b52b3772cca4d71eb/notes/Hyperboard/VELF.hex).
+[Download the HEX file for VELF here and program it into a EPROM or EEPROM for use with the AVI Hyperboard](https://github.com/awasson/AVI-ELF-II/blob/main/notes/Hyperboard/VELF.hex).
+
+[Download the Source Code for VELF here for further reference or a better understanding of how the code works](https://github.com/awasson/AVI-ELF-II/blob/main/notes/Hyperboard/VELFbios-v3.1.asm).
 
 To use the VELF software with your AVI Hyperboard in the AVI ELF II, you will need to have your ELF II main board configured as follows: 
 * Jumper J3 to "I61"  by placing a jumper shorting connector on the left and middle pins of J3.
