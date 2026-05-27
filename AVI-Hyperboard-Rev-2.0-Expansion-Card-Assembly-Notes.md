@@ -12,7 +12,7 @@ This build page documents the assembly of the board and settings to use it with 
 We have included Josh Bensadon's VELF firmware in the repo for the Hyperboard, which contains a terminal connected monitor for adding, inspecting and executing machine language HEX code in your ELF II. The VELF firmware also contains the Netronics GIANT Monitor which runs at location F000 exactly as it would on a period correct ELF II with Giant Board expansion card. Using VELF with the Hyperboard is described in more detail, in the Software/Firmware part of this page. 
 
 ### Gerber files
-Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/tree/395106f76fe39cfb483babd42a9f6f95ab241a39/gerbers/Hyperboard-Rev-2) to produce your AVI ELF II Hyperboard Rev 2.0 Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
+Download the [zipped archive of Gerber Files](https://github.com/awasson/AVI-ELF-II/blob/main/gerbers/Hyperboard-Rev-2/AVIELF2HYPERBOARD-Rev-2-gerbers.zip) to produce your AVI ELF II Hyperboard Rev 2.0 Expansion Card. You can send this zipped archive to most PC Board Fabricators to have a set of boards created at a reasonable cost.
 
 ### Bill of Materials (BOM)
 Please download the [AVI Hyperboard Rev 2.0 Expansion Card Bill of Materials Excel spreadsheet](https://github.com/awasson/AVI-ELF-II/blob/main/notes/Hyperboard-Rev-2/AVIELF2HYPERBOARD-BOM.xlsx) to help you to acquire all of the components for the board. We have included links to all of the components that we were able to source from known electronics parts houses and have included notes for the components that may be difficult to find.
